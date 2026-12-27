@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import Link from 'next/link';
 import useTranslation from 'next-translate/useTranslation';
 import CustomCarousel from '../components/carousel/CustomCarousel';
 import CardDeckComponent from '../components/carddeck/CardDeckComponent';
@@ -36,7 +37,7 @@ export default function Home({ faqs, testimonials, newsAndEvents }) {
             <div className="peace-container peace-center">
               <span className="peace-eyebrow">☸ Sabbe sattā sukhitattā</span>
               <p style={{ fontFamily: 'Playfair Display,Georgia,serif', fontSize: 'clamp(22px,3vw,32px)', fontStyle: 'italic', color: '#4f4437', lineHeight: 1.6, maxWidth: 760, margin: '0 auto' }}>
-                “May all beings be happy — through wisdom, compassion and mindful living.”
+                {t('verse')}
               </p>
             </div>
           </section>
@@ -50,12 +51,12 @@ export default function Home({ faqs, testimonials, newsAndEvents }) {
           <section style={{ padding: '0 24px 110px' }}>
             <div style={{ maxWidth: 1140, margin: '0 auto', background: 'linear-gradient(135deg,#2e2a24 0%,#5a4416 100%)', borderRadius: 32, padding: 'clamp(40px,6vw,72px)', display: 'grid', gridTemplateColumns: '1.2fr .8fr', gap: 32, alignItems: 'center', position: 'relative', overflow: 'hidden' }} className="cta-grid">
               <div style={{ position: 'relative', zIndex: 1 }}>
-                <span className="peace-eyebrow">Join our mission</span>
-                <h2 className="peace-h2" style={{ color: '#fff' }}>Help preserve & share the Dhamma</h2>
-                <p style={{ color: 'rgba(255,255,255,.72)', fontSize: 17, lineHeight: 1.8, marginBottom: 28, maxWidth: 480 }}>Your support builds classrooms, shelters monks, prints books and brings meditation to thousands.</p>
+                <span className="peace-eyebrow">{t('cta_eyebrow')}</span>
+                <h2 className="peace-h2" style={{ color: '#fff' }}>{t('cta_title')}</h2>
+                <p style={{ color: 'rgba(255,255,255,.72)', fontSize: 17, lineHeight: 1.8, marginBottom: 28, maxWidth: 480 }}>{t('cta_text')}</p>
                 <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-                  <a href="/howtosupport" className="peace-btn peace-btn-gold">How to support →</a>
-                  <a href="/contactus" className="peace-btn" style={{ background: 'rgba(255,255,255,.12)', color: '#fff', border: '1px solid rgba(255,255,255,.2)' }}>Contact us</a>
+                  <Link href="/howtosupport"><a className="peace-btn peace-btn-gold">{t('cta_support')}</a></Link>
+                  <Link href="/contactus"><a className="peace-btn" style={{ background: 'rgba(255,255,255,.12)', color: '#fff', border: '1px solid rgba(255,255,255,.2)' }}>{t('cta_contact')}</a></Link>
                 </div>
               </div>
               <div style={{ fontSize: 160, textAlign: 'center', filter: 'drop-shadow(0 20px 40px rgba(0,0,0,.3))', animation: 'peace-float 6s ease-in-out infinite' }}>🪷</div>

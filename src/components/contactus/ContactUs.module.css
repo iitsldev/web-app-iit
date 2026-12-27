@@ -30,7 +30,7 @@
 }
 
 .nameContainer {
-  font-family: "Raleway";
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-size: 30px;
   font-weight: 700;
   margin-bottom: 30px;
@@ -83,7 +83,7 @@
 .addressNameContainer,
 .contactDetailsContainer,
 .directionDetailsContainer {
-  font-family: "Raleway";
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-size: 20px;
   line-height: 24px;
   font-weight: 400;
@@ -112,7 +112,7 @@
 }
 
 .contactLabelsText {
-  font-family: "Raleway";
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-size: 19px;
   font-weight: 500;
   color: #302d2d;
@@ -148,7 +148,7 @@
   cursor: pointer;
   color: white;
   border-style: none;
-  font-family: "Raleway";
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-size: 18px;
   font-weight: 500;
 }
@@ -181,7 +181,7 @@
 
 .contactInputText {
   border: none;
-  font-family: "Raleway";
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-size: 18px;
   font-weight: 600;
 }

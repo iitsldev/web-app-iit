@@ -16,7 +16,7 @@
 }
 .card:hover .iconWrap { transform: scale(1.06) rotate(-3deg); }
 .icon { width: 40px; height: 40px; object-fit: contain; }
-.title { font-family: 'Playfair Display', Georgia, serif !important; font-size: 23px !important; font-weight: 700 !important; color: #2e2a24 !important; margin-bottom: 12px !important; line-height: 1.25 !important; }
+.title { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif !important; font-size: 23px !important; font-weight: 700 !important; color: #2e2a24 !important; margin-bottom: 12px !important; line-height: 1.25 !important; }
 .text { font-size: 15.5px; line-height: 1.75; color: #7a756c; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 20px; }
 .text > * { color: #7a756c !important; font-size: 15.5px !important; }
 .link { margin-top: auto; font-size: 14px; font-weight: 700; color: #9a7420; display: flex; gap: 8px; align-items: center; }

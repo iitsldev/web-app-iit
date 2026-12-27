@@ -11,5 +11,12 @@
   "at_least_one_field_is_required": "At least one of the fields [ email or phone ] is required",
   "email_must_be_valid": "Email must be valid",
   "success_message": "Message sent to International Institute of Theravada successfully.",
-  "get_directions": "Get Directions"
+  "get_directions": "Get Directions",
+  "success_title": "Message sent",
+  "failure_title": "Message not sent",
+  "captcha_required": "Please confirm that you are not a robot, then send again.",
+  "send_error": "Your message could not be sent. Please try again, or email us directly.",
+  "address_1": "Heenetikalma,",
+  "address_2": "Karuwalagaswewa,",
+  "address_3": "Sri Lanka."
 }

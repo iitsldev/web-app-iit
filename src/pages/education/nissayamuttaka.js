@@ -1,24 +1,14 @@
 import Head from 'next/head';
 import Link from 'next/link';
+import useTranslation from 'next-translate/useTranslation';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Header from '../../components/header/Header';
 import Footer from '../../components/footer/Footer';
 import MainLayoutSection from '../../components/maincommonlayout/MainCommonLayoutSection';
 import Reveal from '../../components/ui/Reveal';
 import styles from '../../components/education/Nmc.module.css';
-import {
-  program,
-  creditDistribution,
-  semesters,
-  subjectProgression,
-  courseOutlines,
-  examinations,
-  gradingScale,
-  awardClassification,
-  gradingNote,
-  vacation,
-  admissions,
-} from '../../data/nmc';
+import * as nmc from '../../data/nmc';
+import { localizeNmc } from '../../data/localizeNmc';
 import {
   FiBookOpen,
   FiShield,
@@ -44,15 +34,29 @@ const AREA_ICONS = {
 };
 
 const NAV = [
-  { id: 'overview', label: 'Overview' },
-  { id: 'curriculum', label: 'Curriculum' },
-  { id: 'subjects', label: 'By Subject' },
-  { id: 'catalogue', label: 'Course Catalogue' },
-  { id: 'assessment', label: 'Assessment' },
-  { id: 'admissions', label: 'Admissions' },
+  { id: 'overview', labelKey: 'nav_overview' },
+  { id: 'curriculum', labelKey: 'nav_curriculum' },
+  { id: 'subjects', labelKey: 'nav_subjects' },
+  { id: 'catalogue', labelKey: 'nav_catalogue' },
+  { id: 'assessment', labelKey: 'nav_assessment' },
+  { id: 'admissions', labelKey: 'nav_admissions' },
 ];
 
-export default function NissayamuttakaPage() {
+export default function NissayamuttakaPage({ dictionary = null }) {
+  const { t } = useTranslation('nissayamuttaka-page');
+  const {
+    program,
+    creditDistribution,
+    semesters,
+    subjectProgression,
+    courseOutlines,
+    examinations,
+    gradingScale,
+    awardClassification,
+    gradingNote,
+    vacation,
+    admissions,
+  } = useMemo(() => localizeNmc(nmc, dictionary), [dictionary]);
   const [active, setActive] = useState('overview');
   const [phase, setPhase] = useState('Basic');
   const [semId, setSemId] = useState('b1s1');
@@ -113,33 +117,28 @@ export default function NissayamuttakaPage() {
     return courseOutlines.filter((c) => {
       if (areaFilter !== 'all' && c.areaKey !== areaFilter) return false;
       if (!q) return true;
-      return (
-        c.name.toLowerCase().includes(q) ||
-        c.code.toLowerCase().includes(q) ||
-        c.description.toLowerCase().includes(q) ||
-        c.topics.toLowerCase().includes(q)
-      );
+      return c.searchText.includes(q);
     });
-  }, [query, areaFilter]);
+  }, [query, areaFilter, courseOutlines]);
 
   const areas = [
-    { key: 'all', label: 'All areas' },
-    { key: 'abhidhamma', label: 'Abhidhamma' },
-    { key: 'vinaya', label: 'Vinaya' },
-    { key: 'suttanta', label: 'Suttanta' },
-    { key: 'pali', label: 'Pāli' },
-    { key: 'meditation', label: 'Meditation' },
-    { key: 'practice', label: 'Practice' },
+    { key: 'all', label: t('area_all') },
+    { key: 'abhidhamma', label: t('area_abhidhamma') },
+    { key: 'vinaya', label: t('area_vinaya') },
+    { key: 'suttanta', label: t('area_suttanta') },
+    { key: 'pali', label: t('area_pali') },
+    { key: 'meditation', label: t('area_meditation') },
+    { key: 'practice', label: t('area_practice') },
   ];
 
   return (
     <div className={styles.page}>
       <Head>
-        <title>Nissayamuttaka Programme (NmC) | International Institute of Theravada</title>
+        <title>{t('page_title')}</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
           name="description"
-          content="The complete Nissayamuttaka Programme curriculum at IIT — a six-year Dhamma-Vinaya training across Abhidhamma, Vinaya, Suttanta, Pāli, meditation and monastic practice."
+          content={t('page_description')}
         />
       </Head>
 
@@ -147,14 +146,14 @@ export default function NissayamuttakaPage() {
 
       {/* ---------------- HERO ---------------- */}
       <MainLayoutSection
-        title="Nissayamuttaka Course"
+        title={t('hero_title')}
         description={program.subtitle}
         photo="/EducationSangha_2.png"
         backgroundImg="url(/Ellipse-6.svg)"
       />
 
       {/* ---------------- SUB NAV ---------------- */}
-      <nav className={styles.subnav} aria-label="Nissayamuttaka section navigation">
+      <nav className={styles.subnav} aria-label={t('nav_label')}>
         <div className={styles.subnavInner}>
           {NAV.map((item) => (
             <button
@@ -163,7 +162,7 @@ export default function NissayamuttakaPage() {
               onClick={() => scrollTo(item.id)}
               className={`${styles.subnavLink} ${active === item.id ? styles.subnavLinkActive : ''}`}
             >
-              {item.label}
+              {t(item.labelKey)}
             </button>
           ))}
         </div>
@@ -173,13 +172,10 @@ export default function NissayamuttakaPage() {
       <section id="overview" className={styles.section}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Programme overview</span>
-            <h2 className={styles.title}>A monk trained to stand on his own</h2>
+            <span className={styles.eyebrow}>{t('overview_eyebrow')}</span>
+            <h2 className={styles.title}>{t('overview_title')}</h2>
             <p className={styles.lead}>
-              The Nissayamuttaka Programme prepares a monk for independent monastic life — in
-              personal practice and in Dhamma propagation. It combines theoretical grounding,
-              hands-on experience in Vinaya acts, systematic meditation training and practical
-              monastic skills, so that a graduate can abide independently of a teacher.
+              {t('overview_lead')}
             </p>
           </Reveal>
           <div className={styles.overviewGrid}>
@@ -195,16 +191,16 @@ export default function NissayamuttakaPage() {
             </Reveal>
             <Reveal delay={120}>
               <div className={styles.creditCard}>
-                <h3 className={styles.creditCardTitle}>Credit distribution</h3>
-                <p className={styles.creditCardSub}>Academic and practical credits across the programme</p>
+                <h3 className={styles.creditCardTitle}>{t('credit_title')}</h3>
+                <p className={styles.creditCardSub}>{t('credit_sub')}</p>
                 <div className={styles.tableWrap}>
                   <table className={styles.table}>
                     <thead>
                       <tr>
-                        <th>Programme</th>
-                        <th className={styles.numCol}>Academic</th>
-                        <th className={styles.numCol}>Practical</th>
-                        <th className={styles.numCol}>Total</th>
+                        <th>{t('programme')}</th>
+                        <th className={styles.numCol}>{t('academic')}</th>
+                        <th className={styles.numCol}>{t('practical')}</th>
+                        <th className={styles.numCol}>{t('total')}</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -237,42 +233,38 @@ export default function NissayamuttakaPage() {
 
           <div className={styles.phaseGrid}>
             <Reveal className={`${styles.phaseCard} ${styles.phaseCardGold}`}>
-              <span className={styles.phaseTag}>Phase 1</span>
-              <h3>Nissayamuttaka Basic</h3>
+              <span className={styles.phaseTag}>{t('phase_1')}</span>
+              <h3>{t('phase_1_title')}</h3>
               <p>
-                The first two years lay the foundation: fundamentals of Theravada and Abhidhamma,
-                the core Vinaya rules, foundational Suttanta, and Basic Pāli — accompanied by daily
-                meditation, chanting and monastic duties.
+                {t('phase_1_text')}
               </p>
               <div className={styles.phaseFacts}>
                 <div className={styles.phaseFact}>
-                  <b>2</b> years
+                  <b>2</b> {t('years')}
                 </div>
                 <div className={styles.phaseFact}>
-                  <b>56</b> academic credits
+                  <b>56</b> {t('academic_credits')}
                 </div>
                 <div className={styles.phaseFact}>
-                  <b>24</b> practical credits
+                  <b>24</b> {t('practical_credits')}
                 </div>
               </div>
             </Reveal>
             <Reveal delay={120} className={`${styles.phaseCard} ${styles.phaseCardBlue}`}>
-              <span className={styles.phaseTag}>Phase 2</span>
-              <h3>Nissayamuttaka Advanced</h3>
+              <span className={styles.phaseTag}>{t('phase_2')}</span>
+              <h3>{t('phase_2_title')}</h3>
               <p>
-                The final four years deepen study into the Abhidhamma Piṭaka, the full Pātimokkha,
-                Bhikkhunī rules, formal Vinaya acts, Pāli grammar and reading, Samatha and
-                Vipassanā, and monastic craftsmanship.
+                {t('phase_2_text')}
               </p>
               <div className={styles.phaseFacts}>
                 <div className={styles.phaseFact}>
-                  <b>4</b> years
+                  <b>4</b> {t('years')}
                 </div>
                 <div className={styles.phaseFact}>
-                  <b>112</b> academic credits
+                  <b>112</b> {t('academic_credits')}
                 </div>
                 <div className={styles.phaseFact}>
-                  <b>64</b> practical credits
+                  <b>64</b> {t('practical_credits')}
                 </div>
               </div>
             </Reveal>
@@ -284,16 +276,15 @@ export default function NissayamuttakaPage() {
       <section id="curriculum" className={`${styles.section} ${styles.sectionAlt}`}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Curriculum by semester</span>
-            <h2 className={styles.title}>Twelve semesters, one integrated path</h2>
+            <span className={styles.eyebrow}>{t('curriculum_eyebrow')}</span>
+            <h2 className={styles.title}>{t('curriculum_title')}</h2>
             <p className={styles.lead}>
-              Each year has two semesters of five months. Every semester balances academic courses
-              with practical training in meditation, chanting, monastic duties and crafts.
+              {t('curriculum_lead')}
             </p>
           </Reveal>
 
           <div className={styles.toolbar}>
-            <div className={styles.tabs} role="tablist" aria-label="Programme phase">
+            <div className={styles.tabs} role="tablist" aria-label={t('phase_label')}>
               {['Basic', 'Advanced'].map((p) => (
                 <button
                   key={p}
@@ -303,9 +294,9 @@ export default function NissayamuttakaPage() {
                   className={`${styles.tab} ${phase === p ? styles.tabActive : ''}`}
                   onClick={() => selectPhase(p)}
                 >
-                  {p}
+                  {t(p === 'Basic' ? 'phase_basic' : 'phase_advanced')}
                   <span className={styles.tabCount}>
-                    {semesters.filter((s) => s.phase === p).length} semesters
+                    {t('semester_count', { count: semesters.filter((s) => s.phase === p).length })}
                   </span>
                 </button>
               ))}
@@ -320,7 +311,7 @@ export default function NissayamuttakaPage() {
                 className={`${styles.semPill} ${semId === s.id ? styles.semPillActive : ''}`}
                 onClick={() => setSemId(s.id)}
               >
-                Year {s.year} · Semester {s.semester}
+                {t('year_semester', { year: s.year, semester: s.semester })}
               </button>
             ))}
           </div>
@@ -330,24 +321,24 @@ export default function NissayamuttakaPage() {
               <h3 className={styles.semPanelTitle}>{activeSem.label}</h3>
               <div className={styles.semCredits}>
                 <span className={styles.creditBadge}>
-                  Academic <b>{activeSem.academicCredits}</b>
+                  {t('academic')} <b>{activeSem.academicCredits}</b>
                 </span>
                 <span className={styles.creditBadge}>
-                  Practical <b>{activeSem.practicalCredits}</b>
+                  {t('practical')} <b>{activeSem.practicalCredits}</b>
                 </span>
               </div>
             </div>
 
-            <div className={styles.groupLabel}>Academic courses</div>
+            <div className={styles.groupLabel}>{t('academic_courses')}</div>
             <div className={styles.tableWrap}>
               <table className={styles.semTable}>
                 <thead>
                   <tr>
                     <th style={{ width: 44 }}>#</th>
-                    <th>Course</th>
-                    <th>Code</th>
-                    <th className={styles.numCol}>Credits</th>
-                    <th className={styles.numCol}>Lectures</th>
+                    <th>{t('course')}</th>
+                    <th>{t('code')}</th>
+                    <th className={styles.numCol}>{t('credits')}</th>
+                    <th className={styles.numCol}>{t('lectures')}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -366,16 +357,16 @@ export default function NissayamuttakaPage() {
               </table>
             </div>
 
-            <div className={styles.groupLabel}>Practical training courses</div>
+            <div className={styles.groupLabel}>{t('practical_courses')}</div>
             <div className={styles.tableWrap}>
               <table className={styles.semTable}>
                 <thead>
                   <tr>
                     <th style={{ width: 44 }}>#</th>
-                    <th>Course</th>
-                    <th>Code</th>
-                    <th className={styles.numCol}>Credits</th>
-                    <th className={styles.numCol}>Hours</th>
+                    <th>{t('course')}</th>
+                    <th>{t('code')}</th>
+                    <th className={styles.numCol}>{t('credits')}</th>
+                    <th className={styles.numCol}>{t('hours')}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -401,11 +392,10 @@ export default function NissayamuttakaPage() {
       <section id="subjects" className={styles.section}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Curriculum by subject</span>
-            <h2 className={styles.title}>How each discipline threads through the years</h2>
+            <span className={styles.eyebrow}>{t('subject_eyebrow')}</span>
+            <h2 className={styles.title}>{t('subject_title')}</h2>
             <p className={styles.lead}>
-              The programme is organised around key subject areas. Each area progresses through the
-              Basic phase (first two years) and the Advanced phase (final four years).
+              {t('subject_lead')}
             </p>
           </Reveal>
           <div className={styles.subjectGrid}>
@@ -430,11 +420,10 @@ export default function NissayamuttakaPage() {
                       <h4>{s.area}</h4>
                     </div>
                     <p className={styles.subjectSummary}>
-                      {stages} study {stages === 1 ? 'stage' : 'stages'} across the Basic and
-                      Advanced phases.
+                      {t('subject_stages', { count: stages })}
                     </p>
                     <span className={styles.subjectCta}>
-                      View progression <FiArrowRight />
+                      {t('view_progression')} <FiArrowRight />
                     </span>
                   </button>
                 </Reveal>
@@ -448,12 +437,10 @@ export default function NissayamuttakaPage() {
       <section id="catalogue" className={`${styles.section} ${styles.sectionAlt}`}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Full course catalogue</span>
-            <h2 className={styles.title}>Courses delivered at IIT</h2>
+            <span className={styles.eyebrow}>{t('catalogue_eyebrow')}</span>
+            <h2 className={styles.title}>{t('catalogue_title')}</h2>
             <p className={styles.lead}>
-              All {courseOutlines.length} courses across the Theravada curriculum. Search or filter
-              by subject area, then select any course to read its full outline — description,
-              learning outcomes, topics, teaching methods, assessment and reading materials.
+              {t('catalogue_lead', { count: courseOutlines.length })}
             </p>
           </Reveal>
 
@@ -463,10 +450,10 @@ export default function NissayamuttakaPage() {
               <input
                 type="search"
                 className={styles.search}
-                placeholder="Search by course name, code, topic…"
+                placeholder={t('search_placeholder')}
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                aria-label="Search courses"
+                aria-label={t('search_label')}
               />
             </div>
             <div className={styles.chips}>
@@ -484,9 +471,9 @@ export default function NissayamuttakaPage() {
           </div>
 
           <p className={styles.resultCount}>
-            {filteredCourses.length} course{filteredCourses.length === 1 ? '' : 's'} shown
+            {t('courses_shown', { count: filteredCourses.length })}
             {areaFilter !== 'all' ? ` · ${areas.find((a) => a.key === areaFilter)?.label}` : ''}
-            <span className={styles.resultHint}> · Select a course to view details</span>
+            <span className={styles.resultHint}> · {t('select_hint')}</span>
           </p>
 
           <div className={styles.catScroll}>
@@ -506,16 +493,16 @@ export default function NissayamuttakaPage() {
                   <span className={styles.catTileName}>{c.name}</span>
                   <span className={styles.catTileMeta}>
                     <span className={styles.courseCode}>{c.code}</span>
-                    <span>{c.credit} credits</span>
+                    <span>{t('credit_count', { count: c.credit })}</span>
                   </span>
                   <span className={styles.catTileCta}>
-                    View details <FiArrowRight />
+                    {t('view_details')} <FiArrowRight />
                   </span>
                 </button>
               ))}
               {filteredCourses.length === 0 && (
                 <div className={styles.empty}>
-                  No courses match that search. Try a different name, code or subject area.
+                  {t('no_results')}
                 </div>
               )}
             </div>
@@ -527,8 +514,8 @@ export default function NissayamuttakaPage() {
       <section id="assessment" className={`${styles.section} ${styles.sectionAlt}`}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Examinations &amp; grading</span>
-            <h2 className={styles.title}>Assessment with rigour and clarity</h2>
+            <span className={styles.eyebrow}>{t('assessment_eyebrow')}</span>
+            <h2 className={styles.title}>{t('assessment_title')}</h2>
             <p className={styles.lead}>{examinations.intro}</p>
           </Reveal>
 
@@ -556,10 +543,10 @@ export default function NissayamuttakaPage() {
               <table className={styles.table}>
                 <thead>
                   <tr>
-                    <th>Percentage</th>
-                    <th className={styles.numCol}>Grade</th>
-                    <th className={styles.numCol}>Grade point</th>
-                    <th>Status</th>
+                    <th>{t('percentage')}</th>
+                    <th className={styles.numCol}>{t('grade')}</th>
+                    <th className={styles.numCol}>{t('grade_point')}</th>
+                    <th>{t('status')}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -578,7 +565,7 @@ export default function NissayamuttakaPage() {
             </Reveal>
             <Reveal delay={100}>
               <h3 className={styles.creditCardTitle} style={{ marginBottom: 14 }}>
-                Award classification
+                {t('award_title')}
               </h3>
               <div className={styles.awardList}>
                 {awardClassification.map((a) => (
@@ -595,8 +582,12 @@ export default function NissayamuttakaPage() {
           </div>
 
           <Reveal className={styles.noteBox} style={{ marginTop: 26 }}>
-            <strong>Vacation.</strong> {vacation.intro} First semester vacation falls in{' '}
-            {vacation.months[0].month}, the second in {vacation.months[1].month}. {vacation.note}
+            <strong>{t('vacation')}</strong> {vacation.intro}{' '}
+            {t('vacation_months', {
+              first: vacation.months[0].month,
+              second: vacation.months[1].month,
+            })}{' '}
+            {vacation.note}
           </Reveal>
         </div>
       </section>
@@ -605,8 +596,8 @@ export default function NissayamuttakaPage() {
       <section id="admissions" className={styles.section}>
         <div className={styles.container}>
           <Reveal className={styles.head}>
-            <span className={styles.eyebrow}>Admissions &amp; eligibility</span>
-            <h2 className={styles.title}>Join the programme</h2>
+            <span className={styles.eyebrow}>{t('admissions_eyebrow')}</span>
+            <h2 className={styles.title}>{t('admissions_title')}</h2>
             <p className={styles.lead}>{admissions.intro}</p>
           </Reveal>
 
@@ -614,7 +605,7 @@ export default function NissayamuttakaPage() {
             <Reveal className={styles.admissionCard}>
               <h3>
                 <FiAward style={{ verticalAlign: '-3px', marginRight: 8, color: 'var(--peace-gold)' }} />
-                Eligibility criteria
+                {t('eligibility')}
               </h3>
               <ul className={styles.checkList}>
                 {admissions.eligibility.map((e) => (
@@ -625,7 +616,7 @@ export default function NissayamuttakaPage() {
             <Reveal delay={100} className={styles.admissionCard}>
               <h3>
                 <FiGlobe style={{ verticalAlign: '-3px', marginRight: 8, color: 'var(--peace-gold)' }} />
-                Language proficiency
+                {t('language_proficiency')}
               </h3>
               <ul className={styles.checkList}>
                 {admissions.language.map((e) => (
@@ -636,18 +627,17 @@ export default function NissayamuttakaPage() {
           </div>
 
           <Reveal className={styles.noteBox} style={{ marginTop: 24 }}>
-            <strong>Compulsory foundation.</strong> {admissions.foundation}
+            <strong>{t('foundation')}</strong> {admissions.foundation}
           </Reveal>
           <Reveal className={styles.noteBox} style={{ marginTop: 12 }}>
-            <strong>Free of charge.</strong> {admissions.cost.join(' ')}
+            <strong>{t('free')}</strong> {admissions.cost.join(' ')}
           </Reveal>
 
           <Reveal className={styles.ctaBand}>
             <div>
-              <h3>Begin your Nissayamuttaka journey</h3>
+              <h3>{t('cta_title')}</h3>
               <p>
-                Applications are welcome from Theravada monks of all Nikāyas and nationalities.
-                Review the programme and register your interest with the institute.
+                {t('cta_text')}
               </p>
             </div>
             <div className={styles.ctaActions}>
@@ -657,10 +647,10 @@ export default function NissayamuttakaPage() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Get registered <FiArrowRight />
+                {t('get_registered')} <FiArrowRight />
               </a>
-              <Link className={`${styles.btn} ${styles.btnLight}`} href="/nmcmain">
-                Application details
+              <Link href="/nmcmain">
+                <a className={`${styles.btn} ${styles.btnLight}`}>{t('application_details')}</a>
               </Link>
             </div>
           </Reveal>
@@ -684,7 +674,7 @@ export default function NissayamuttakaPage() {
                 type="button"
                 className={styles.modalClose}
                 onClick={() => setSelected(null)}
-                aria-label="Close course details"
+                aria-label={t('close_course')}
               >
                 <FiX />
               </button>
@@ -701,48 +691,48 @@ export default function NissayamuttakaPage() {
             <div className={styles.modalBody}>
               <div className={styles.modalFacts}>
                 <div className={styles.factBox}>
-                  <span>Credit hours</span>
+                  <span>{t('credit_hours')}</span>
                   <b>{selected.credit}</b>
                 </div>
                 <div className={styles.factBox}>
-                  <span>Contact hours</span>
+                  <span>{t('contact_hours')}</span>
                   <b>{selected.contact}</b>
                 </div>
               </div>
 
               {selected.description && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Course description</p>
+                  <p className={styles.courseLabel}>{t('course_description')}</p>
                   <p className={styles.courseText}>{selected.description}</p>
                 </div>
               )}
               {selected.outcomes && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Learning outcomes</p>
+                  <p className={styles.courseLabel}>{t('learning_outcomes')}</p>
                   <p className={styles.courseText}>{selected.outcomes}</p>
                 </div>
               )}
               {selected.topics && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Topics covered</p>
+                  <p className={styles.courseLabel}>{t('topics_covered')}</p>
                   <p className={styles.courseText}>{selected.topics}</p>
                 </div>
               )}
               {selected.methods && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Teaching &amp; learning</p>
+                  <p className={styles.courseLabel}>{t('teaching_learning')}</p>
                   <p className={styles.courseText}>{selected.methods}</p>
                 </div>
               )}
               {selected.assessment && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Assessment</p>
+                  <p className={styles.courseLabel}>{t('assessment')}</p>
                   <p className={styles.courseText}>{selected.assessment}</p>
                 </div>
               )}
               {selected.references && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Reading materials</p>
+                  <p className={styles.courseLabel}>{t('reading_materials')}</p>
                   <p className={styles.courseText}>{selected.references}</p>
                 </div>
               )}
@@ -754,7 +744,7 @@ export default function NissayamuttakaPage() {
                 className={`${styles.btn} ${styles.btnGold}`}
                 onClick={() => setSelected(null)}
               >
-                Close
+                {t('close')}
               </button>
             </div>
           </div>
@@ -778,18 +768,19 @@ export default function NissayamuttakaPage() {
                 type="button"
                 className={styles.modalClose}
                 onClick={() => setSelectedSubject(null)}
-                aria-label="Close subject progression"
+                aria-label={t('close_subject')}
               >
                 <FiX />
               </button>
-              <span className={styles.modalArea}>Curriculum by subject</span>
+              <span className={styles.modalArea}>{t('subject_eyebrow')}</span>
               <h3 id="subject-modal-title" className={styles.modalTitle}>
                 {selectedSubject.area}
               </h3>
               <div className={styles.modalMeta}>
                 <span>
-                  {selectedSubject.basic.length + selectedSubject.advanced.length} progression
-                  stages
+                  {t('progression_count', {
+                    count: selectedSubject.basic.length + selectedSubject.advanced.length,
+                  })}
                 </span>
               </div>
             </div>
@@ -797,7 +788,7 @@ export default function NissayamuttakaPage() {
             <div className={styles.modalBody}>
               {selectedSubject.basic.length > 0 && (
                 <div className={styles.courseSection}>
-                  <p className={styles.courseLabel}>Nissayamuttaka Basic · 2 years</p>
+                  <p className={styles.courseLabel}>{t('basic_years')}</p>
                   {selectedSubject.basic.map((r) => (
                     <div className={styles.modalRow} key={`b-${r.when}`}>
                       <span className={styles.progWhen}>{r.when}</span>
@@ -807,7 +798,7 @@ export default function NissayamuttakaPage() {
                 </div>
               )}
               <div className={styles.courseSection}>
-                <p className={styles.courseLabel}>Nissayamuttaka Advanced · 4 years</p>
+                <p className={styles.courseLabel}>{t('advanced_years')}</p>
                 {selectedSubject.advanced.map((r) => (
                   <div className={styles.modalRow} key={`a-${r.when}`}>
                     <span className={styles.progWhen}>{r.when}</span>
@@ -823,7 +814,7 @@ export default function NissayamuttakaPage() {
                 className={`${styles.btn} ${styles.btnGold}`}
                 onClick={() => setSelectedSubject(null)}
               >
-                Close
+                {t('close')}
               </button>
             </div>
           </div>
@@ -833,4 +824,14 @@ export default function NissayamuttakaPage() {
       <Footer />
     </div>
   );
+}
+
+export async function getStaticProps({ locale }) {
+  // Only the visitor's language is sent to the browser; English needs no dictionary.
+  const dictionaries = {
+    'si-LK': () => import('../../data/nmc-i18n/si-LK.json'),
+    'vi-VN': () => import('../../data/nmc-i18n/vi-VN.json'),
+  };
+  const load = dictionaries[locale];
+  return { props: { dictionary: load ? (await load()).default : null } };
 }

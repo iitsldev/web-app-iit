@@ -3,7 +3,7 @@
 }
 
 .coursesHeading {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 700;
   font-size: 50px;
   line-height: 59px;
@@ -53,7 +53,7 @@
 }
 
 .courseName {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 700;
   font-size: 32px;
   line-height: 26px;
@@ -61,7 +61,7 @@
 }
 
 .smallText {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 700;
   font-size: 22px;
   line-height: 26px;
@@ -76,7 +76,7 @@
 }
 
 .courseDescription {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 600;
   font-size: 20px;
   line-height: 26px;
@@ -101,7 +101,7 @@
 }
 
 .detailTitle {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 700;
   font-size: 20px;
   line-height: 29px;
@@ -128,7 +128,7 @@
 
 .courseListContainer ul li,
 .detailDesc {
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 500;
   font-size: 17px;
   line-height: 26px;
@@ -146,7 +146,7 @@
   align-items: center;
   margin-bottom: 60px;
   text-align: center;
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: 400;
   font-size: 21px;
   color: #707070;

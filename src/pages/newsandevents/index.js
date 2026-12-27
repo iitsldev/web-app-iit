@@ -9,7 +9,7 @@ import styles from './NewsAndEventPage.module.css';
 import useTranslation from 'next-translate/useTranslation';
 
 export default function NewsAndEvents({ initialNewsAndEvents = [] }) {
-  const { t } = useTranslation('news-and-events-page');
+  const { t, lang } = useTranslation('news-and-events-page');
   const [newsAndEvents, setNewsAndEvents] = useState(initialNewsAndEvents || []);
   const [currentPage, setCurrentPage] = useState(1);
   const postsPerPage = 10;
@@ -22,7 +22,7 @@ export default function NewsAndEvents({ initialNewsAndEvents = [] }) {
       month: 'long',
       day: 'numeric',
     };
-    return date.toLocaleString('en-US', options);
+    return date.toLocaleDateString(lang, options);
   }
 
   // Get badge color based on post type
@@ -99,9 +99,8 @@ export default function NewsAndEvents({ initialNewsAndEvents = [] }) {
                   <h3 className={styles.newsCardTitleWide}>
                     <Link
                       href={`/newsandevents/${post.id}`}
-                      className={styles.newsCardTitleLinkWide}
                     >
-                      {post.title}
+                      <a className={styles.newsCardTitleLinkWide}>{post.title}</a>
                     </Link>
                   </h3>
                   <p
@@ -110,9 +109,8 @@ export default function NewsAndEvents({ initialNewsAndEvents = [] }) {
                   />
                   <Link
                     href={`/newsandevents/${post.id}`}
-                    className={styles.newsCardReadMoreWide}
                   >
-                    {t('read_more')}
+                    <a className={styles.newsCardReadMoreWide}>{t('read_more')}</a>
                   </Link>
                 </div>
               </div>

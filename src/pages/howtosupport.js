@@ -1,4 +1,6 @@
 import Head from 'next/head';
+import Trans from 'next-translate/Trans';
+import CopyButton from '../components/ui/CopyButton';
 import useTranslation from 'next-translate/useTranslation';
 import { useRouter } from 'next/router';
 import Header from '../components/header/Header';
@@ -149,7 +151,7 @@ export default function HowToSupport() {
               <div className="how-to-support-main-body-bank-info-section2-subtitle">
                 {t('account_name')}
                 <div className="how-to-support-main-body-bank-info-section2-subtitle-val">
-                  {t('account_name_val')}
+                  {t('account_name_val')} <CopyButton value={t('account_name_val')} />
                 </div>
                 <hr></hr>
               </div>
@@ -158,7 +160,7 @@ export default function HowToSupport() {
                 <div className="how-to-support-main-body-bank-info-section2-subtitle-cust">
                   {t('account_number')}
                   <div className="how-to-support-main-body-bank-info-section2-subtitle-val">
-                    {t('account_number_val')}
+                    {t('account_number_val')} <CopyButton value={t('account_number_val')} />
                   </div>
                   <hr></hr>
                 </div>
@@ -205,7 +207,7 @@ export default function HowToSupport() {
                 <div className="how-to-support-main-body-bank-info-section2-subtitle-cust">
                   {t('swift_code')}
                   <div className="how-to-support-main-body-bank-info-section2-subtitle-val">
-                    {t('swift_code_val')}
+                    {t('swift_code_val')} <CopyButton value={t('swift_code_val')} />
                   </div>
                 </div>
               </div>
@@ -224,7 +226,7 @@ export default function HowToSupport() {
             <div className="how-to-support-quote-container">
               <blockquote className="blockquote mb-0 ">
                 <p className="how-to-support-quote-p">
-                  {t('quote_p1')}
+                  <Trans i18nKey="how-to-support-page:quote_p1" components={{ br: <br /> }} />
                 </p>
                 <footer className="how-to-support-source-name">
                   {t('quote_footer')}

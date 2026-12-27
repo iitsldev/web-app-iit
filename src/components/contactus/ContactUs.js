@@ -14,21 +14,21 @@ import useTranslation from 'next-translate/useTranslation';
 
 const schema = yup.object().shape(
   {
-    contactName: yup.string().required('name is mandatory'),
-    contactSubject: yup.string().required('subject is mandatory'),
-    contactMessage: yup.string().required('message is mandatory'),
+    contactName: yup.string().required('name_is_mandatory'),
+    contactSubject: yup.string().required('subject_is_mandatory'),
+    contactMessage: yup.string().required('message_is_mandatory'),
     contactEmail: yup.string().when('contactPhone', {
       is: (fieldPhone) => !fieldPhone || fieldPhone.length === 0,
       then: yup
         .string()
-        .required('at least one field is required')
-        .email('email must be valid'),
+        .required('at_least_one_field_is_required')
+        .email('email_must_be_valid'),
     }),
     contactPhone: yup.string().when('contactEmail', {
       is: (fieldEmail) => !fieldEmail || fieldEmail.length === 0,
       then: yup
         .string()
-        .required('at least one field is required'),
+        .required('at_least_one_field_is_required'),
     }),
   },
   ['contactEmail', 'contactPhone']
@@ -56,20 +56,19 @@ function ContactUs() {
   const [alertDesc, setAlertDesc] = useState('');
 
   const onSubmit = async (data) => {
-    setShowSpinner(true);
-    disableDomElement(submitButton);
-
     const token = recaptchaRef.current.getValue();
-    recaptchaRef.current.reset();
 
-    if (token == '') {
+    if (!token) {
+      setAlertBox('warning', t('failure_title'), t('captcha_required'));
+      setShow(true);
       return;
     }
 
-    const chunk = { ...data, token };
+    setShowSpinner(true);
+    disableDomElement(submitButton);
+    recaptchaRef.current.reset();
 
-    console.log('************** HOST NAME *****************');
-    console.log(process.env.NEXT_PUBLIC_HOST);
+    const chunk = { ...data, token };
 
     mainAxios
       .post('/mail', chunk, {})
@@ -79,15 +78,19 @@ function ContactUs() {
         setShowSpinner(false);
         setAlertBox(
           'success',
-          'Success',
+          t('success_title'),
           t('success_message')
         );
         setShow(true);
       })
       .catch((e) => {
         setShowSpinner(false);
-        console.log('error', e.response.data);
-        setAlertBox('danger', 'Failure', e.response.data.errors.join(', '));
+        const serverErrors = e.response?.data?.errors;
+        setAlertBox(
+          'danger',
+          t('failure_title'),
+          Array.isArray(serverErrors) ? serverErrors.join(', ') : t('send_error')
+        );
         setShow(true);
         enableDomElement(submitButton);
       });
@@ -145,8 +148,8 @@ function ContactUs() {
         className={`${styles.contactLeftContainer} ${styles.paddingLeft30} ${styles.pr99}`}
       >
         <div className={styles.nameContainer}>
-          <div className={styles.lineHeight1}>International Institute of</div>
-          <div className={styles.lineHeight1}>Theravada</div>
+          <div className={styles.lineHeight1}>{t('main-common-layout:international_institute_of')}</div>
+          <div className={styles.lineHeight1}>{t('main-common-layout:theravada')}</div>
         </div>
         <div
           className={`${styles.addressContainer} ${styles.mb25} ${styles.pl20}`}
@@ -160,9 +163,9 @@ function ContactUs() {
             />
           </div>
           <div className={styles.addressNameContainer}>
-            <div> Heenetikalma,</div>
-            <div>Karuwalagaswewa,</div>
-            <div>Sri Lanka.</div>
+            <div>{t('address_1')}</div>
+            <div>{t('address_2')}</div>
+            <div>{t('address_3')}</div>
           </div>
         </div>
         <div
@@ -177,8 +180,8 @@ function ContactUs() {
             />
           </div>
           <div className={styles.contactDetailsContainer}>
-            <div>inst.theravada@gmail.com</div>
-            <div>+94 77 453 1614</div>
+            <div><a href="mailto:inst.theravada@gmail.com">inst.theravada@gmail.com</a></div>
+            <div><a href="tel:+94774531614">+94 77 453 1614</a></div>
           </div>
         </div>
         <div
@@ -193,7 +196,9 @@ function ContactUs() {
             />
           </div>
           <div className={styles.directionDetailsContainer}>
-            <a>{t('get_directions')}</a>
+            <a href="https://www.google.com/maps/place/International+Institute+of+Therav%C4%81da/@7.964815,79.98393,13z/data=!4m5!3m4!1s0x0:0x55e0440823643e03!8m2!3d7.9662346!4d79.9838372" target="_blank" rel="noopener noreferrer">
+              {t('get_directions')}
+            </a>
           </div>
         </div>
       </div>
@@ -219,7 +224,7 @@ function ContactUs() {
                 {...register('contactName')}
               />
               <div className={`${styles.InvalidFeedback}`}>
-                {errors.contactName?.message}
+                {errors.contactName && t(errors.contactName.message)}
               </div>
             </div>
             <div>
@@ -237,7 +242,7 @@ function ContactUs() {
                 onBlur={validateCommMethods}
               />
               <div className={`${styles.InvalidFeedback}`}>
-                {errors.contactEmail?.message}
+                {errors.contactEmail && t(errors.contactEmail.message)}
               </div>
             </div>
           </div>
@@ -250,14 +255,15 @@ function ContactUs() {
                 {t('phone')}
               </label>
               <input
-                type="text"
+                type="tel"
+                autoComplete="tel"
                 className={`form-control ${styles.width356} ${styles.pd19} ${styles.bgColorBrown} ${styles.contactInputText} ${styles.height68}`}
                 id="contactPhone"
                 {...register('contactPhone')}
                 onBlur={validateCommMethods}
               />
               <div className={`${styles.InvalidFeedback}`}>
-                {errors.contactPhone?.message}
+                {errors.contactPhone && t(errors.contactPhone.message)}
               </div>
             </div>
             <div>
@@ -274,7 +280,7 @@ function ContactUs() {
                 {...register('contactSubject')}
               />
               <div className={`${styles.InvalidFeedback}`}>
-                {errors.contactSubject?.message}
+                {errors.contactSubject && t(errors.contactSubject.message)}
               </div>
             </div>
           </div>
@@ -292,7 +298,7 @@ function ContactUs() {
               {...register('contactMessage')}
             ></textarea>
             <div className={`${styles.InvalidFeedback}`}>
-              {errors.contactMessage?.message}
+              {errors.contactMessage && t(errors.contactMessage.message)}
             </div>
           </div>
           <div className={styles.mb26}>

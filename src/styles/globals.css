@@ -32,7 +32,7 @@ a {
 
 * {
   box-sizing: border-box;
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', -apple-system, 'Segoe UI', sans-serif;
 }
 
 h3,
@@ -1679,3 +1679,46 @@ img { user-select: none; }
 .peace-btn-ghost:hover { background: #fff; transform: translateY(-2px); }
 
 .navbarCarouselWrapper { background: var(--peace-bg) !important; }
+
+/* === Usability === */
+/* Keep section headings clear of the sticky header when jumping to a link. */
+[id] { scroll-margin-top: 104px; }
+
+/* Visible outline for keyboard users only. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[role='button']:focus-visible,
+[role='link']:focus-visible,
+[role='tab']:focus-visible {
+  outline: 3px solid var(--peace-gold);
+  outline-offset: 3px;
+}
+
+.back-to-top {
+  position: fixed; right: 24px; bottom: 24px; z-index: 90;
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid var(--peace-line);
+  background: rgba(255,255,255,.94); color: var(--peace-ink);
+  font-size: 20px; font-weight: 700; line-height: 1;
+  box-shadow: var(--peace-shadow-sm);
+  transition: background .25s var(--peace-ease), color .25s var(--peace-ease);
+}
+.back-to-top:hover { background: var(--peace-gold); color: #fff; }
+
+.copy-button {
+  margin-left: 8px; padding: 5px 14px; border-radius: 100px; vertical-align: middle;
+  border: 1px solid rgba(154,116,32,.4); background: #fff; color: #7a5a14;
+  font-size: 13px; font-weight: 700; line-height: 1.5; white-space: nowrap;
+}
+.copy-button:hover { background: var(--peace-gold-soft); }
+
+/* Sinhala: wide letter spacing pulls letters and vowel signs apart. */
+html:lang(si) * { letter-spacing: normal !important; }
+html:lang(si) h1, html:lang(si) h2, html:lang(si) h3 { font-family: 'Noto Sans Sinhala', sans-serif !important; }
+/* Sinhala and Vietnamese marks need more room above and below the line. */
+html:lang(si) h1, html:lang(si) h2, html:lang(si) h3,
+html:lang(vi) h1, html:lang(vi) h2, html:lang(vi) h3 { line-height: 1.35 !important; }
+
+.mapWrapper iframe { max-width: 100%; }

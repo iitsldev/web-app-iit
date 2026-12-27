@@ -20,7 +20,8 @@
             "custom-carousel",
             "messenger",
             "news-and-events",
-            "about-us"
+            "about-us",
+            "header"
         ],
         "/": [
             "home-page"
@@ -58,6 +59,9 @@
         ],
         "/nmcmain": [
             "nmc-main"
+        ],
+        "/education/nissayamuttaka": [
+            "nissayamuttaka-page"
         ]
     }
 }

@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import Link from 'next/link';
 import { useRouter } from 'next/router';
 import useTranslation from 'next-translate/useTranslation';
 import Header from '../../components/header/Header';
@@ -32,9 +33,9 @@ export default function NewsAndEventPost({ post, recentPosts = [] }) {  // Defau
                         <p className={styles.recentDescription}>
                             {`${item.description.slice(0, 100)}...`}
                         </p>
-                        <a href={`/newsandevents/${item.id}`} className={styles.recentLink}>
+                        <Link href={`/newsandevents/${item.id}`}><a className={styles.recentLink}>
                             {t('read_more')}
-                        </a>
+                        </a></Link>
                     </div>
                 </div>
             </div>

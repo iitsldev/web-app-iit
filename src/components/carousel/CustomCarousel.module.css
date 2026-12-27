@@ -20,7 +20,7 @@
 
 .heroInner {
   display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center;
-  padding: 24px 0;
+  padding: 24px clamp(16px, 2vw, 24px);
 }
 .copy { z-index: 1; }
 .slideIn > * { animation: peace-fade-in .9s cubic-bezier(0.22,1,0.36,1) both; }
@@ -28,7 +28,7 @@
 .slideIn > *:nth-child(3) { animation-delay: .16s; }
 .slideIn > *:nth-child(4) { animation-delay: .24s; }
 .title {
-  font-family: 'Playfair Display', Georgia, serif !important;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif !important;
   font-size: clamp(42px, 5.2vw, 76px) !important;
   line-height: 1.02 !important; letter-spacing: -0.03em;
   color: #1e1b17 !important; margin: 0 0 20px !important;

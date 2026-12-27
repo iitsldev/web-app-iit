@@ -1,12 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/router';
 import Carousel from 'react-bootstrap/Carousel';
+import useTranslation from 'next-translate/useTranslation';
 import styles from './CustomCarousel.module.css';
 
 function CustomCarousel() {
   const [carouselData, setCarouselData] = useState([]);
   const [index, setIndex] = useState(0);
   const router = useRouter();
+  const { t } = useTranslation('home-page');
 
   useEffect(() => {
     fetch(`/api/carousel?lang=${router.locale}`)
@@ -22,19 +24,19 @@ function CustomCarousel() {
         <div className={styles.blobB} />
         <div className={styles.heroInner}>
           <div className={styles.copy}>
-            <span className="peace-eyebrow">☸ Theravada · Mindfulness · Wisdom</span>
-            <h1 className={styles.title}>A peaceful place<br />to learn & practice</h1>
-            <p className={styles.lede}>Study, meditation and community in the serene forests of Karuwalagaswewa, Sri Lanka.</p>
+            <span className="peace-eyebrow">{t('hero_eyebrow')}</span>
+            <h1 className={styles.title}>{t('hero_title_1')}<br />{t('hero_title_2')}</h1>
+            <p className={styles.lede}>{t('hero_lead')}</p>
             <div className={styles.ctaRow}>
-              <button className="peace-btn peace-btn-primary" onClick={() => router.push('/aboutus')}>Discover IIT</button>
-              <button className="peace-btn peace-btn-ghost" onClick={() => router.push('/meditation')}>Begin meditation</button>
+              <button className="peace-btn peace-btn-primary" onClick={() => router.push('/aboutus')}>{t('hero_discover')}</button>
+              <button className="peace-btn peace-btn-ghost" onClick={() => router.push('/meditation')}>{t('hero_meditate')}</button>
             </div>
           </div>
           <div className={styles.visual}>
             <div className={styles.imageCard}>
               <img src="/buddha_20250628.png" alt="Buddha" />
             </div>
-            <div className={styles.floatCard}><span>🧘</span><div><strong>Daily practice</strong><small>Samatha · Vipassana</small></div></div>
+            <div className={styles.floatCard}><span>🧘</span><div><strong>{t('hero_daily')}</strong><small>{t('hero_daily_sub')}</small></div></div>
           </div>
         </div>
       </div>
@@ -59,16 +61,16 @@ function CustomCarousel() {
           <Carousel.Item key={item.id || i}>
             <div className={styles.heroInner} key={`${item.id}-${i === index}`}>
               <div className={`${styles.copy} ${styles.slideIn}`}>
-                <span className="peace-eyebrow">0{i + 1} — International Institute of Theravada</span>
+                <span className="peace-eyebrow">0{i + 1} — {t('header:institute_name')}</span>
                 <h1 className={styles.title}>{item.title}</h1>
                 <div className={styles.lede} dangerouslySetInnerHTML={{ __html: item.description }} />
                 <div className={styles.ctaRow}>
-                  <button className="peace-btn peace-btn-primary" onClick={() => router.push('/aboutus')}>Explore the institute</button>
-                  <button className="peace-btn peace-btn-ghost" onClick={() => router.push('/howtosupport')}>Support our mission</button>
+                  <button className="peace-btn peace-btn-primary" onClick={() => router.push('/aboutus')}>{t('hero_explore')}</button>
+                  <button className="peace-btn peace-btn-ghost" onClick={() => router.push('/howtosupport')}>{t('hero_support')}</button>
                 </div>
                 <div className={styles.dots}>
                   {carouselData.map((_, d) => (
-                    <button key={d} aria-label={`slide ${d + 1}`} onClick={() => setIndex(d)} className={`${styles.dot} ${d === index ? styles.dotActive : ''}`} />
+                    <button key={d} aria-label={t('hero_slide', { number: d + 1 })} onClick={() => setIndex(d)} className={`${styles.dot} ${d === index ? styles.dotActive : ''}`} />
                   ))}
                 </div>
               </div>
@@ -80,13 +82,13 @@ function CustomCarousel() {
                     style={{ width: item.imageWidth, height: item.imageHeight }}
                   />
                 </div>
-                <div className={styles.badge}>☸ Peace · Wisdom · Compassion</div>
+                <div className={styles.badge}>{t('hero_badge')}</div>
               </div>
             </div>
           </Carousel.Item>
         ))}
       </Carousel>
-      <div className={styles.scrollHint}><span /><em>scroll to breathe</em></div>
+      <div className={styles.scrollHint}><span /><em>{t('scroll_hint')}</em></div>
     </div>
   );
 }

@@ -25,7 +25,7 @@
 .bannerImage { width: 44px; height: 44px; object-fit: contain; }
 .bannerText { line-height: 1.2; }
 .title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-weight: 700; font-size: 16px; letter-spacing: .2px;
   color: #2e2a24; white-space: nowrap;
 }
@@ -38,7 +38,7 @@
 .navLink {
   position: relative;
   font-size: 14.5px !important; font-weight: 600 !important;
-  color: #4f4437 !important; letter-spacing: .2px;
+  color: #4f4437 !important; letter-spacing: .2px; white-space: nowrap;
   padding: 10px 14px !important; border-radius: 100px;
   transition: all .25s ease !important;
 }
@@ -63,7 +63,12 @@
   white-space: nowrap;
 }
 .supportButton:hover { background: #9a7420; transform: translateY(-1px); }
-.lang > a { font-size: 18px; padding: 8px 10px !important; }
+.lang > a { font-size: 14px; padding: 8px 10px !important; }
+.langLabel { font-weight: 700; color: #4f4437; white-space: nowrap; }
+.lang :global(.dropdown-menu) { border: 1px solid rgba(46,42,36,.1); border-radius: 16px; padding: 8px; box-shadow: 0 20px 50px -20px rgba(79,68,55,.35); }
+.langItem { border-radius: 10px; padding: 10px 14px !important; font-weight: 600; color: #4f4437 !important; }
+.langItem:hover, .langItem:focus { background: rgba(154,116,32,.08) !important; }
+.langItem:global(.active) { background: rgba(154,116,32,.16) !important; color: #1e1b17 !important; }
 .navToggle {
   border: 1px solid rgba(46,42,36,.15) !important;
   border-radius: 12px !important; width: 44px; height: 44px;
