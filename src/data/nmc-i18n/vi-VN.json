@@ -1,0 +1,549 @@
+{
+  "terms": {
+    "Nissayamuttaka Programme": "Chương trình Nissayamuttaka",
+    "A Foundational Six-Year Training in Dhamma-Vinaya": "Chương trình nền tảng sáu năm về Pháp và Luật",
+    "The compulsory foundation programme for every monk entering the International Institute of Theravada.": "Chương trình nền tảng bắt buộc đối với mọi vị Tăng vào học tại Viện Phật giáo Nguyên thủy Quốc tế.",
+    "The Nissayamuttaka Programme (NM) is a comprehensive six-year training designed to prepare a monk for independent monastic life — both in personal practice and in Dhamma propagation. It provides theoretical grounding, hands-on experience in Vinaya acts, systematic meditation training, and practical monastic skills.": "Chương trình Nissayamuttaka (NM) là chương trình đào tạo toàn diện kéo dài sáu năm, giúp vị Tăng sẵn sàng cho đời sống xuất gia độc lập, cả trong tu tập cá nhân lẫn hoằng pháp. Chương trình cung cấp nền tảng lý thuyết, kinh nghiệm thực tế về các Tăng sự, thiền tập có hệ thống và các kỹ năng trong đời sống tu viện.",
+    "6 Years": "6 năm",
+    "English Medium": "Học bằng tiếng Anh",
+    "Sinhala Medium": "Học bằng tiếng Sinhala",
+    "In-depth knowledge of fundamental Theravada teachings and Vinaya training rules": "Kiến thức chuyên sâu về giáo lý căn bản Theravāda và các điều học trong Luật",
+    "Proficiency in formal Vinaya procedures (vinaya-kamma)": "Thành thạo các thủ tục Tăng sự theo Luật (vinaya-kamma)",
+    "Strong foundation in Pāli grammar, fluency in reading Pāli texts, advanced skills in Pāli analysis, and training in Pāli poetry and prosody": "Nền tảng vững chắc về ngữ pháp Pāli, đọc thông thạo văn bản Pāli, kỹ năng phân tích Pāli nâng cao, cùng việc rèn luyện thi kệ và thi luật Pāli",
+    "Experience in preaching, conducting daily monastic routines, and engaging in monastic crafts": "Kinh nghiệm thuyết pháp, điều hành thời khóa tu viện hằng ngày và làm các nghề thủ công trong tu viện",
+    "Practical experience in both Samatha and Vipassanā meditation": "Kinh nghiệm thực tế về cả thiền chỉ lẫn thiền quán",
+    "Academic and spiritual independence within the Theravada monastic community": "Sự độc lập về học thuật và tâm linh trong Tăng đoàn Theravāda",
+    "Nissayamuttaka Basic": "Nissayamuttaka Cơ bản",
+    "2 Years": "2 năm",
+    "Nissayamuttaka Advanced": "Nissayamuttaka Nâng cao",
+    "4 Years": "4 năm",
+    "Overall Total": "Tổng cộng",
+    "Fundamentals of Theravada I: Ultimacy": "Giáo lý căn bản Theravāda I: Thực tại tối hậu",
+    "Fundamentals of Theravada II: Consciousness": "Giáo lý căn bản Theravāda II: Tâm",
+    "Study of Pārājikā": "Học giới Pārājika",
+    "Study of Ordination I": "Học về xuất gia và thọ giới I",
+    "Foundational Teachings of Buddhism": "Giáo lý nền tảng của Phật giáo",
+    "Basic Pali I": "Pāli cơ bản I",
+    "Practical Meditation": "Thực hành thiền",
+    "Daily Chanting": "Tụng kinh hằng ngày",
+    "Practical Monastic Duties": "Thực hành phận sự tu viện",
+    "Basic · Year 1 · Semester 1": "Cơ bản · Năm 1 · Học kỳ 1",
+    "Fundamentals of Theravada III: Mental Factors": "Giáo lý căn bản Theravāda III: Tâm sở",
+    "Study of Saṅghādisesa": "Học giới Saṅghādisesa",
+    "Study of Ordination II": "Học về xuất gia và thọ giới II",
+    "Theravada Hagiography I": "Tiểu sử các bậc Thánh Theravāda I",
+    "Basic Pali II": "Pāli cơ bản II",
+    "Basic · Year 1 · Semester 2": "Cơ bản · Năm 1 · Học kỳ 2",
+    "Fundamentals of Theravada IV: Miscellaneous Studies of Mentalities": "Giáo lý căn bản Theravāda IV: Các nghiên cứu tổng hợp về danh pháp",
+    "Fundamentals of Theravada V: Corporeality": "Giáo lý căn bản Theravāda V: Sắc pháp",
+    "Study of Nissaggiya": "Học giới Nissaggiya",
+    "Study of Uposatha and Pavāraṇa": "Học về Uposatha và Pavāraṇa",
+    "Theravada Hagiography II": "Tiểu sử các bậc Thánh Theravāda II",
+    "Basic Pali III": "Pāli cơ bản III",
+    "Basic · Year 2 · Semester 1": "Cơ bản · Năm 2 · Học kỳ 1",
+    "Fundamentals of Theravada VII: Causality I": "Giáo lý căn bản Theravāda VII: Tính nhân duyên I",
+    "Fundamentals of Theravada VIII: Unconditioned States": "Giáo lý căn bản Theravāda VIII: Các trạng thái vô vi",
+    "Study of Pāṭidesanīya, Sekhiyā and Adhikaraṇasamatha": "Học về Pāṭidesanīya, Sekhiya và Adhikaraṇasamatha",
+    "Study of Vassa and Kaṭhina": "Học về an cư mùa mưa và Kaṭhina",
+    "Buddhist Ethics": "Đạo đức Phật giáo",
+    "Basic Pali IV": "Pāli cơ bản IV",
+    "Basic · Year 2 · Semester 2": "Cơ bản · Năm 2 · Học kỳ 2",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter I": "Giáo lý căn bản Theravāda VI: Sự hiện hữu của danh và sắc I",
+    "Study of Pācittiya I": "Học giới Pācittiya I",
+    "Study of Monastic Duties": "Học về phận sự tu viện",
+    "Khuddakapāṭha Studies I": "Học Khuddakapāṭha I",
+    "Traditional Pali Grammar (Nouns)": "Ngữ pháp Pāli truyền thống (Danh từ)",
+    "Pali Reading (Selected Pali Texts I)": "Đọc Pāli (Văn bản Pāli chọn lọc I)",
+    "Kasiṇa Meditation I": "Thiền Kasiṇa I",
+    "Practical Monastic Skills and Crafts": "Thực hành kỹ năng và nghề thủ công trong tu viện",
+    "Advanced · Year 1 · Semester 1": "Nâng cao · Năm 1 · Học kỳ 1",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter II": "Giáo lý căn bản Theravāda VI: Sự hiện hữu của danh và sắc II",
+    "Fundamentals of Theravada IX: Study of Abhidhamma Categories": "Giáo lý căn bản Theravāda IX: Các nhóm đề mục Vi Diệu Pháp",
+    "Study of Pācittiya II": "Học giới Pācittiya II",
+    "Study of Robes": "Học về y",
+    "Khuddakapāṭha Studies II": "Học Khuddakapāṭha II",
+    "Traditional Pali Grammar (Verbs)": "Ngữ pháp Pāli truyền thống (Động từ)",
+    "Pali Reading (Selected Pali Texts II)": "Đọc Pāli (Văn bản Pāli chọn lọc II)",
+    "Kasiṇa Meditation II": "Thiền Kasiṇa II",
+    "Advanced · Year 1 · Semester 2": "Nâng cao · Năm 1 · Học kỳ 2",
+    "Abhidhamma Mātikā (Tikamātikā)": "Đề mục Vi Diệu Pháp (Tikamātikā)",
+    "Study of Pācittiya III": "Học giới Pācittiya III",
+    "Study of Monastic Lodgings": "Học về chỗ ở trong tu viện",
+    "Dānakathā: Teachings on Giving": "Dānakathā: Giáo lý về bố thí",
+    "Traditional Pali Grammar (Sandhi, Samāsa)": "Ngữ pháp Pāli truyền thống (Sandhi, Samāsa)",
+    "Pali Reading (Selected Pali Texts III)": "Đọc Pāli (Văn bản Pāli chọn lọc III)",
+    "Meditation on Repulsiveness": "Thiền bất tịnh",
+    "Seven Anussati Meditations": "Bảy pháp tùy niệm",
+    "Advanced · Year 2 · Semester 1": "Nâng cao · Năm 2 · Học kỳ 1",
+    "Abhidhamma Mātikā (Dukamātikā)": "Đề mục Vi Diệu Pháp (Dukamātikā)",
+    "Study of Pācittiya IV": "Học giới Pācittiya IV",
+    "Study of Edible Items and Medical Treatments in Vinaya": "Học về vật thực và cách trị bệnh trong Luật",
+    "Sīlakathā: Teachings on Morality": "Sīlakathā: Giáo lý về giới",
+    "Traditional Pali Grammar (Taddhita, Kitaka I)": "Ngữ pháp Pāli truyền thống (Taddhita, Kitaka I)",
+    "Pali Reading (Selected Pali Texts IV)": "Đọc Pāli (Văn bản Pāli chọn lọc IV)",
+    "Four Sublime Meditations": "Bốn Phạm trú",
+    "Recollection of Death & Perception on Repulsiveness of Food": "Niệm sự chết & Quán tưởng vật thực đáng nhờm gớm",
+    "Advanced · Year 2 · Semester 2": "Nâng cao · Năm 2 · Học kỳ 2",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya I": "Học giới Tỳ-khưu-ni trong Luật Vibhaṅga I",
+    "Study of Miscellaneous Rules": "Học về các điều học linh tinh",
+    "Saggakathā: Teachings on Bliss in Heavens": "Saggakathā: Giáo lý về hạnh phúc cõi trời",
+    "Traditional Pali Grammar (Kitaka II, Kāraka)": "Ngữ pháp Pāli truyền thống (Kitaka II, Kāraka)",
+    "Pali Reading (Selected Pali Texts V)": "Đọc Pāli (Văn bản Pāli chọn lọc V)",
+    "Introduction to Vipassanā": "Nhập môn Thiền quán",
+    "Advanced Studies of Vipassanā (Diṭṭhivisuddhi)": "Thiền quán nâng cao (Diṭṭhivisuddhi)",
+    "Advanced · Year 3 · Semester 1": "Nâng cao · Năm 3 · Học kỳ 1",
+    "Fundamentals of Theravada VII: Causality II": "Giáo lý căn bản Theravāda VII: Tính nhân duyên II",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya II": "Học giới Tỳ-khưu-ni trong Luật Vibhaṅga II",
+    "Study of Bhikkhunī Rules in Khandhaka Vinaya": "Học giới Tỳ-khưu-ni trong Luật Khandhaka",
+    "Kāmānaṃ Ādīnava: Disadvantages of Sense Pleasures": "Kāmānaṃ Ādīnava: Sự nguy hại của dục lạc",
+    "Ancient Burmese Approaches to Buddhist Textual Analysis": "Phương pháp phân tích văn bản Phật giáo cổ truyền Myanmar",
+    "Advanced Studies of Vipassanā (Kaṅkhāvitaraṇavisuddhi, Sammasana)": "Thiền quán nâng cao (Kaṅkhāvitaraṇavisuddhi, Sammasana)",
+    "Advanced · Year 3 · Semester 2": "Nâng cao · Năm 3 · Học kỳ 2",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya III": "Học giới Tỳ-khưu-ni trong Luật Vibhaṅga III",
+    "Study of Sīmā and Formal Acts in Vinaya I": "Học về Sīmā và các Tăng sự theo Luật I",
+    "Nekkhamme Ānisaṃsa: Benefits of Renunciation": "Nekkhamme Ānisaṃsa: Lợi ích của sự xuất ly",
+    "Pali Literature": "Văn học Pāli",
+    "Advanced Studies of Vipassanā (Udayabbayañāṇa, Paṭipadāñāṇadassana I)": "Thiền quán nâng cao (Udayabbayañāṇa, Paṭipadāñāṇadassana I)",
+    "Advanced · Year 4 · Semester 1": "Nâng cao · Năm 4 · Học kỳ 1",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya IV": "Học giới Tỳ-khưu-ni trong Luật Vibhaṅga IV",
+    "Study of Sīmā and Formal Acts in Vinaya II": "Học về Sīmā và các Tăng sự theo Luật II",
+    "Four Noble Truths": "Tứ Thánh Đế",
+    "Pali Poetry and Prosody": "Thi kệ và thi luật Pāli",
+    "Advanced Studies of Vipassanā (Paṭipadāñāṇadassana II)": "Thiền quán nâng cao (Paṭipadāñāṇadassana II)",
+    "Supramundane Attainments and Eradication of Defilements": "Thành tựu siêu thế và sự đoạn trừ phiền não",
+    "Advanced · Year 4 · Semester 2": "Nâng cao · Năm 4 · Học kỳ 2",
+    "Theravada Fundamentals & Abhidhamma": "Giáo lý căn bản Theravāda & Vi Diệu Pháp",
+    "Y1 S1": "Năm 1 · HK1",
+    "Y1 S2": "Năm 1 · HK2",
+    "Y2 S1": "Năm 2 · HK1",
+    "Y2 S2": "Năm 2 · HK2",
+    "Abhidhamma Mātikā I": "Đề mục Vi Diệu Pháp (Mātikā) I",
+    "Abhidhamma Mātikā II": "Đề mục Vi Diệu Pháp (Mātikā) II",
+    "Y3 S1": "Năm 3 · HK1",
+    "Y3 S2": "Năm 3 · HK2",
+    "Y4 S1": "Năm 4 · HK1",
+    "Y4 S2": "Năm 4 · HK2",
+    "Vinaya – Vibhaṅga": "Luật – Vibhaṅga",
+    "Study of Pāṭidesanīya, Sekhiyā, Adhikaraṇasamatha": "Học về Pāṭidesanīya, Sekhiya, Adhikaraṇasamatha",
+    "Vinaya – Khandhaka": "Luật – Khandhaka",
+    "Suttanta Studies": "Kinh học",
+    "Sagga Kathā": "Saggakathā",
+    "Meditation – Samatha": "Thiền chỉ (Samatha)",
+    "Meditation – Vipassanā": "Thiền quán (Vipassanā)",
+    "Advanced Studies of Vipassanā I": "Thiền quán nâng cao I",
+    "Advanced Studies of Vipassanā II": "Thiền quán nâng cao II",
+    "Advanced Studies of Vipassanā III": "Thiền quán nâng cao III",
+    "Pāli and Language Studies": "Pāli và Ngôn ngữ",
+    "Traditional Pali Grammar I": "Ngữ pháp Pāli truyền thống I",
+    "Pali Reading I": "Đọc Pāli I",
+    "Traditional Pali Grammar II": "Ngữ pháp Pāli truyền thống II",
+    "Pali Reading II": "Đọc Pāli II",
+    "Traditional Pali Grammar III": "Ngữ pháp Pāli truyền thống III",
+    "Pali Reading III": "Đọc Pāli III",
+    "Traditional Pali Grammar IV": "Ngữ pháp Pāli truyền thống IV",
+    "Pali Reading IV": "Đọc Pāli IV",
+    "Traditional Pali Grammar V": "Ngữ pháp Pāli truyền thống V",
+    "Pali Reading V": "Đọc Pāli V",
+    "Pali Poetry & Prosody": "Thi kệ & thi luật Pāli",
+    "Memorization": "Học thuộc lòng",
+    "Paritta and Other Selected Suttas I": "Paritta và các bài kinh chọn lọc khác I",
+    "Paritta and Other Selected Suttas II": "Paritta và các bài kinh chọn lọc khác II",
+    "Paritta and Other Selected Suttas III": "Paritta và các bài kinh chọn lọc khác III",
+    "Paritta and Other Selected Suttas IV": "Paritta và các bài kinh chọn lọc khác IV",
+    "Bhikkhu Pātimokkha I": "Giới bổn Tỳ-khưu I",
+    "Bhikkhu Pātimokkha II": "Giới bổn Tỳ-khưu II",
+    "Bhikkhunī Pātimokkha I": "Giới bổn Tỳ-khưu-ni I",
+    "Bhikkhunī Pātimokkha II": "Giới bổn Tỳ-khưu-ni II",
+    "At the conclusion of each semester, IIT conducts formal semester final examinations to assess students' academic progress. Each course (except designated practical components) is assessed through two written examinations — the First Paper and the Second Paper — designed to evaluate both theoretical knowledge and analytical ability.": "Cuối mỗi học kỳ, IIT tổ chức kỳ thi kết thúc chính thức để đánh giá sự tiến bộ học tập của Tăng sinh. Mỗi khóa học (trừ các phần thực hành được quy định) được đánh giá qua hai bài thi viết, Bài thi thứ nhất và Bài thi thứ hai, nhằm đánh giá cả kiến thức lý thuyết lẫn khả năng phân tích.",
+    "First Semester Finals": "Thi cuối học kỳ một",
+    "April": "tháng Tư",
+    "Second Semester Finals": "Thi cuối học kỳ hai",
+    "October": "tháng Mười",
+    "Courses under \"Spiritual Training and Monastic Skills\" are evaluated exclusively through continuous assessment, with no written final examinations. Performance is measured through regular participation, practical involvement, and assigned training tasks throughout the semester.": "Các khóa thuộc nhóm “Tu tập tâm linh và kỹ năng tu viện” chỉ được đánh giá qua quá trình học, không có bài thi viết cuối kỳ. Kết quả dựa trên sự tham gia đều đặn, thực hành thực tế và các bài tập rèn luyện được giao trong suốt học kỳ.",
+    "First Paper": "Bài thi thứ nhất",
+    "2 hours": "2 giờ",
+    "8:30 AM – 10:30 AM": "8:30 – 10:30",
+    "Major Subjects: 50 Multiple Choice Questions (MCQs)": "Môn chính: 50 câu trắc nghiệm",
+    "Minor Subjects: 30 MCQs and 10 Short Answer Questions": "Môn phụ: 30 câu trắc nghiệm và 10 câu trả lời ngắn",
+    "100 marks": "100 điểm",
+    "Second Paper": "Bài thi thứ hai",
+    "3 hours": "3 giờ",
+    "1:30 PM – 4:30 PM": "13:30 – 16:30",
+    "7 main questions, including essay-type questions and sub-questions": "7 câu hỏi chính, gồm câu hỏi tự luận và các câu hỏi nhỏ",
+    "Students answer 5 out of the 7 questions": "Tăng sinh trả lời 5 trong 7 câu hỏi",
+    "Major Subjects: 300 marks · Minor Subjects: 250 marks": "Môn chính: 300 điểm · Môn phụ: 250 điểm",
+    "95 and above": "95 trở lên",
+    "Excellent": "Xuất sắc",
+    "Very Good": "Giỏi",
+    "Good": "Khá",
+    "Moderate": "Trung bình",
+    "Pass": "Đạt",
+    "Below 50": "Dưới 50",
+    "Referral": "Thi lại",
+    "3.70 or above": "3.70 trở lên",
+    "First Class": "Hạng nhất",
+    "Second Class (Upper)": "Hạng nhì (bậc trên)",
+    "Second Class (Lower)": "Hạng nhì (bậc dưới)",
+    "A Referral (Grade R) indicates that the student did not meet the minimum requirement and must sit for a referred exam. A Grade D is considered a pass; however, having one or more D grades may not be counted toward graduation when calculating the overall GPA, so students are advised to voluntarily retake the examination to improve their grade.": "Thi lại (Điểm R) nghĩa là Tăng sinh chưa đạt yêu cầu tối thiểu và phải dự kỳ thi lại. Điểm D được xem là đạt; tuy nhiên, việc có một hoặc nhiều điểm D có thể không được tính vào điều kiện tốt nghiệp khi tính điểm trung bình toàn khóa (GPA), vì vậy Tăng sinh nên tự nguyện thi lại để cải thiện điểm.",
+    "Each semester concludes with a one-month vacation, beginning immediately after the final examinations.": "Mỗi học kỳ kết thúc bằng một tháng nghỉ, bắt đầu ngay sau kỳ thi cuối kỳ.",
+    "First Semester Vacation": "Kỳ nghỉ học kỳ một",
+    "May": "tháng Năm",
+    "Second Semester Vacation": "Kỳ nghỉ học kỳ hai",
+    "November": "tháng Mười Một",
+    "During the vacation period, resident monks are free to leave the institute and reside elsewhere. Those who prefer to remain may do so. In addition, a 9-day mid-term break is granted during each semester — a pause to rest, reflect, catch up on missed subjects, or continue spiritual practice.": "Trong kỳ nghỉ, chư Tăng nội trú có thể rời Viện và cư trú ở nơi khác, hoặc ở lại nếu muốn. Ngoài ra, mỗi học kỳ có 9 ngày nghỉ giữa kỳ để nghỉ ngơi, chiêm nghiệm, học bù hoặc tiếp tục tu tập.",
+    "IIT warmly welcomes Theravada Buddhist monks from all Nikāyas and nationalities who are committed to deepening their understanding and practice of the Dhamma and Vinaya. Admission is based on personal integrity, readiness for training, and the ability to meet the academic and disciplinary standards of the institution.": "IIT nồng nhiệt chào đón chư Tăng Theravāda thuộc mọi hệ phái (Nikāya) và mọi quốc tịch, những vị quyết tâm học hiểu và thực hành Pháp và Luật sâu sắc hơn. Việc tuyển sinh dựa trên phẩm hạnh cá nhân, sự sẵn sàng tu học và khả năng đáp ứng các tiêu chuẩn học thuật và kỷ luật của Viện.",
+    "Must be a fully ordained Theravada Buddhist monk (bhikkhu), or a sāmaṇera intending to undertake higher ordination during the course of study.": "Phải là Tỳ-khưu Theravāda đã thọ cụ túc giới, hoặc là Sa-di có ý định thọ cụ túc giới trong thời gian học.",
+    "Must have passed the G.C.E. O/L Examination or an equivalent examination.": "Phải đỗ kỳ thi G.C.E. O/L hoặc kỳ thi tương đương.",
+    "Must demonstrate virtuous conduct and a sincere aspiration for scholarly learning and spiritual training.": "Phải thể hiện phẩm hạnh tốt và tâm nguyện chân thành đối với việc học tập và tu tập.",
+    "Must be willing to observe the Vinaya rules strictly, including abstention from handling money and afternoon meals.": "Phải sẵn sàng tuân thủ nghiêm túc các điều luật, bao gồm không cầm giữ tiền và không ăn sau giờ ngọ.",
+    "Open to all monks regardless of Nikāya or country of origin.": "Dành cho mọi vị Tăng, không phân biệt hệ phái (Nikāya) hay quốc gia.",
+    "Since courses are conducted in both English and Sinhala mediums, applicants must demonstrate sufficient proficiency in their chosen medium of study.": "Vì các khóa học được giảng dạy bằng tiếng Anh và tiếng Sinhala, ứng viên phải chứng tỏ đủ khả năng sử dụng ngôn ngữ học đã chọn.",
+    "English medium applicants must pass an English language entrance exam.": "Ứng viên học bằng tiếng Anh phải đỗ kỳ thi đầu vào tiếng Anh.",
+    "Sinhala medium applicants must pass a Sinhala language entrance exam.": "Ứng viên học bằng tiếng Sinhala phải đỗ kỳ thi đầu vào tiếng Sinhala.",
+    "A minimum score of 75% is required to qualify for admission.": "Cần đạt tối thiểu 75% để đủ điều kiện nhập học.",
+    "All newly admitted students are required to enrol in the Nissayamuttaka Programme (NM) before proceeding to the advanced Parisupaṭṭhāpaka (PU) or Bahussuta (Bst) programmes.": "Mọi Tăng sinh mới đều phải học Chương trình Nissayamuttaka (NM) trước khi tiếp tục lên các chương trình nâng cao Parisupaṭṭhāpaka (PU) hoặc Bahussuta (Bst).",
+    "IIT provides all educational and spiritual training entirely free of charge owing to the generous support of devotees worldwide.": "Nhờ sự hộ trì rộng rãi của các thí chủ khắp thế giới, IIT đào tạo học vấn và tâm linh hoàn toàn miễn phí.",
+    "Free daily meals and accommodation are offered to all resident monks.": "Chư Tăng nội trú được cung cấp vật thực hằng ngày và chỗ ở miễn phí.",
+    "Study materials, mentoring, and meditation support are also provided through the institute's resources and lay supporters.": "Tài liệu học tập, sự hướng dẫn và hỗ trợ hành thiền cũng được cung cấp từ nguồn lực của Viện và các cư sĩ hộ trì.",
+    "Nissayamuttaka Basic/ Year 1, Semester 1": "Nissayamuttaka Cơ bản: Năm 1, Học kỳ 1",
+    "40 Lectures (45 minutes each)": "40 tiết (mỗi tiết 45 phút)",
+    "Lectures, assignments, internal tests, class discussions, group discussions": "Bài giảng, bài tập, kiểm tra nội bộ, thảo luận lớp, thảo luận nhóm",
+    "Continuous Assessment 30%, Final Assessment 70%": "Đánh giá quá trình 30%, đánh giá cuối kỳ 70%",
+    "Nissayamuttaka Basic/ Year 1, Semester 2": "Nissayamuttaka Cơ bản: Năm 1, Học kỳ 2",
+    "80 Lectures (45 minutes each)": "80 tiết (mỗi tiết 45 phút)",
+    "Nissayamuttaka Basic/ Year 2, Semester 1": "Nissayamuttaka Cơ bản: Năm 2, Học kỳ 1",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter I & II": "Giáo lý căn bản Theravāda VI: Sự hiện hữu của danh và sắc I & II",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2": "Nissayamuttaka Nâng cao: Năm 1, Học kỳ 1 & 2",
+    "90 Lectures (45 minutes each)": "90 tiết (mỗi tiết 45 phút)",
+    "Fundamentals of Theravada VII: Causality I & II": "Giáo lý căn bản Theravāda VII: Tính nhân duyên I & II",
+    "Nissayamuttaka Basic/ Year 2, Semester 2, Nissayamuttaka Advanced/ Year 3, Semester 2": "Nissayamuttaka Cơ bản: Năm 2, Học kỳ 2, Nissayamuttaka Nâng cao: Năm 3, Học kỳ 2",
+    "100 Lectures (45 minutes each)": "100 tiết (mỗi tiết 45 phút)",
+    "Nissayamuttaka Basic/ Year 2, Semester 2": "Nissayamuttaka Cơ bản: Năm 2, Học kỳ 2",
+    "Nissayamuttaka Advanced/ Year 1, Semester 2": "Nissayamuttaka Nâng cao: Năm 1, Học kỳ 2",
+    "30 Lectures (45 minutes each)": "30 tiết (mỗi tiết 45 phút)",
+    "Abhidhamma Mātika I, II": "Đề mục Vi Diệu Pháp (Mātikā) I, II",
+    "Nissayamuttaka Advanced/ Year 2, Semester 1 & 2": "Nissayamuttaka Nâng cao: Năm 2, Học kỳ 1 & 2",
+    "120 Lectures (45 minutes each)": "120 tiết (mỗi tiết 45 phút)",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1": "Nissayamuttaka Nâng cao: Năm 3, Học kỳ 1",
+    "60 Lectures (45 minutes each)": "60 tiết (mỗi tiết 45 phút)",
+    "Nissayamuttaka Advanced/ Year 4, Semester 1 & 2": "Nissayamuttaka Nâng cao: Năm 4, Học kỳ 1 & 2",
+    "Vinaya Studies": "Luật học",
+    "Study of Pācittiya I, II, III, IV": "Học giới Pācittiya I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2\nNissayamuttaka Advanced/ Year 2, Semester 1 & 2": "Nissayamuttaka Nâng cao: Năm 1, Học kỳ 1 & 2, Nissayamuttaka Nâng cao: Năm 2, Học kỳ 1 & 2",
+    "160 Lectures (45 minutes each)": "160 tiết (mỗi tiết 45 phút)",
+    "Study of Ordination I, II": "Học về xuất gia và thọ giới I, II",
+    "Nissayamuttaka Basic/ Year 1, Semester 1 & 2": "Nissayamuttaka Cơ bản: Năm 1, Học kỳ 1 & 2",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1": "Nissayamuttaka Nâng cao: Năm 1, Học kỳ 1",
+    "Nissayamuttaka Advanced/ Year 2, Semester 1": "Nissayamuttaka Nâng cao: Năm 2, Học kỳ 1",
+    "Nissayamuttaka Advanced/ Year 2, Semester 2": "Nissayamuttaka Nâng cao: Năm 2, Học kỳ 2",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya I, II, III, IV": "Học giới Tỳ-khưu-ni trong Luật Vibhaṅga I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1 & 2, Year 4, Semester 1 & 2": "Nissayamuttaka Nâng cao: Năm 3, Học kỳ 1 & 2, Năm 4, Học kỳ 1 & 2",
+    "Memorization 20% , Continuous Assessment 20%, Final Assessment 60%": "Học thuộc lòng 20%, đánh giá quá trình 20%, đánh giá cuối kỳ 60%",
+    "Nissayamuttaka Advanced/ Year 3, Semester 2": "Nissayamuttaka Nâng cao: Năm 3, Học kỳ 2",
+    "Study of Sīmā and Formal Acts in Vinaya I, II": "Học về Sīmā và các Tăng sự theo Luật I, II",
+    "Memorization 20%, Continuous Assessment 20%, Final Assessment 60%": "Học thuộc lòng 20%, đánh giá quá trình 20%, đánh giá cuối kỳ 60%",
+    "Dhutaṅga Kathā: Teachings on Austerity Practices": "Dhutaṅga Kathā: Giáo lý về các hạnh đầu-đà",
+    "Nissayamuttaka Advanced/ Year 4, Semester 1": "Nissayamuttaka Nâng cao: Năm 4, Học kỳ 1",
+    "Nissayamuttaka Advanced/ Year 4, Semester 2": "Nissayamuttaka Nâng cao: Năm 4, Học kỳ 2",
+    "Theravada Hagiography I, II": "Tiểu sử các bậc Thánh Theravāda I, II",
+    "Nissayamuttaka Basic/ Year 1, Semester 2, Year 2, Semester 1": "Nissayamuttaka Cơ bản: Năm 1, Học kỳ 2, Năm 2, Học kỳ 1",
+    "Khuddaka Pāṭha Studies I, II": "Học Khuddakapāṭha I, II",
+    "Basic Pali I, II, III, IV": "Pāli cơ bản I, II, III, IV",
+    "Nissayamuttaka Basic/ Year 1, Semester 1 & 2, Year 2, Semester 1 & 2": "Nissayamuttaka Cơ bản: Năm 1, Học kỳ 1 & 2, Năm 2, Học kỳ 1 & 2",
+    "360 Lectures (45 minutes each)": "360 tiết (mỗi tiết 45 phút)",
+    "Pāli & Language Studies": "Pāli & Ngôn ngữ",
+    "Traditional Pali Grammar I, II, III, IV, V": "Ngữ pháp Pāli truyền thống I, II, III, IV, V",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2, Year 2, Semester 1 & 2, Year 3, Semester 1": "Nissayamuttaka Nâng cao: Năm 1, Học kỳ 1 & 2, Năm 2, Học kỳ 1 & 2, Năm 3, Học kỳ 1",
+    "150 Lectures (45 minutes each)": "150 tiết (mỗi tiết 45 phút)",
+    "Pali Reading I, II, III, IV, V": "Đọc Pāli I, II, III, IV, V",
+    "Ancient Burmese Approaches to Buddhist Textual Analysis I, II": "Phương pháp phân tích văn bản Phật giáo cổ truyền Myanmar I, II",
+    "Nissayamuttaka Advanced/ Year 3, Semester 2, Year 4, Semester 1": "Nissayamuttaka Nâng cao: Năm 3, Học kỳ 2, Năm 4, Học kỳ 1",
+    "Kasiṇa Medition I, II": "Thiền Kasiṇa I, II",
+    "Meditation Studies": "Thiền học",
+    "20 Lectures (45 minutes each)": "20 tiết (mỗi tiết 45 phút)",
+    "Four Sublime Meditation": "Bốn Phạm trú",
+    "Recollection of Death and Perception on Repulsiveness of Food": "Niệm sự chết và Quán tưởng vật thực đáng nhờm gớm",
+    "Advanced Studies of Vipassanā I, II, III, IV": "Thiền quán nâng cao I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1 & 2,\nYear 4, Semester 1 & 2.": "Nissayamuttaka Nâng cao: Năm 3, Học kỳ 1 & 2, Năm 4, Học kỳ 1 & 2",
+    "Nissayamuttaka Basic and Advanced (throughout the six years)": "Nissayamuttaka Cơ bản và Nâng cao (suốt sáu năm)",
+    "288 hours": "288 giờ",
+    "Participation in Meditation Sessions 100%": "Tham gia các buổi thiền 100%",
+    "Spiritual Practice & Monastic Training": "Tu tập tâm linh & Rèn luyện nếp sống tu viện",
+    "Participation in Daily Chanting 100%": "Tham gia tụng kinh hằng ngày 100%",
+    "Completion of Assigned Duties 100%": "Hoàn thành phận sự được giao 100%",
+    "Monastic Skills and Crafts": "Kỹ năng và nghề thủ công trong tu viện",
+    "Nissayamuttaka Advanced (throughout the four years)": "Nissayamuttaka Nâng cao (suốt bốn năm)",
+    "Project Report 30%, Task Completion 70%": "Báo cáo dự án 30%, hoàn thành công việc 70%",
+    "From NM11SM01 to NM/62SM01 (twelve semesters)": "NM11SM01 – NM/62SM01 (12 học kỳ)",
+    "From NM11SM02 to NM/62SM02 (twelve semesters)": "NM11SM02 – NM/62SM02 (12 học kỳ)",
+    "From NM/11SM03 to NM/62SM03 (twelve semesters)": "NM/11SM03 – NM/62SM03 (12 học kỳ)",
+    "From NM/31SM04 to  NM/62SM04 (eight semesters)": "NM/31SM04 – NM/62SM04 (8 học kỳ)"
+  },
+  "courses": {
+    "NM/11FA01": {
+      "description": "Khóa học làm sáng tỏ các khái niệm về thực tại tối hậu trong giáo lý Theravāda, bao gồm cả Kinh và Vi Diệu Pháp. Xuyên suốt khóa học là cái nhìn tổng quan về các pháp chân đế (Paramatthadhamma) gồm tâm, tâm sở, sắc pháp và pháp vô vi (Asaṅkhatadhātu) là Niết-bàn. Khóa học cũng bàn đến những chủ đề ít được nhắc tới nhưng rất quan trọng trong siêu hình học Theravāda như Paramatthajātika (Anusaya, Vāsanā, Kammasatti), Anuppannadhamma, Bhava, Dhammatā, Ekatta Naya và Nānatta Naya.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể:\nNhận biết các pháp chân đế trong giáo lý Theravāda.\nThấy được tầm quan trọng của các khái niệm như Paramatthadhamma, Paramatthajātika và Anuppannadhamma.\nHiểu các loại vô vi (Asaṅkhata) trong giáo lý Theravāda như Tadaṅga Nibbāna, Vikkhambhana Nibbāna và Samuccheda Nibbāna.\nPhân biệt các bài pháp thuyết theo Ekatta Naya và Nānatta Naya.",
+      "topics": "Dẫn nhập về thực tại tối hậu, Paramatthadhamma, Paramatthajātika, Anuppannadhamma, Asaṅkhata, Anipphannarūpa, Ajatākāsa, Bhava, Dhammatā, Ekatta Naya, Nānatta Naya."
+    },
+    "NM/12FA03": {
+      "description": "Khóa học giải thích chi tiết toàn bộ 52 tâm sở trong Theravāda. Đặc tính, chức năng, sự biểu hiện và nhân cần thiết của từng tâm sở được trình bày dựa trên các Chú giải. Khóa học cũng dạy về sự phân bố của các tâm sở trong các loại tâm và sự phối hợp của các tâm sở trong từng tâm.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể nhận biết từng tâm sở và cách phân loại. Tăng sinh cũng cần thành thạo việc liệt kê các tâm phối hợp với mỗi tâm sở (sampayoga naya) và các tâm sở có trong mỗi tâm (saṅgaha naya)."
+    },
+    "NM/11FA02": {
+      "description": "Khóa học đi sâu vào các khái niệm về tâm thức trong giáo lý Theravāda. Nội dung gồm những đặc tính ít được bàn đến của tâm như paricchijja gahaṇa, upaladdhi và upadhāraṇa, tính sát-na, nội dung tâm và đối tượng, kinh nghiệm chủ quan, v.v. Tăng sinh cũng được rèn luyện cách phân loại và liệt kê các tâm theo phương pháp Vi Diệu Pháp.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể:\nHiểu rộng hơn về tâm, các đặc tính, chức năng và cách phân loại tâm.",
+      "topics": "Citta, mano và viññāṇa, tính sát-na của tâm, nội dung tâm và đối tượng, kinh nghiệm chủ quan, phân loại tâm."
+    },
+    "NM/21FA04": {
+      "description": "Trong khóa học này, mỗi tâm được phân tích theo sáu khía cạnh: nhân (hetu), thọ (vedanā), chức năng (kicca), môn (dvāra), cảnh (ārammaṇa) và vật (vatthu).",
+      "outcomes": "Sau khóa học, Tăng sinh có thể giải thích từng tâm theo sáu cách: theo nhân (hetu), thọ (vedanā), chức năng (kicca), môn (dvāra), cảnh (ārammaṇa) và vật (vatthu)."
+    },
+    "NM/21FA05": {
+      "description": "Khóa học giải thích 28 sắc pháp trong giáo lý Theravāda, cách phân loại, nguồn gốc sinh khởi và các tổng hợp sắc (rūpakalāpa).",
+      "outcomes": "Sau khóa học, Tăng sinh có hiểu biết căn bản về sắc pháp theo Theravāda, có thể phân loại sắc pháp và nắm được nguồn gốc cùng các tổng hợp sắc."
+    },
+    "NM/31FA06,  NM/32FA06": {
+      "description": "Khóa học trình bày cách danh và sắc hiện hữu theo Theravāda. Trọng tâm là các lộ trình tâm (cittavīthi) và tâm ngoài lộ trình (vīthimutta). Khái niệm nghiệp cũng được bàn đến qua 16 đề mục trong Abhidhammatthasaṅgaha. Ngoài ra, khóa học trình bày các loại danh và sắc có trong 31 cõi.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu sâu hơn về lộ trình tâm, các tâm tái tục (paṭisandhi), hữu phần (bhavaṅga) và tử (cuti), hiện tượng chết và tái sinh, cùng nghiệp. Tăng sinh cũng có thể liệt kê danh và sắc trong mỗi cõi.",
+      "topics": "Lộ trình tâm (Cittavīthi), tâm ngoài lộ trình (Vīthimuttakacitta), 16 đề mục về nghiệp, danh và sắc trong mỗi cõi, chết và tái sinh."
+    },
+    "NM/22FA07, NM/52FA07": {
+      "description": "Khóa học bàn về các khái niệm chính của tính nhân duyên trong giáo lý Theravāda. Duyên khởi (Paṭiccasamuppāda) được trình bày chi tiết. Ngoài ra, 24 duyên (paccaya) được giảng dạy kỹ lưỡng, làm rõ pháp làm duyên (paccaya), pháp do duyên sinh (paccayuppanna) và năng lực của duyên (paccayasatti).",
+      "outcomes": "Sau khóa học, Tăng sinh nắm được nền tảng của tính nhân duyên trong Theravāda, có thể giải thích thấu đáo Duyên khởi, đặc biệt theo cách tiếp cận Vi Diệu Pháp, và liệt kê các duyên, quả và năng lực duyên liên quan đến 24 duyên.",
+      "topics": "Dẫn nhập về tính nhân duyên, Duyên khởi (Paṭiccasamuppāda), các khía cạnh của 24 duyên (paccaya)"
+    },
+    "NM/22FA08": {
+      "description": "Khóa học bàn về trạng thái vô vi, đối lập với các pháp hữu vi. Các chủ đề như sammutinibbāna, tadaṅganibbāna, vikkhambhananibbāna, samucchedanibbāna và nissaraṇanibbāna cũng được trình bày theo giáo lý Theravāda.",
+      "outcomes": "Sau khóa học, Tăng sinh có kiến thức rộng hơn về các trạng thái vô vi trong Theravāda.",
+      "topics": "Đặc tính của trạng thái vô vi, Sammutinibbāna, Tadaṅganibbāna, Vikkhambhananibbāna, Samucchedanibbāna, Nissaraṇanibbāna."
+    },
+    "NM/32FA09": {
+      "description": "Khóa học trình bày cách bốn pháp chân đế được phân loại thành nhiều đề mục trong Abhidhammatthasaṅgaha.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể giải thích ý nghĩa chân đế của các thuật ngữ trong những nhóm như lậu hoặc (āsava), bộc lưu (ogha), phối (yoga), v.v."
+    },
+    "NM/41FA10,  NM/42FA10": {
+      "description": "Khóa học bàn về các đề mục căn bản của bộ Dhammasaṅgaṇī, gọi là Tikamātikā và Dukamātikā, xét theo ý nghĩa chân đế và cách phân loại theo uẩn (khandha), xứ (āyatana), giới (dhātu) và đế (sacca).",
+      "outcomes": "Sau khóa học, Tăng sinh có thể giải thích từng đề mục (mātikā) cùng các pháp chân đế tương ứng, và phân loại các pháp ấy theo uẩn, xứ, giới và đế."
+    },
+    "NM/51FA13": {
+      "description": "Khóa học giảng dạy 14 chương của bộ Dhātukathā, qua đó trình bày sự thâu nhiếp các pháp vào uẩn, xứ, giới và sự tương ưng của các danh pháp.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu được 14 chương của bộ Dhātukathā.",
+      "topics": "14 đề mục của Dhātukathā"
+    },
+    "NM/61FA17,  NM/62FA17": {
+      "description": "Khóa học giảng dạy bảy phần (vāra) của Kusalattika Paṭṭhāna. Phần Pañhāvāra được trình bày cùng các ứng dụng thực tế.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu được bảy phần (vāra) của Kusalattika Paṭṭhāna.",
+      "topics": "Bảy phần (vāra) của Kusalattika Paṭṭhāna."
+    },
+    "NM/11V01": {
+      "description": "Khóa học bàn về những điều học quan trọng nhất trong đời sống Tăng sĩ theo Tạng Luật, Chú giải và Phụ chú giải. Vì vi phạm bất kỳ điều nào trong số này đều làm mất tư cách Tỳ-khưu, chư Tăng cần hiểu sâu về chúng. Khóa học trình bày mọi điểm thiết yếu liên quan đến các giới Pārājika để chư Tăng điều chỉnh hành vi cho phù hợp. Các tình huống thực tế có thể dẫn đến vi phạm cũng được thảo luận theo truyền thống Luật Theravāda.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể phân biệt trường hợp phạm và không phạm đối với bốn giới pārājika, lý do chế định, các chi phần cấu thành sự vi phạm và nhiều điểm quan trọng khác."
+    },
+    "NM/12V02": {
+      "description": "Khóa học làm sáng tỏ mười ba điều học saṅghādisesa liên quan đến phẩm hạnh của chư Tăng theo Tạng Luật, Chú giải và Phụ chú giải. Đây là nhóm tội nặng thứ hai trong Luật Tỳ-khưu, nên chư Tăng cần hiểu rõ để tránh các hình phạt mà Đức Phật đã quy định. Khóa học chú trọng đến việc chế định, trường hợp phạm, không phạm, các chi phần và nhiều điểm liên quan khác.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu sâu hơn về mười ba điều học saṅghādisesa: việc chế định, trường hợp phạm, không phạm, các chi phần và những quan điểm khác nhau trong truyền thống.",
+      "topics": "13 điều học Saṅghādisesa."
+    },
+    "NM/21V03": {
+      "description": "Khóa học bàn về 30 điều học nissaggiya pācittiya, chủ yếu liên quan đến vật dụng của chư Tăng, theo Tạng Luật, Chú giải và Phụ chú giải. Vì việc tìm kiếm, nhận, làm ra và sử dụng các vật dụng hợp luật gắn liền với giới hạnh, chư Tăng cần hiểu rõ những điều học này. Các điều học về tiền bạc được đặc biệt chú trọng, giúp chư Tăng giữ gìn tinh thần của đời sống xuất gia bằng cách không cầm giữ tiền. Khóa học cũng thảo luận cách áp dụng thực tế trong việc xử lý vấn đề tiền bạc khi quản lý tu viện và việc có được vật dụng cá nhân hợp luật.",
+      "outcomes": "Sau khóa học, Tăng sinh biết cách tìm kiếm, nhận, làm ra và sử dụng vật dụng đúng theo Luật, cùng những điểm liên quan đến tiền bạc trong hệ thống tu viện và đời sống cá nhân của chư Tăng.",
+      "topics": "30 điều học Nissaggiya."
+    },
+    "NM/31V04,  NM/32V04,  NM/41V04,  NM/42V04": {
+      "description": "Khóa học bàn về 92 điều học pācittiya liên quan đến hành vi của chư Tăng, việc quản lý tu viện, sử dụng vật dụng, v.v. theo Tạng Luật, Chú giải và Phụ chú giải. Giới hạnh của Tỳ-khưu bao quát nhiều mặt của đời sống, vì vậy chư Tăng cần học kỹ mọi điều học do Đức Phật chế định để giới được thanh tịnh, không tì vết. Khóa học đáp ứng yêu cầu ấy bằng việc trình bày chi tiết toàn bộ 92 điều học pācittiya.",
+      "outcomes": "Sau khóa học, Tăng sinh nắm vững cả 92 điều học cùng câu chuyện duyên khởi, trường hợp phạm, không phạm, các chi phần và nhiều điểm khác.",
+      "topics": "92 điều học Pācittiya."
+    },
+    "NM/22V05": {
+      "description": "Khóa học bàn về bốn điều học pāṭidesanīya, 75 điều học sekhiya và bảy cách giải quyết tranh sự (adhikaraṇa, những việc liên quan đến Luật cần được giải quyết). Để giữ giới không tì vết, chư Tăng phải tuân thủ cả những điều nhỏ nhặt do Đức Phật chế định. Hơn nữa, chư Tăng cần biết chính xác thủ tục giải quyết các tranh sự theo Luật để Tăng đoàn vận hành hài hòa. Khóa học trình bày bảy cách giải quyết ấy (adhikaraṇasamatha).",
+      "outcomes": "Sau khóa học, Tăng sinh nắm được câu chuyện duyên khởi, trường hợp phạm, không phạm, các chi phần vi phạm và những quan điểm khác nhau trong truyền thống về các điều học pāṭidesanīya và sekhiya. Tăng sinh cũng có thể nhận ra cách phù hợp nhất để giải quyết từng vấn đề về Luật."
+    },
+    "NM/11V06,  NM/12V06": {
+      "description": "Khóa học bàn về mọi chi tiết lớn nhỏ của việc xuất gia và thọ giới của Sa-di, Tỳ-khưu, Sikkhamānā và Tỳ-khưu-ni. Nội dung gồm điều kiện thọ giới, thủ tục thọ giới, thủ tục hoàn tục, việc nương nhờ thầy (nissaya), điều kiện để được sống độc lập (nissayamuttaka) và điều kiện để làm thầy (parisupaṭṭhāka). Kiến thức về thọ giới là thiết yếu để duy trì sự thanh tịnh của dòng truyền thừa Tăng đoàn.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được các điều kiện và nắm vững thủ tục của mọi loại xuất gia, thọ giới.",
+      "topics": "Điều kiện thọ giới, xuất gia Sa-di, thọ giới Tỳ-khưu, thọ giới Sikkhamānā, thọ giới Tỳ-khưu-ni, hoàn tục, nương nhờ thầy, trở thành vị độc lập và điều kiện để làm thầy."
+    },
+    "NM/21V07": {
+      "description": "Khóa học làm sáng tỏ hai Tăng sự nổi bật nhất trong Giáo pháp là Uposatha và Pavāraṇa, vốn thiết yếu cho sự hòa hợp của Tăng đoàn và sự thanh tịnh trong phẩm hạnh của chư Tăng. Tăng sinh cũng được giới thiệu các khái niệm Vinaya (Luật), Pātimokkha (Giới bổn), sikkhāpada (điều học) và āpatti (tội).",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu tầm quan trọng và thủ tục của Uposatha và Pavāraṇa.",
+      "topics": "Vinaya (Luật), Pātimokkha (Giới bổn), Sikkhāpada (điều học), Āpatti (tội), Uposatha, Pavāraṇa, Uposathaṭṭhapana và Pavāraṇaṭṭhapana."
+    },
+    "NM/22V08": {
+      "description": "Khóa học làm sáng tỏ hai Tăng sự quan trọng trong Luật Tỳ-khưu: vassūpagamana (vào an cư mùa mưa) và kaṭhina (dâng y Kaṭhina). Nội dung gồm thủ tục chính xác của việc an cư, việc đứt an cư và những nơi được phép an cư. Ngoài ra, khóa học trình bày đặc điểm của y Kaṭhina, thủ tục trải y Kaṭhina, quả báu của y Kaṭhina đối với chư Tăng và những trường hợp mất các quả báu ấy.",
+      "outcomes": "Sau khóa học, Tăng sinh biết chính xác thủ tục vào an cư, cách tránh đứt an cư và các điều kiện để an cư. Tăng sinh cũng nhận biết được đặc điểm của y Kaṭhina, thủ tục của lễ Kaṭhina, quả báu của y Kaṭhina và những trường hợp mất các quả báu ấy.",
+      "topics": "Vào an cư, nơi an cư, đứt an cư (vassaccheda), y Kaṭhina, Tăng sự dâng y Kaṭhina (Kaṭhinadāna Vinayakamma), quả báu Kaṭhina (Kaṭhinānisaṃsa) và việc mất quả báu Kaṭhina."
+    },
+    "NM/31V09": {
+      "description": "Khóa học trình bày toàn bộ mười bốn phận sự trong tu viện do Đức Phật dạy trong Cuḷavaggapāḷi. Nội dung gồm cách thực hành chính xác từng phận sự, các tội phát sinh khi cố ý bỏ qua hoặc làm sai và tầm quan trọng của việc chu toàn các phận sự ấy. Khóa “Thực hành phận sự tu viện” (SM03) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện” giúp khóa học này thực tế và sinh động hơn.",
+      "outcomes": "Sau khóa học, Tăng sinh biết chính xác cách thực hành 14 phận sự tu viện, các tội liên quan và lợi ích của việc chu toàn phận sự. Khi học song song với khóa “Thực hành phận sự tu viện” (SM03), Tăng sinh có được cả hiểu biết lý thuyết lẫn kinh nghiệm thực tế.",
+      "topics": "14 phận sự tu viện trong Vattakkhandhaka."
+    },
+    "NM/32V10": {
+      "description": "Khóa học trình bày chi tiết về y của chư Tăng Ni: sự phát triển của y, những đặc điểm thiết yếu, cách may và nhiều điểm liên quan khác. Khóa “Kỹ năng và nghề thủ công trong tu viện” (SM04) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện” hướng dẫn Tăng sinh áp dụng kiến thức này vào việc may y.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu được sự phát triển của y, những đặc điểm thiết yếu, cách may y và nhiều điểm khác liên quan. Khi học song song với khóa “Kỹ năng và nghề thủ công trong tu viện” (SM04), Tăng sinh có được cả hiểu biết lý thuyết lẫn kinh nghiệm thực tế về việc may y.",
+      "topics": "Chín loại y, lịch sử và sự phát triển của y, đặc điểm y của Tỳ-khưu, cách may y và các điểm khác liên quan đến y."
+    },
+    "NM/41V11": {
+      "description": "Khóa học trình bày chi tiết về chỗ ở của chư Tăng: lịch sử phát triển, các Tăng sự liên quan và nhiều điều học khác về chỗ ở.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu được sự phát triển của chỗ ở trong tu viện, các tội và Tăng sự liên quan, cùng nhiều điểm khác trong việc xây dựng và sử dụng chỗ ở.",
+      "topics": "Dẫn nhập về chỗ ở trong tu viện, sự phát triển của chỗ ở, các tội liên quan, các Tăng sự liên quan và những điểm khác về chỗ ở."
+    },
+    "NM/42V12": {
+      "description": "Khóa học tập trung vào cách phân loại các món ăn được, các loại thuốc và phương pháp trị bệnh do Đức Phật chỉ dạy. Ngoài ra, khóa học dạy về các hình thức cúng dường vật thực như saṅghika dāna, uddesa bhatta, v.v.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu cách phân loại món ăn trong Luật, các loại thuốc và cách trị bệnh do Đức Phật chỉ dạy, các tội liên quan đến vật thực, và nhận biết những hình thức cúng dường vật thực trong Giáo pháp.",
+      "topics": "Phân loại món ăn, các loại thuốc và cách trị bệnh do Đức Phật chỉ dạy, các hình thức cúng dường vật thực"
+    },
+    "NM/51V13": {
+      "description": "Khóa học tập trung vào những điều học linh tinh trong Khuddakavatthukkhandhaka và Cammakkhandhaka. Để sống đời xuất gia thanh tịnh, chư Tăng cần biết cả những điều học nhỏ nhặt nhất do Đức Phật dạy. Khóa học này cung cấp kiến thức ấy.",
+      "outcomes": "Sau khóa học, Tăng sinh có kiến thức về những điều học linh tinh trong Khuddakavatthukkhandhaka và Cammakkhandhaka.",
+      "topics": "Khuddakavatthukkhandhaka và Cammakkhandhaka"
+    },
+    "NM/51V14,  NM/52V14,  NM/61V14,  NM/62V14": {
+      "description": "Khóa học giảng dạy 311 điều học trong Giới bổn Tỳ-khưu-ni (Bhikkhunī Pātimokkha), chủ yếu là những điều được chế định riêng cho Tỳ-khưu-ni. Những điều học của Tỳ-khưu-ni có liên quan đến Tỳ-khưu cũng được bàn đến.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được những điều học dành riêng cho Tỳ-khưu-ni và những điều trong số đó có liên quan đến Tỳ-khưu."
+    },
+    "NM/52V15": {
+      "description": "Khóa học trình bày việc thành lập Ni đoàn với sự chế định tám Trọng pháp (aṭṭhagarudhamma), cùng các điều luật dành cho Tỳ-khưu-ni trong Bhikkhunīkhandhaka.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu được sự ra đời và phát triển của Ni đoàn Theravāda, đồng thời nắm vững mọi điều học do Đức Phật chế định trong Khandhaka.",
+      "topics": "Sự thành lập Ni đoàn, tám Trọng pháp, các điều luật Khandhaka dành cho Tỳ-khưu-ni."
+    },
+    "NM/61V16,  NM/62V16": {
+      "description": "Khóa học tập trung vào Sīmā (khu vực để Tăng hòa hợp thực hiện các Tăng sự) và vinayakamma (bốn loại Tăng sự). Để dòng truyền thừa Tăng đoàn được thanh tịnh, các Tăng sự phải được thực hiện đúng đắn. Khóa học cung cấp mọi kiến thức cần thiết để thực hiện chính xác các Tăng sự, cũng như cách kết sīmā đúng pháp. Các thủ tục parivāsa, mānatta, abbhāna và quy trình thanh tịnh tội saṅghādisesa được đặc biệt chú trọng. Vì mọi hoạt động tại IIT đều theo Luật, chư Tăng sẽ có kinh nghiệm thực tế về nhiều Tăng sự khác nhau.",
+      "outcomes": "Sau khóa học, Tăng sinh biết cách kết sīmā và thực hiện đúng mọi Tăng sự, nhận ra khiếm khuyết của những sīmā kết sai và những Tăng sự làm sai, đồng thời nắm được quy trình thực tế để thanh tịnh tội saṅghādisesa.",
+      "topics": "Sīmā, việc kết Sīmā, khiếm khuyết của Sīmā, bốn loại Tăng sự, Parivāsa, Mānatta và Abbhāna."
+    },
+    "NM/11S01": {
+      "description": "Khóa học giảng dạy những khái niệm căn bản của Phật giáo như Tam bảo, ba loại cetiya, mười bất thiện nghiệp và mười phước sự.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được ân đức Tam bảo, đặc điểm của ba loại cetiya, và khái niệm thiện, bất thiện trong giáo lý Theravāda.",
+      "topics": "Tam bảo, ba loại cetiya, mười bất thiện nghiệp và mười phước sự."
+    },
+    "NM/22S02": {
+      "description": "Khóa học bàn về đạo đức cá nhân đối với gia đình, bạn bè, xã hội và các chúng sinh khác, dựa trên kinh Maṅgalasutta và Siṅgālovādasutta.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được 38 điều hạnh phúc trong kinh Maṅgalasutta và trách nhiệm qua lại giữa con người với nhau trong kinh Siṅgālovādasutta."
+    },
+    "NM/41S03": {
+      "description": "Khóa học bàn về bố thí (dāna), một trong những trụ cột của sự thực hành Phật pháp, dựa trên nhiều bài kinh trong Tạng Kinh. Đặc biệt, khóa học làm rõ những nguyên lý căn bản của Theravāda về bố thí.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu rõ giáo lý căn bản về bố thí và biết nhiều bài kinh liên quan.",
+      "topics": "Āmisadāna, Dhammadāna, Abhayadāna, Sappurisadānasutta, Dakkhiṇāvibhaṅgasutta, Velāmasutta, Kāladānasutta, Dānasutta trong Itivuttaka."
+    },
+    "NM/42S04": {
+      "description": "Khóa học bàn về giới (sīla), nền tảng của mọi sự tu tập trong Phật giáo, dựa trên nhiều bài kinh, các Chú giải và bộ Thanh Tịnh Đạo. Những nguyên lý căn bản của Theravāda về giới cũng được làm rõ.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu rộng về giới và cách phân loại theo truyền thống Theravāda, đặc biệt là tứ thanh tịnh giới: pātimokkhasaṃvarasīla, indriyasaṃvarasīla, ājīvapārisuddhisīla và paccayasannissitasīla.",
+      "topics": "Đặc tính của giới, phân loại giới, Pātimokkhasaṃvarasīla, Indriyasaṃvarasīla, Ājīvapārisuddhisīla và Paccayasannissitasīla, lợi ích của giới, các bài kinh về giới"
+    },
+    "NM/51S05": {
+      "description": "Khóa học trình bày các hạnh đầu-đà (Dhutaṅga) được chư Tăng Theravāda giới đức hành trì. Mọi thông tin quan trọng về đầu-đà trong Thanh Tịnh Đạo và Phụ chú giải đều được bàn đến, gồm cách thọ trì, các mức độ nghiêm ngặt, cách áp dụng thực tế, v.v. Nếp sống theo Luật tại Viện giúp Tăng sinh có thể thực sự thọ trì một số hạnh đầu-đà.\nNgoài các hạnh đầu-đà, khóa học còn bàn về một số pháp tu rất nghiêm khắc như Nālaka Paṭipadā và Gatapaccāgatavatta, qua đó làm sáng tỏ những pháp tu cổ truyền của Theravāda.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được cách thọ trì và áp dụng thực tế các hạnh đầu-đà. Tăng sinh cũng được kỳ vọng đem kiến thức ấy vào thực hành để trực tiếp cảm nhận lợi ích tâm linh.",
+      "topics": "13 hạnh đầu-đà, Nālaka Paṭipadā, Gatapaccāgatavatta."
+    },
+    "NM/52S06": {
+      "description": "Khóa học trình bày sự nguy hại của dục lạc trong vòng luân hồi theo giáo lý Theravāda. Bốn cõi khổ là niraya (địa ngục), tiracchāna (súc sinh), pettivisaya (ngạ quỷ) và asurakāya (a-tu-la) được đặc biệt chú trọng. Khóa học cũng giảng về các nỗi khổ trong những cõi ấy và nỗi khổ chung mà mọi chúng sinh trong luân hồi phải chịu.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận ra sự nguy hại của dục lạc, biết những gì Theravāda dạy về các cõi khổ cùng nỗi khổ riêng của từng cõi, và hiểu được sự nguy hiểm của việc làm bất thiện.",
+      "topics": "Sự nguy hại của dục lạc, bốn cõi khổ, nỗi khổ riêng của các cõi khổ, nỗi khổ chung của mọi hình thức hiện hữu"
+    },
+    "NM/61S07": {
+      "description": "Khóa học bàn về lợi ích của việc từ bỏ tham ái và dục lạc, dựa trên nhiều bài kinh do Đức Phật thuyết. Khóa học cũng trình bày 13 hạnh đầu-đà (dhutaṅga) theo Thanh Tịnh Đạo và tầm quan trọng của sự giải thoát khỏi luân hồi.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận ra lợi ích của việc không còn tham ái và dục lạc, đồng thời nắm vững cách thực hành các hạnh đầu-đà.",
+      "topics": "Lợi ích của sự xuất ly, các bài kinh về lợi ích của xuất ly (Nekkhamma), 13 hạnh đầu-đà"
+    },
+    "NM/62S08": {
+      "description": "Khóa học bàn về giáo lý cốt lõi nhất của Đức Phật là Tứ Thánh Đế, dựa trên kinh Dhammacakkappavattana và Chú giải.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu sâu hơn về từng Thánh đế dựa trên nền tảng giáo lý Theravāda.",
+      "topics": "Khổ đế (Dukkha Sacca), Tập đế (Samudaya Sacca), Diệt đế (Nirodha Sacca), Đạo đế (Magga Sacca)."
+    },
+    "NM/12S09, NM/21S09": {
+      "description": "Khóa học kể về cuộc đời của bảy vị Chánh Đẳng Giác gần đây nhất, một số vị Phật Độc Giác, hai vị Thượng thủ Thinh văn, một số vị Đại đệ tử, các Tỳ-khưu-ni nổi bật và một số nam nữ cư sĩ nổi tiếng, là tấm gương cho người con Phật. Khóa học dựa trên Buddhavaṃsapāḷi, Apadānapāḷi và các Chú giải, đồng thời tham khảo nhiều từ Chú giải Tăng Chi Bộ.",
+      "outcomes": "Sau khóa học, Tăng sinh biết về một số vị Phật, Phật Độc Giác, A-la-hán và bậc Thánh, những vị có phẩm hạnh mà Tăng sinh được kỳ vọng noi theo.",
+      "topics": "Bảy vị Phật, các vị Phật Độc Giác, hai vị Thượng thủ Thinh văn, các vị Đại đệ tử, các Tỳ-khưu-ni nổi bật, nam nữ cư sĩ nổi tiếng"
+    },
+    "NM/31S14,  NM/32S14": {
+      "description": "Khóa học bàn về một số bài kinh nổi bật trong Khuddakapāṭhapāḷi: Metta Sutta, Ratana Sutta, Tirokuṭṭa Sutta và Nidhikaṇḍa Sutta.",
+      "outcomes": "Sau khóa học, Tăng sinh nắm được giáo lý căn bản trong Metta Sutta, ân đức Tam bảo trong Ratana Sutta, lời dạy về ngạ quỷ và việc hồi hướng phước trong Tirokuṭṭa Sutta, cùng tầm quan trọng của việc tạo phước trong Nidhikaṇḍa Sutta."
+    },
+    "NM/11PL01, NM/12PL01, NM/21PL01, NM/22PL01": {
+      "description": "Khóa học trang bị kỹ năng ngôn ngữ Pāḷi căn bản, bao gồm cả bảy phần của ngữ pháp. Tăng sinh cũng phải đọc một lượng đáng kể văn bản Pāḷi trong hai năm của khóa học.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể đọc những bài kinh đơn giản và các câu chuyện trong Chú giải như Chú giải Dhammapada và Chú giải Jātaka, viết bài luận bằng tiếng Pāḷi về nhiều chủ đề, và có kiến thức trung cấp về bảy phần của ngữ pháp Pāḷi: Sandhi, Nāma, Kāraka, Samāsa, Taddhita, Ākhyāta và Kitaka.",
+      "topics": "Các cách, đuôi động từ, biến cách, Sandhi, thể bị động, căn động từ, tiểu từ, tiếp đầu ngữ, số, Kāraka, Samāsa, Taddhita, Kitaka, bài tập đọc"
+    },
+    "NM/31PL02, NM/32PL02,  NM/41PL02,  NM/42PL02,  NM/51PL02": {
+      "description": "Khóa học trình bày cả bảy phần của ngữ pháp Pāḷi dựa trên Niruttidīpanī, có tham chiếu Kaccāyana, Moggallāna, Rūpasiddhi và Saddanīti.",
+      "outcomes": "Sau khóa học, Tăng sinh có kiến thức sâu về ngữ pháp Pāḷi và cách tiếp cận của các truyền thống Pāḷi khác nhau, đồng thời nhận ra được ngữ pháp trong bất kỳ văn bản Pāḷi nào.",
+      "topics": "Sandhi, Nāma, Kāraka, Samāsa, Taddhita, Ākhyāta và Kitaka."
+    },
+    "NM/31PL03, NM/32PL03,  NM/41PL03,  NM/42PL03,  NM/51PL03": {
+      "description": "Trong khóa học kéo dài năm học kỳ này, Tăng sinh được giới thiệu nhiều văn bản Pāḷi trong Tam tạng, Chú giải và Phụ chú giải. Phần lớn văn bản được phân tích kỹ về ngữ pháp. Đồng thời, Tăng sinh cũng được rèn luyện khả năng đọc tự do các văn bản Pāḷi.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể đọc mọi loại văn bản Pāḷi, khi cần thì dùng thêm từ điển, và phát triển kỹ năng đọc tự do cũng như đọc phân tích.",
+      "topics": "Các văn bản chọn lọc từ Tam tạng, Chú giải và Phụ chú giải"
+    },
+    "NM/61PL04": {
+      "description": "Khóa học giới thiệu các thể loại văn học Pāḷi và những tác giả nổi bật của một số tác phẩm Pāḷi hậu Chánh tạng.",
+      "outcomes": "Sau khóa học, Tăng sinh nhận biết được các tác phẩm Pāḷi theo từng thể loại và có kiến thức căn bản về những tác phẩm, tác giả Pāḷi nổi bật."
+    },
+    "NM/62PL05": {
+      "description": "Khóa học giới thiệu thi luật Pāḷi dựa trên Vuttodaya và Subodhālaṅkāra.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể sáng tác kệ Pāḷi và phân tích các bài kệ trong văn bản Chánh tạng và hậu Chánh tạng.",
+      "topics": "Vuttodaya, các phần chọn lọc của Subodhālaṅkāra"
+    },
+    "NM/52PL06, NM/61PL06": {
+      "description": "Khóa học giới thiệu các kỹ thuật cổ truyền để phân tích văn bản Chú giải, cùng cách áp dụng những phương pháp trong Nettippakaraṇa vào giáo lý Theravāda.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể phân tích sâu văn bản Chú giải mà không trái với giáo lý căn bản Theravāda và ngữ pháp Pāḷi. Tăng sinh cũng nhận biết và gọi tên được từng loại câu trong Chú giải như daḷhīkaraṇa, tappākaṭīkaraṇa, vitthāra, anvaya và byatireka.",
+      "topics": "Atthayojanā, Vākyapabheda, Vākyadosa, Saṃvaṇṇanā, Nettinaya, v.v."
+    },
+    "NM/31M01, NM32M01": {
+      "description": "Trong khóa học này, Tăng sinh được dạy về thiền kasiṇa theo Thanh Tịnh Đạo. Khóa học hướng dẫn cách làm vật kasiṇa chuẩn bị, kèm bài tập thực hành làm một số vật ấy. Khóa học trình bày mọi bước để đạt năm tầng thiền sắc giới (rūpāvacara jhāna) và cả bốn tầng thiền vô sắc (arūpāvacara jhāna). Các phương pháp phát triển và thuần thục thắng trí (abhiññāṇa) trong Thanh Tịnh Đạo cũng được giảng dạy.",
+      "outcomes": "Sau khóa học, Tăng sinh có đủ kiến thức để theo đuổi thiền kasiṇa cho đến khi đắc thiền và thậm chí đạt thắng trí.",
+      "topics": "Thiền kasiṇa đất (Paṭhavikasiṇa), các đề mục kasiṇa còn lại, lợi ích của thiền kasiṇa, bốn thiền vô sắc, thắng trí."
+    },
+    "NM/41M02": {
+      "description": "Khóa học trang bị mọi kiến thức cần thiết để phát triển định trên mười loại tử thi (dasa asubha) theo Thanh Tịnh Đạo.",
+      "outcomes": "Sau khóa học, Tăng sinh có kiến thức để thực hành thiền bất tịnh (asubha).",
+      "topics": "Phương pháp thiền trên mười loại tử thi"
+    },
+    "NM/41M03": {
+      "description": "Khóa học trang bị kiến thức cần thiết để thực hành bảy pháp tùy niệm (satta anussati bhāvanā) theo Thanh Tịnh Đạo. Khóa học đi đôi với khóa “Thực hành thiền” (SM01) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện”, giúp kiến thức được áp dụng vào thực tế.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể thực hành đúng bảy pháp tùy niệm theo giáo lý Theravāda. Khi học cùng khóa “Thực hành thiền” (SM01), Tăng sinh có được cả kiến thức lý thuyết lẫn kỹ năng thực hành."
+    },
+    "NM/42M04": {
+      "description": "Khóa học trang bị kiến thức cần thiết để thực hành bốn Phạm trú (brahmavihāra) theo Thanh Tịnh Đạo. Khóa học đi đôi với khóa “Thực hành thiền” (SM01) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện”, giúp kiến thức được áp dụng vào thực tế.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể thực hành đúng bốn Phạm trú theo giáo lý Theravāda. Khi học cùng khóa “Thực hành thiền” (SM01), Tăng sinh có được cả kiến thức lý thuyết lẫn kỹ năng thực hành.",
+      "topics": "Từ (Mettā), Bi (Karuṇā), Hỷ (Muditā), Xả (Upekkhā)"
+    },
+    "NM/42M05": {
+      "description": "Khóa học trang bị kiến thức cần thiết để thực hành niệm sự chết (maraṇānussati) và quán tưởng vật thực đáng nhờm gớm (āhāre paṭikūlasaññā) theo Thanh Tịnh Đạo. Khóa học đi đôi với khóa “Thực hành thiền” (SM01) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện”, giúp kiến thức được áp dụng vào thực tế.",
+      "outcomes": "Sau khóa học, Tăng sinh có thể thực hành đúng pháp niệm sự chết và quán tưởng vật thực đáng nhờm gớm theo giáo lý Theravāda. Khi học cùng khóa “Thực hành thiền” (SM01), Tăng sinh có được cả kiến thức lý thuyết lẫn kỹ năng thực hành.",
+      "topics": "Niệm sự chết, quán tưởng vật thực đáng nhờm gớm"
+    },
+    "NM/51M06": {
+      "description": "Khóa học trình bày kiến thức căn bản cần thiết để hành thiền quán (vipassanā), cùng cái nhìn tổng quan về pháp hành này và một số nguyên lý nền tảng.",
+      "outcomes": "Sau khóa học, Tăng sinh hiểu rõ các thực tại cần quán chiếu trong thiền quán (vipassanābhūmi) và một số nguyên lý nền tảng của pháp hành.",
+      "topics": "Vipassanābhūmi (đối tượng của thiền quán), vượt qua khái niệm chế định (paññattisamatikkamana)."
+    },
+    "NM/51M07, NM/52M07, NM61M07, NM/62M07": {
+      "description": "Khóa học kéo dài ba học kỳ, giảng dạy mọi tuệ minh sát từ diṭṭhivisuddhi đến anulomañāṇa. Phần diṭṭhivisuddhi có giải thích về dhātumanasikāra (tác ý giới). Khóa học đi đôi với khóa “Thực hành thiền” (SM01) thuộc môn “Tu tập tâm linh và rèn luyện nếp sống tu viện”, giúp kiến thức được áp dụng vào thực tế.",
+      "outcomes": "Sau khóa học, Tăng sinh có mọi kiến thức cần thiết để tự mình hành thiền quán đúng đắn. Khi học cùng khóa “Thực hành thiền” (SM01), Tăng sinh có được cả kiến thức lý thuyết lẫn kỹ năng thực hành thiền quán.",
+      "topics": "Diṭṭhivisuddhi, Dhātumanasikāra, Kaṅkhāvitaraṇavisuddhi, Sammasanañāṇa, Maggāmaggañāṇadassanavisuddhi, chín đại tuệ minh sát."
+    },
+    "NM/61M08": {
+      "description": "Khóa học cho biết các thành tựu siêu thế được chứng đắc như thế nào khi thiền quán viên mãn. Nội dung còn gồm sự nhập quả siêu thế (phalasamāpatti), sự sinh khởi của tuệ phản khán (paccavekkhaṇañāṇa) và sự nhập diệt thọ tưởng định (nirodhasamāpatti). Tăng sinh cũng học về những phiền não được đoạn trừ qua từng đạo siêu thế.",
+      "outcomes": "Sau khóa học, Tăng sinh có kiến thức lý thuyết về cách chứng đắc các thành tựu siêu thế và về những phiền não được đoạn trừ khi thiền quán viên mãn.",
+      "topics": "Chứng đắc đạo siêu thế, nhập quả siêu thế (phalasamāpatti), tuệ phản khán (paccavekkhaṇañāṇa), nhập diệt thọ tưởng định (saññāvedayitanirodha/nirodhasamāpatti) và đoạn trừ phiền não (kilesappahāna)."
+    },
+    "From NM11SM01 to NM/62SM01 (twelve semesters)": {
+      "description": "Mục đích duy nhất của đời sống xuất gia trong Phật giáo là đạt đến giải thoát khỏi khổ đau bằng việc thanh lọc tâm và đoạn trừ phiền não, nên chư Tăng cần tạo thói quen hành thiền đều đặn. Khóa học được thiết kế cho mục đích ấy. Mỗi tuần hai lần, một vị thiền sư hướng dẫn Tăng sinh các đề mục thiền chỉ và thiền quán tại thiền đường.",
+      "outcomes": "Sau khóa học, Tăng sinh có được kinh nghiệm thực tế về thiền chỉ và thiền quán, và được kỳ vọng đã hình thành thói quen hành thiền.",
+      "topics": "Niệm hơi thở (ānāpānasati), bốn Phạm trú (brahmavihāra), quán thân bất tịnh (kāyagatāsati), bảy pháp tùy niệm (satta anussati), niệm sự chết (maraṇānussati), quán tưởng vật thực đáng nhờm gớm (āhāre paṭikūlasaññā) và thiền quán (vipassanā)"
+    },
+    "From NM11SM02 to NM/62SM02 (twelve semesters)": {
+      "description": "Đảnh lễ Tam bảo hằng ngày là nếp sống đáng quý của người xuất gia. Việc này nuôi dưỡng các phẩm chất tâm linh như tín, tấn, tuệ, niệm, v.v. Việc đánh giá thời khóa tụng kinh hằng ngày khuyến khích Tăng sinh tham gia với lòng nhiệt thành, đồng thời giúp họ tự nhìn lại sự tiến bộ tâm linh của mình khi kết thúc khóa học.",
+      "outcomes": "Qua khóa học, Tăng sinh hình thành thói quen đảnh lễ Tam bảo đều đặn và nâng cao các phẩm chất tâm linh của mình."
+    },
+    "From NM/11SM03 to NM/62SM03 (twelve semesters)": {
+      "description": "Người xuất gia muốn sống đúng theo Luật thì cần thực hành các phận sự trong tu viện. Khi cùng nhau làm việc và giúp đỡ nhau hằng ngày qua việc chu toàn phận sự, chư Tăng sẽ phát triển những phẩm chất đáng quý. Khóa học được thiết kế để Tăng sinh có cơ hội tham gia nhiều phận sự được dạy trong Tạng Luật, giúp khóa “Phận sự tu viện” (V09) trở nên thực tế và sinh động.",
+      "outcomes": "Qua khóa học, Tăng sinh phát triển kỹ năng chu toàn hiệu quả các phận sự tu viện, cùng những phẩm chất như tâm từ, tâm bi và sự cảm thông với nhau."
+    },
+    "From NM/31SM04 to  NM/62SM04 (eight semesters)": {
+      "description": "Khóa học được thiết kế để phát triển ở Tăng sinh những kỹ năng đặc thù của đời sống tu viện như may y, nhuộm y, nhuộm bát, v.v. Vì những kỹ năng ấy được xem là nơi nương tựa của chư Tăng (nāthakaraṇadhamma), khóa học giúp nâng cao năng lực toàn diện của Tăng sinh.",
+      "outcomes": "Hoàn thành khóa học, Tăng sinh có kỹ năng về các nghề thủ công như may y, nhuộm y, nhuộm bát, v.v."
+    }
+  }
+}

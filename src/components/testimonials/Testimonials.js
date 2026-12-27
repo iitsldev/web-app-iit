@@ -13,7 +13,7 @@ const Testimonials = ({ testimonials }) => {
     <section style={{ background: 'linear-gradient(180deg,#23201b 0%,#3a2f1c 60%,#4a3a1e 100%)', padding: '110px 0', position: 'relative', overflow: 'hidden' }}>
       <div style={{ position: 'absolute', width: 600, height: 600, background: 'radial-gradient(circle,rgba(245,233,201,.14),transparent 70%)', top: -200, right: -200, borderRadius: '50%' }} />
       <Container style={{ maxWidth: 1140, position: 'relative' }}>
-        <SectionHeading light center eyebrow="Voices of peace" title="Stories from our community" lead="Practitioners share how study and meditation changed their lives." />
+        <SectionHeading light center eyebrow={t('home-page:voices_eyebrow')} title={t('home-page:voices_title')} lead={t('home-page:voices_lead')} />
         <Carousel interval={8000} pause="hover" indicators={list.length > 1} controls={list.length > 1}>
           {list.map((item, index) => (
             <Carousel.Item key={index}>
@@ -27,7 +27,7 @@ const Testimonials = ({ testimonials }) => {
                   <div style={{ color: 'rgba(255,255,255,.65)', fontSize: 15, lineHeight: 1.8 }} dangerouslySetInnerHTML={{ __html: sanitizeHtml(item.description || '') }} />
                   <div style={{ marginTop: 24, display: 'flex', alignItems: 'center', gap: 12 }}>
                     <span style={{ width: 40, height: 1.5, background: '#e9d9ae', display: 'inline-block' }} />
-                    <small style={{ letterSpacing: 2, textTransform: 'uppercase', color: '#e9d9ae', fontSize: 12, fontWeight: 700 }}>Community voice · 0{index + 1}</small>
+                    <small style={{ letterSpacing: 2, textTransform: 'uppercase', color: '#e9d9ae', fontSize: 12, fontWeight: 700 }}>{t('home-page:voice_label')} · 0{index + 1}</small>
                   </div>
                 </div>
               </div>

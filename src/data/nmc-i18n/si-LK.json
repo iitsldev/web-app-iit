@@ -1,0 +1,573 @@
+{
+  "terms": {
+    "Nissayamuttaka Programme": "නිශ්‍රය මුක්තක වැඩසටහන",
+    "A Foundational Six-Year Training in Dhamma-Vinaya": "ධර්ම විනය පිළිබඳ සය අවුරුදු පදනම් පුහුණුව",
+    "The compulsory foundation programme for every monk entering the International Institute of Theravada.": "අන්තර්ජාතික ථේරවාද ධර්මායතනයට ඇතුළත් වන සෑම භික්ෂුවකට ම අනිවාර්ය පදනම් වැඩසටහන යි.",
+    "The Nissayamuttaka Programme (NM) is a comprehensive six-year training designed to prepare a monk for independent monastic life — both in personal practice and in Dhamma propagation. It provides theoretical grounding, hands-on experience in Vinaya acts, systematic meditation training, and practical monastic skills.": "නිශ්‍රය මුක්තක වැඩසටහන (NM) යනු පෞද්ගලික පිළිවෙතේ දී මෙන් ම ධර්ම ප්‍රචාරයේ දී ස්වාධීන පැවිදි ජීවිතයකට භික්ෂුවක් සූදානම් කරන සය අවුරුදු පරිපූර්ණ පුහුණුවකි. න්‍යායාත්මක පදනම, විනය කර්ම පිළිබඳ ප්‍රායෝගික අත්දැකීම්, ක්‍රමානුකූල භාවනා පුහුණුව සහ ප්‍රායෝගික ආරාමික කුසලතා මෙමගින් ලබා දෙනු ලැබේ.",
+    "6 Years": "වසර 6",
+    "English Medium": "ඉංග්‍රීසි මාධ්‍යය",
+    "Sinhala Medium": "සිංහල මාධ්‍යය",
+    "In-depth knowledge of fundamental Theravada teachings and Vinaya training rules": "මූලික ථේරවාද ඉගැන්වීම් සහ විනය ශික්ෂා පද පිළිබඳ ගැඹුරු දැනුම",
+    "Proficiency in formal Vinaya procedures (vinaya-kamma)": "විනය කර්ම පිළිවෙළ පිළිබඳ ප්‍රවීණතාව",
+    "Strong foundation in Pāli grammar, fluency in reading Pāli texts, advanced skills in Pāli analysis, and training in Pāli poetry and prosody": "පාලි ව්‍යාකරණය පිළිබඳ ශක්තිමත් පදනම, පාලි පාඨ චතුර ලෙස කියවීම, පාලි විශ්ලේෂණය පිළිබඳ උසස් කුසලතා සහ පාලි පද්‍ය හා ඡන්දස් පුහුණුව",
+    "Experience in preaching, conducting daily monastic routines, and engaging in monastic crafts": "ධර්ම දේශනා කිරීම, දෛනික ආරාමික කටයුතු මෙහෙයවීම සහ ආරාමික ශිල්පවල නියැලීම පිළිබඳ අත්දැකීම්",
+    "Practical experience in both Samatha and Vipassanā meditation": "ශමථ සහ විදර්ශනා භාවනා දෙක ම පිළිබඳ ප්‍රායෝගික අත්දැකීම්",
+    "Academic and spiritual independence within the Theravada monastic community": "ථේරවාද සංඝ සමාජය තුළ ශාස්ත්‍රීය සහ ආධ්‍යාත්මික ස්වාධීනත්වය",
+    "Nissayamuttaka Basic": "නිශ්‍රය මුක්තක ප්‍රාථමික",
+    "2 Years": "වසර 2",
+    "Nissayamuttaka Advanced": "නිශ්‍රය මුක්තක උසස්",
+    "4 Years": "වසර 4",
+    "Overall Total": "මුළු එකතුව",
+    "Fundamentals of Theravada I: Ultimacy": "ථේරවාද සිද්ධාන්ත I: පරමාර්ථය",
+    "Fundamentals of Theravada II: Consciousness": "ථේරවාද සිද්ධාන්ත II: චිත්තය",
+    "Study of Pārājikā": "පාරාජිකා අධ්‍යයනය",
+    "Study of Ordination I": "පැවිද්ද සහ උපසම්පදාව අධ්‍යයනය I",
+    "Foundational Teachings of Buddhism": "බුදු දහමේ මූලික ඉගැන්වීම්",
+    "Basic Pali I": "මූලික පාලි I",
+    "Practical Meditation": "ප්‍රායෝගික භාවනාව",
+    "Daily Chanting": "දිනපතා සජ්ඣායනය",
+    "Practical Monastic Duties": "ප්‍රායෝගික වත් පිළිවෙත්",
+    "Basic · Year 1 · Semester 1": "ප්‍රාථමික · 1 වන වසර · 1 වන වාරය",
+    "Fundamentals of Theravada III: Mental Factors": "ථේරවාද සිද්ධාන්ත III: චෛතසික",
+    "Study of Saṅghādisesa": "සංඝාදිසේස අධ්‍යයනය",
+    "Study of Ordination II": "පැවිද්ද සහ උපසම්පදාව අධ්‍යයනය II",
+    "Theravada Hagiography I": "ථේරවාද ශාසන චරිත කථා I",
+    "Basic Pali II": "මූලික පාලි II",
+    "Basic · Year 1 · Semester 2": "ප්‍රාථමික · 1 වන වසර · 2 වන වාරය",
+    "Fundamentals of Theravada IV: Miscellaneous Studies of Mentalities": "ථේරවාද සිද්ධාන්ත IV: නාම ධර්ම පිළිබඳ ප්‍රකීර්ණක අධ්‍යයනය",
+    "Fundamentals of Theravada V: Corporeality": "ථේරවාද සිද්ධාන්ත V: රූපය",
+    "Study of Nissaggiya": "නිස්සග්ගිය අධ්‍යයනය",
+    "Study of Uposatha and Pavāraṇa": "උපෝසථය සහ පවාරණය අධ්‍යයනය",
+    "Theravada Hagiography II": "ථේරවාද ශාසන චරිත කථා II",
+    "Basic Pali III": "මූලික පාලි III",
+    "Basic · Year 2 · Semester 1": "ප්‍රාථමික · 2 වන වසර · 1 වන වාරය",
+    "Fundamentals of Theravada VII: Causality I": "ථේරවාද සිද්ධාන්ත VII: හේතුඵලවාදය I",
+    "Fundamentals of Theravada VIII: Unconditioned States": "ථේරවාද සිද්ධාන්ත VIII: අසංඛතය",
+    "Study of Pāṭidesanīya, Sekhiyā and Adhikaraṇasamatha": "පාටිදේසනීය, සේඛියා සහ අධිකරණසමථ අධ්‍යයනය",
+    "Study of Vassa and Kaṭhina": "වස්සානය සහ කඨිනය අධ්‍යයනය",
+    "Buddhist Ethics": "බෞද්ධ ආචාර ධර්ම",
+    "Basic Pali IV": "මූලික පාලි IV",
+    "Basic · Year 2 · Semester 2": "ප්‍රාථමික · 2 වන වසර · 2 වන වාරය",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter I": "ථේරවාද සිද්ධාන්ත VI: නාම රූප පැවැත්ම I",
+    "Study of Pācittiya I": "පාචිත්තිය අධ්‍යයනය I",
+    "Study of Monastic Duties": "වත් පිළිවෙත් අධ්‍යයනය",
+    "Khuddakapāṭha Studies I": "ඛුද්දකපාඨ අධ්‍යයනය I",
+    "Traditional Pali Grammar (Nouns)": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය (නාම)",
+    "Pali Reading (Selected Pali Texts I)": "පාලි කියවීම (තෝරාගත් පාලි පාඨ I)",
+    "Kasiṇa Meditation I": "කසිණ භාවනාව I",
+    "Practical Monastic Skills and Crafts": "ප්‍රායෝගික ආරාමික කුසලතා සහ ශිල්ප",
+    "Advanced · Year 1 · Semester 1": "උසස් · 1 වන වසර · 1 වන වාරය",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter II": "ථේරවාද සිද්ධාන්ත VI: නාම රූප පැවැත්ම II",
+    "Fundamentals of Theravada IX: Study of Abhidhamma Categories": "ථේරවාද සිද්ධාන්ත IX: අභිධර්ම සංග්‍රහ අධ්‍යයනය",
+    "Study of Pācittiya II": "පාචිත්තිය අධ්‍යයනය II",
+    "Study of Robes": "සිවුරු අධ්‍යයනය",
+    "Khuddakapāṭha Studies II": "ඛුද්දකපාඨ අධ්‍යයනය II",
+    "Traditional Pali Grammar (Verbs)": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය (ආඛ්‍යාත)",
+    "Pali Reading (Selected Pali Texts II)": "පාලි කියවීම (තෝරාගත් පාලි පාඨ II)",
+    "Kasiṇa Meditation II": "කසිණ භාවනාව II",
+    "Advanced · Year 1 · Semester 2": "උසස් · 1 වන වසර · 2 වන වාරය",
+    "Abhidhamma Mātikā (Tikamātikā)": "අභිධර්ම මාතිකා (තිකමාතිකා)",
+    "Study of Pācittiya III": "පාචිත්තිය අධ්‍යයනය III",
+    "Study of Monastic Lodgings": "සේනාසන අධ්‍යයනය",
+    "Dānakathā: Teachings on Giving": "දාන කථා: දානය පිළිබඳ ඉගැන්වීම්",
+    "Traditional Pali Grammar (Sandhi, Samāsa)": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය (සන්ධි, සමාස)",
+    "Pali Reading (Selected Pali Texts III)": "පාලි කියවීම (තෝරාගත් පාලි පාඨ III)",
+    "Meditation on Repulsiveness": "අසුභ භාවනාව",
+    "Seven Anussati Meditations": "අනුස්සති භාවනා හත",
+    "Advanced · Year 2 · Semester 1": "උසස් · 2 වන වසර · 1 වන වාරය",
+    "Abhidhamma Mātikā (Dukamātikā)": "අභිධර්ම මාතිකා (දුකමාතිකා)",
+    "Study of Pācittiya IV": "පාචිත්තිය අධ්‍යයනය IV",
+    "Study of Edible Items and Medical Treatments in Vinaya": "විනයේ එන ආහාර සහ ප්‍රතිකාර අධ්‍යයනය",
+    "Sīlakathā: Teachings on Morality": "සීල කථා: සීලය පිළිබඳ ඉගැන්වීම්",
+    "Traditional Pali Grammar (Taddhita, Kitaka I)": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය (තද්ධිත, කිතක I)",
+    "Pali Reading (Selected Pali Texts IV)": "පාලි කියවීම (තෝරාගත් පාලි පාඨ IV)",
+    "Four Sublime Meditations": "සතර බ්‍රහ්ම විහාර භාවනා",
+    "Recollection of Death & Perception on Repulsiveness of Food": "මරණානුස්සතිය සහ ආහාරයේ පිළිකුල් සංඥාව",
+    "Advanced · Year 2 · Semester 2": "උසස් · 2 වන වසර · 2 වන වාරය",
+    "Dhātukathā": "ධාතුකථා",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya I": "විභංග විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය I",
+    "Study of Miscellaneous Rules": "ප්‍රකීර්ණක ශික්ෂා පද අධ්‍යයනය",
+    "Saggakathā: Teachings on Bliss in Heavens": "ස්වර්ග කථා: දිව්‍ය සැපත පිළිබඳ ඉගැන්වීම්",
+    "Traditional Pali Grammar (Kitaka II, Kāraka)": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය (කිතක II, කාරක)",
+    "Pali Reading (Selected Pali Texts V)": "පාලි කියවීම (තෝරාගත් පාලි පාඨ V)",
+    "Introduction to Vipassanā": "විදර්ශනාව හැඳින්වීම",
+    "Advanced Studies of Vipassanā (Diṭṭhivisuddhi)": "උසස් විදර්ශනා අධ්‍යයනය (දිට්ඨිවිසුද්ධි)",
+    "Advanced · Year 3 · Semester 1": "උසස් · 3 වන වසර · 1 වන වාරය",
+    "Fundamentals of Theravada VII: Causality II": "ථේරවාද සිද්ධාන්ත VII: හේතුඵලවාදය II",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya II": "විභංග විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය II",
+    "Study of Bhikkhunī Rules in Khandhaka Vinaya": "ඛන්ධක විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය",
+    "Kāmānaṃ Ādīnava: Disadvantages of Sense Pleasures": "කාමානං ආදීනව: කාමයේ ආදීනව",
+    "Ancient Burmese Approaches to Buddhist Textual Analysis": "බෞද්ධ පාඨ විශ්ලේෂණයේ පෞරාණික බුරුම ක්‍රම",
+    "Advanced Studies of Vipassanā (Kaṅkhāvitaraṇavisuddhi, Sammasana)": "උසස් විදර්ශනා අධ්‍යයනය (කංඛාවිතරණවිසුද්ධි, සම්මසන)",
+    "Advanced · Year 3 · Semester 2": "උසස් · 3 වන වසර · 2 වන වාරය",
+    "Paṭṭhāna I": "පට්ඨාන I",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya III": "විභංග විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය III",
+    "Study of Sīmā and Formal Acts in Vinaya I": "සීමා සහ විනය කර්ම අධ්‍යයනය I",
+    "Nekkhamme Ānisaṃsa: Benefits of Renunciation": "නෙක්ඛම්මෙ ආනිසංස: නෛෂ්ක්‍රම්‍යයේ ආනිසංස",
+    "Pali Literature": "පාලි සාහිත්‍යය",
+    "Advanced Studies of Vipassanā (Udayabbayañāṇa, Paṭipadāñāṇadassana I)": "උසස් විදර්ශනා අධ්‍යයනය (උදයබ්බයඤාණ, පටිපදාඤාණදස්සන I)",
+    "Advanced · Year 4 · Semester 1": "උසස් · 4 වන වසර · 1 වන වාරය",
+    "Paṭṭhāna II": "පට්ඨාන II",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya IV": "විභංග විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය IV",
+    "Study of Sīmā and Formal Acts in Vinaya II": "සීමා සහ විනය කර්ම අධ්‍යයනය II",
+    "Four Noble Truths": "චතුරාර්ය සත්‍යය",
+    "Pali Poetry and Prosody": "පාලි පද්‍ය සහ ඡන්දස් ශාස්ත්‍රය",
+    "Advanced Studies of Vipassanā (Paṭipadāñāṇadassana II)": "උසස් විදර්ශනා අධ්‍යයනය (පටිපදාඤාණදස්සන II)",
+    "Supramundane Attainments and Eradication of Defilements": "ලෝකෝත්තර අධිගම සහ කෙලෙස් ප්‍රහාණය",
+    "Advanced · Year 4 · Semester 2": "උසස් · 4 වන වසර · 2 වන වාරය",
+    "Theravada Fundamentals & Abhidhamma": "ථේරවාද සිද්ධාන්ත සහ අභිධර්මය",
+    "Y1 S1": "වසර 1 · වාරය 1",
+    "Y1 S2": "වසර 1 · වාරය 2",
+    "Y2 S1": "වසර 2 · වාරය 1",
+    "Y2 S2": "වසර 2 · වාරය 2",
+    "Abhidhamma Mātikā I": "අභිධර්ම මාතිකා I",
+    "Abhidhamma Mātikā II": "අභිධර්ම මාතිකා II",
+    "Y3 S1": "වසර 3 · වාරය 1",
+    "Y3 S2": "වසර 3 · වාරය 2",
+    "Y4 S1": "වසර 4 · වාරය 1",
+    "Y4 S2": "වසර 4 · වාරය 2",
+    "Vinaya – Vibhaṅga": "විනය – විභංග",
+    "Study of Pāṭidesanīya, Sekhiyā, Adhikaraṇasamatha": "පාටිදේසනීය, සේඛියා, අධිකරණසමථ අධ්‍යයනය",
+    "Vinaya – Khandhaka": "විනය – ඛන්ධක",
+    "Suttanta Studies": "සූත්‍ර අධ්‍යයනය",
+    "Dānakathā": "දාන කථා",
+    "Sīlakathā": "සීල කථා",
+    "Sagga Kathā": "ස්වර්ග කථා",
+    "Kāmānaṃ Ādīnava": "කාමානං ආදීනව",
+    "Nekkhamme Ānisaṃsa": "නෙක්ඛම්මෙ ආනිසංස",
+    "Meditation – Samatha": "භාවනාව – ශමථ",
+    "Meditation – Vipassanā": "භාවනාව – විදර්ශනා",
+    "Advanced Studies of Vipassanā I": "උසස් විදර්ශනා අධ්‍යයනය I",
+    "Advanced Studies of Vipassanā II": "උසස් විදර්ශනා අධ්‍යයනය II",
+    "Advanced Studies of Vipassanā III": "උසස් විදර්ශනා අධ්‍යයනය III",
+    "Pāli and Language Studies": "පාලි සහ භාෂා අධ්‍යයනය",
+    "Traditional Pali Grammar I": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය I",
+    "Pali Reading I": "පාලි කියවීම I",
+    "Traditional Pali Grammar II": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය II",
+    "Pali Reading II": "පාලි කියවීම II",
+    "Traditional Pali Grammar III": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය III",
+    "Pali Reading III": "පාලි කියවීම III",
+    "Traditional Pali Grammar IV": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය IV",
+    "Pali Reading IV": "පාලි කියවීම IV",
+    "Traditional Pali Grammar V": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය V",
+    "Pali Reading V": "පාලි කියවීම V",
+    "Pali Poetry & Prosody": "පාලි පද්‍ය සහ ඡන්දස් ශාස්ත්‍රය",
+    "Memorization": "වනපොත් කිරීම",
+    "Dhammapada I": "ධම්මපදය I",
+    "Dhammapada II": "ධම්මපදය II",
+    "Dhammapada III": "ධම්මපදය III",
+    "Dhammapada IV": "ධම්මපදය IV",
+    "Paritta and Other Selected Suttas I": "පිරිත් සහ තෝරාගත් වෙනත් සූත්‍ර I",
+    "Paritta and Other Selected Suttas II": "පිරිත් සහ තෝරාගත් වෙනත් සූත්‍ර II",
+    "Paritta and Other Selected Suttas III": "පිරිත් සහ තෝරාගත් වෙනත් සූත්‍ර III",
+    "Paritta and Other Selected Suttas IV": "පිරිත් සහ තෝරාගත් වෙනත් සූත්‍ර IV",
+    "Bhikkhu Pātimokkha I": "භික්ෂු ප්‍රාතිමෝක්ෂය I",
+    "Bhikkhu Pātimokkha II": "භික්ෂු ප්‍රාතිමෝක්ෂය II",
+    "Bhikkhunī Pātimokkha I": "භික්ෂුණී ප්‍රාතිමෝක්ෂය I",
+    "Bhikkhunī Pātimokkha II": "භික්ෂුණී ප්‍රාතිමෝක්ෂය II",
+    "At the conclusion of each semester, IIT conducts formal semester final examinations to assess students' academic progress. Each course (except designated practical components) is assessed through two written examinations — the First Paper and the Second Paper — designed to evaluate both theoretical knowledge and analytical ability.": "සෑම අධ්‍යයන වාරයක් අවසානයේ ම සිසුන්ගේ අධ්‍යයන ප්‍රගතිය ඇගයීම සඳහා ධර්මායතනය විසින් වාර අවසාන විභාග පවත්වනු ලැබේ. සෑම පාඨමාලාවක් ම (නියමිත ප්‍රායෝගික කොටස් හැර) පළමු ප්‍රශ්න පත්‍රය සහ දෙවන ප්‍රශ්න පත්‍රය යන ලිඛිත විභාග දෙකකින් ඇගයේ. ඒවා සකසා ඇත්තේ න්‍යායාත්මක දැනුම සහ විශ්ලේෂණ හැකියාව යන දෙක ම මැන බැලීමට යි.",
+    "First Semester Finals": "පළමු වාර අවසාන විභාගය",
+    "April": "අප්‍රේල්",
+    "Second Semester Finals": "දෙවන වාර අවසාන විභාගය",
+    "October": "ඔක්තෝබර්",
+    "Courses under \"Spiritual Training and Monastic Skills\" are evaluated exclusively through continuous assessment, with no written final examinations. Performance is measured through regular participation, practical involvement, and assigned training tasks throughout the semester.": "“ආධ්‍යාත්මික පුහුණුව සහ ආරාමික කුසලතා” යටතේ එන පාඨමාලා ඇගයෙන්නේ අඛණ්ඩ ඇගයීම් මගින් පමණි. ඒවාට අවසාන ලිඛිත විභාග නොමැත. වාරය පුරා නිරතුරුව සහභාගි වීම, ප්‍රායෝගික දායකත්වය සහ පවරන ලද පුහුණු කාර්යයන් මගින් දක්ෂතාව මනිනු ලැබේ.",
+    "First Paper": "පළමු ප්‍රශ්න පත්‍රය",
+    "2 hours": "පැය 2",
+    "8:30 AM – 10:30 AM": "පෙ.ව. 8:30 – 10:30",
+    "Major Subjects: 50 Multiple Choice Questions (MCQs)": "ප්‍රධාන විෂයයන්: බහුවරණ ප්‍රශ්න 50",
+    "Minor Subjects: 30 MCQs and 10 Short Answer Questions": "අනු විෂයයන්: බහුවරණ ප්‍රශ්න 30 සහ කෙටි පිළිතුරු ප්‍රශ්න 10",
+    "100 marks": "ලකුණු 100",
+    "Second Paper": "දෙවන ප්‍රශ්න පත්‍රය",
+    "3 hours": "පැය 3",
+    "1:30 PM – 4:30 PM": "ප.ව. 1:30 – 4:30",
+    "7 main questions, including essay-type questions and sub-questions": "රචනා ප්‍රශ්න සහ උප ප්‍රශ්න ඇතුළත් ප්‍රධාන ප්‍රශ්න 7",
+    "Students answer 5 out of the 7 questions": "ප්‍රශ්න 7න් 5කට සිසුන් පිළිතුරු සැපයිය යුතු ය",
+    "Major Subjects: 300 marks · Minor Subjects: 250 marks": "ප්‍රධාන විෂයයන්: ලකුණු 300 · අනු විෂයයන්: ලකුණු 250",
+    "95 and above": "95 සහ ඊට ඉහළ",
+    "Excellent": "විශිෂ්ට",
+    "Very Good": "ඉතා හොඳ",
+    "Good": "හොඳ",
+    "Moderate": "මධ්‍යම",
+    "Pass": "සමත්",
+    "Below 50": "50ට අඩු",
+    "Referral": "නැවත විභාගයට",
+    "3.70 or above": "3.70 සහ ඊට ඉහළ",
+    "First Class": "පළමු පෙළ",
+    "Second Class (Upper)": "දෙවන පෙළ (ඉහළ)",
+    "Second Class (Lower)": "දෙවන පෙළ (පහළ)",
+    "A Referral (Grade R) indicates that the student did not meet the minimum requirement and must sit for a referred exam. A Grade D is considered a pass; however, having one or more D grades may not be counted toward graduation when calculating the overall GPA, so students are advised to voluntarily retake the examination to improve their grade.": "නැවත විභාගය (R ශ්‍රේණිය) යනු සිසුවා අවම අවශ්‍යතාව සපුරා නොමැති බවත්, නැවත විභාගයකට පෙනී සිටිය යුතු බවත් ය. D ශ්‍රේණිය සමත් ලෙස සැලකේ. එහෙත් සමස්ත GPA අගය ගණනය කිරීමේ දී D ශ්‍රේණි එකක් හෝ කිහිපයක් තිබීම උපාධි සම්පූර්ණ කිරීම සඳහා නොසැලකීමට ඉඩ ඇති බැවින්, ශ්‍රේණිය ඉහළ නංවාගැනීමට ස්වේච්ඡාවෙන් නැවත විභාගයට පෙනී සිටින ලෙස සිසුන්ට උපදෙස් දෙනු ලැබේ.",
+    "Each semester concludes with a one-month vacation, beginning immediately after the final examinations.": "සෑම අධ්‍යයන වාරයක් ම අවසන් වන්නේ, අවසාන විභාගවලින් පසුව වහාම ආරම්භ වන මාසයක නිවාඩුවකිනි.",
+    "First Semester Vacation": "පළමු වාර නිවාඩුව",
+    "May": "මැයි",
+    "Second Semester Vacation": "දෙවන වාර නිවාඩුව",
+    "November": "නොවැම්බර්",
+    "During the vacation period, resident monks are free to leave the institute and reside elsewhere. Those who prefer to remain may do so. In addition, a 9-day mid-term break is granted during each semester — a pause to rest, reflect, catch up on missed subjects, or continue spiritual practice.": "නිවාඩු කාලය තුළ නේවාසික භික්ෂූන් වහන්සේලාට ධර්මායතනයෙන් බැහැරව වෙනත් තැනක වැඩ විසිය හැකි ය. කැමති අයට ධර්මායතනයේ ම රැඳී සිටීමට ද පුළුවන. ඊට අමතරව, සෑම වාරයක් තුළ ම දින 9ක මධ්‍ය වාර විවේකයක් ලැබේ. එය විවේක ගැනීමට, ආවර්ජනය කිරීමට, මඟ හැරුණු විෂයයන් හැදෑරීමට හෝ ආධ්‍යාත්මික පිළිවෙත් ඉදිරියට ගෙන යාමට යි.",
+    "IIT warmly welcomes Theravada Buddhist monks from all Nikāyas and nationalities who are committed to deepening their understanding and practice of the Dhamma and Vinaya. Admission is based on personal integrity, readiness for training, and the ability to meet the academic and disciplinary standards of the institution.": "ධර්ම විනය පිළිබඳ අවබෝධය සහ පිළිවෙත ගැඹුරු කරගැනීමට කැප වූ, සියලු නිකායවලට සහ සියලු ජාතීන්ට අයත් ථේරවාද භික්ෂූන් වහන්සේලා ධර්මායතනය උණුසුම් ලෙස පිළිගනී. ඇතුළත් කරගැනීම පෞද්ගලික අවංකභාවය, පුහුණුවට ඇති සූදානම සහ ආයතනයේ ශාස්ත්‍රීය හා විනය ප්‍රමිතීන් සපුරාලීමේ හැකියාව මත පදනම් වේ.",
+    "Must be a fully ordained Theravada Buddhist monk (bhikkhu), or a sāmaṇera intending to undertake higher ordination during the course of study.": "උපසම්පදාව ලත් ථේරවාද භික්ෂුවක් හෝ පාඨමාලා කාලය තුළ උපසම්පදාව ලැබීමට අදහස් කරන සාමණේර නමක් විය යුතු ය.",
+    "Must have passed the G.C.E. O/L Examination or an equivalent examination.": "අ.පො.ස. (සා.පෙළ) විභාගය හෝ සමාන විභාගයක් සමත් විය යුතු ය.",
+    "Must demonstrate virtuous conduct and a sincere aspiration for scholarly learning and spiritual training.": "යහපත් හැසිරීමෙන් යුතු විය යුතු අතර, ශාස්ත්‍රීය අධ්‍යයනය සහ ආධ්‍යාත්මික පුහුණුව පිළිබඳ අවංක කැමැත්තක් තිබිය යුතු ය.",
+    "Must be willing to observe the Vinaya rules strictly, including abstention from handling money and afternoon meals.": "මුදල් පරිහරණයෙන් සහ විකාල භෝජනයෙන් වැළකීම ඇතුළු විනය ශික්ෂා පද දැඩිව රැකීමට කැමති විය යුතු ය.",
+    "Open to all monks regardless of Nikāya or country of origin.": "නිකාය හෝ රට නොසලකා සියලු භික්ෂූන් වහන්සේලාට විවෘත ය.",
+    "Since courses are conducted in both English and Sinhala mediums, applicants must demonstrate sufficient proficiency in their chosen medium of study.": "පාඨමාලා ඉංග්‍රීසි සහ සිංහල යන මාධ්‍ය දෙකෙන් ම පැවැත්වෙන බැවින්, අයදුම්කරුවන්ට තමන් තෝරාගත් මාධ්‍යය පිළිබඳ ප්‍රමාණවත් ප්‍රවීණතාවක් තිබිය යුතු ය.",
+    "English medium applicants must pass an English language entrance exam.": "ඉංග්‍රීසි මාධ්‍ය අයදුම්කරුවන් ඉංග්‍රීසි භාෂා ප්‍රවේශ විභාගයක් සමත් විය යුතු ය.",
+    "Sinhala medium applicants must pass a Sinhala language entrance exam.": "සිංහල මාධ්‍ය අයදුම්කරුවන් සිංහල භාෂා ප්‍රවේශ විභාගයක් සමත් විය යුතු ය.",
+    "A minimum score of 75% is required to qualify for admission.": "ඇතුළත් වීමට සුදුසුකම් ලැබීම සඳහා අවම වශයෙන් 75%ක ලකුණු ප්‍රමාණයක් අවශ්‍ය ය.",
+    "All newly admitted students are required to enrol in the Nissayamuttaka Programme (NM) before proceeding to the advanced Parisupaṭṭhāpaka (PU) or Bahussuta (Bst) programmes.": "අලුතින් ඇතුළත් වන සියලු සිසුන් උසස් පරිසුපට්ඨාපක (PU) හෝ බහුශ්‍රැත (Bst) වැඩසටහන්වලට යාමට පෙර නිශ්‍රය මුක්තක වැඩසටහනට (NM) ඇතුළත් විය යුතු ය.",
+    "IIT provides all educational and spiritual training entirely free of charge owing to the generous support of devotees worldwide.": "ලොව පුරා සිටින සැදැහැවතුන්ගේ නොමසුරු දායකත්වය නිසා ධර්මායතනය සියලු අධ්‍යාපනික හා ආධ්‍යාත්මික පුහුණුව සම්පූර්ණයෙන් නොමිලේ ලබා දෙයි.",
+    "Free daily meals and accommodation are offered to all resident monks.": "සියලු නේවාසික භික්ෂූන් වහන්සේලාට දිනපතා දානය සහ නවාතැන් නොමිලේ සැපයේ.",
+    "Study materials, mentoring, and meditation support are also provided through the institute's resources and lay supporters.": "අධ්‍යයන ද්‍රව්‍ය, මඟපෙන්වීම සහ භාවනා සහාය ද ධර්මායතනයේ සම්පත් සහ ගිහි දායකයන් මගින් සැපයේ.",
+    "Nissayamuttaka Basic/ Year 1, Semester 1": "නිශ්‍රය මුක්තක ප්‍රාථමික: 1 වන වසර, 1 වන වාරය",
+    "40 Lectures (45 minutes each)": "දේශන 40 (එකක් මිනිත්තු 45)",
+    "Lectures, assignments, internal tests, class discussions, group discussions": "දේශන, පැවරුම්, අභ්‍යන්තර පරීක්ෂණ, පන්ති සාකච්ඡා, කණ්ඩායම් සාකච්ඡා",
+    "Continuous Assessment 30%, Final Assessment 70%": "අඛණ්ඩ ඇගයීම් 30%, අවසාන ඇගයීම 70%",
+    "Nissayamuttaka Basic/ Year 1, Semester 2": "නිශ්‍රය මුක්තක ප්‍රාථමික: 1 වන වසර, 2 වන වාරය",
+    "80 Lectures (45 minutes each)": "දේශන 80 (එකක් මිනිත්තු 45)",
+    "Nissayamuttaka Basic/ Year 2, Semester 1": "නිශ්‍රය මුක්තක ප්‍රාථමික: 2 වන වසර, 1 වන වාරය",
+    "Fundamentals of Theravada VI: Existence of Mind and Matter I & II": "ථේරවාද සිද්ධාන්ත VI: නාම රූප පැවැත්ම I & II",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2": "නිශ්‍රය මුක්තක උසස්: 1 වන වසර, 1 සහ 2 වාර",
+    "90 Lectures (45 minutes each)": "දේශන 90 (එකක් මිනිත්තු 45)",
+    "Fundamentals of Theravada VII: Causality I & II": "ථේරවාද සිද්ධාන්ත VII: හේතුඵලවාදය I & II",
+    "Nissayamuttaka Basic/ Year 2, Semester 2, Nissayamuttaka Advanced/ Year 3, Semester 2": "නිශ්‍රය මුක්තක ප්‍රාථමික: 2 වන වසර, 2 වන වාරය, නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 2 වන වාරය",
+    "100 Lectures (45 minutes each)": "දේශන 100 (එකක් මිනිත්තු 45)",
+    "Nissayamuttaka Basic/ Year 2, Semester 2": "නිශ්‍රය මුක්තක ප්‍රාථමික: 2 වන වසර, 2 වන වාරය",
+    "Nissayamuttaka Advanced/ Year 1, Semester 2": "නිශ්‍රය මුක්තක උසස්: 1 වන වසර, 2 වන වාරය",
+    "30 Lectures (45 minutes each)": "දේශන 30 (එකක් මිනිත්තු 45)",
+    "Abhidhamma Mātika I, II": "අභිධර්ම මාතිකා I, II",
+    "Nissayamuttaka Advanced/ Year 2, Semester 1 & 2": "නිශ්‍රය මුක්තක උසස්: 2 වන වසර, 1 සහ 2 වාර",
+    "120 Lectures (45 minutes each)": "දේශන 120 (එකක් මිනිත්තු 45)",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1": "නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 1 වන වාරය",
+    "60 Lectures (45 minutes each)": "දේශන 60 (එකක් මිනිත්තු 45)",
+    "Paṭṭhāna I & II": "පට්ඨාන I & II",
+    "Nissayamuttaka Advanced/ Year 4, Semester 1 & 2": "නිශ්‍රය මුක්තක උසස්: 4 වන වසර, 1 සහ 2 වාර",
+    "Vinaya Studies": "විනය අධ්‍යයනය",
+    "Study of Pācittiya I, II, III, IV": "පාචිත්තිය අධ්‍යයනය I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2\nNissayamuttaka Advanced/ Year 2, Semester 1 & 2": "නිශ්‍රය මුක්තක උසස්: 1 වන වසර, 1 සහ 2 වාර, නිශ්‍රය මුක්තක උසස්: 2 වන වසර, 1 සහ 2 වාර",
+    "160 Lectures (45 minutes each)": "දේශන 160 (එකක් මිනිත්තු 45)",
+    "Study of Ordination I, II": "පැවිද්ද සහ උපසම්පදාව අධ්‍යයනය I, II",
+    "Nissayamuttaka Basic/ Year 1, Semester 1 & 2": "නිශ්‍රය මුක්තක ප්‍රාථමික: 1 වන වසර, 1 සහ 2 වාර",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1": "නිශ්‍රය මුක්තක උසස්: 1 වන වසර, 1 වන වාරය",
+    "Nissayamuttaka Advanced/ Year 2, Semester 1": "නිශ්‍රය මුක්තක උසස්: 2 වන වසර, 1 වන වාරය",
+    "Nissayamuttaka Advanced/ Year 2, Semester 2": "නිශ්‍රය මුක්තක උසස්: 2 වන වසර, 2 වන වාරය",
+    "Study of Bhikkhunī Rules in Vibhaṅga Vinaya I, II, III, IV": "විභංග විනයේ භික්ෂුණී ශික්ෂා පද අධ්‍යයනය I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1 & 2, Year 4, Semester 1 & 2": "නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 1 සහ 2 වාර, 4 වන වසර, 1 සහ 2 වාර",
+    "Memorization 20% , Continuous Assessment 20%, Final Assessment 60%": "වනපොත් කිරීම 20%, අඛණ්ඩ ඇගයීම් 20%, අවසාන ඇගයීම 60%",
+    "Nissayamuttaka Advanced/ Year 3, Semester 2": "නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 2 වන වාරය",
+    "Study of Sīmā and Formal Acts in Vinaya I, II": "සීමා සහ විනය කර්ම අධ්‍යයනය I, II",
+    "Memorization 20%, Continuous Assessment 20%, Final Assessment 60%": "වනපොත් කිරීම 20%, අඛණ්ඩ ඇගයීම් 20%, අවසාන ඇගයීම 60%",
+    "Dhutaṅga Kathā: Teachings on Austerity Practices": "ධුතාංග කථා: ධුතාංග පිළිවෙත් පිළිබඳ ඉගැන්වීම්",
+    "Nissayamuttaka Advanced/ Year 4, Semester 1": "නිශ්‍රය මුක්තක උසස්: 4 වන වසර, 1 වන වාරය",
+    "Nissayamuttaka Advanced/ Year 4, Semester 2": "නිශ්‍රය මුක්තක උසස්: 4 වන වසර, 2 වන වාරය",
+    "Theravada Hagiography I, II": "ථේරවාද ශාසන චරිත කථා I, II",
+    "Nissayamuttaka Basic/ Year 1, Semester 2, Year 2, Semester 1": "නිශ්‍රය මුක්තක ප්‍රාථමික: 1 වන වසර, 2 වන වාරය, 2 වන වසර, 1 වන වාරය",
+    "Khuddaka Pāṭha Studies I, II": "ඛුද්දකපාඨ අධ්‍යයනය I, II",
+    "Basic Pali I, II, III, IV": "මූලික පාලි I, II, III, IV",
+    "Nissayamuttaka Basic/ Year 1, Semester 1 & 2, Year 2, Semester 1 & 2": "නිශ්‍රය මුක්තක ප්‍රාථමික: 1 වන වසර, 1 සහ 2 වාර, 2 වන වසර, 1 සහ 2 වාර",
+    "360 Lectures (45 minutes each)": "දේශන 360 (එකක් මිනිත්තු 45)",
+    "Pāli & Language Studies": "පාලි සහ භාෂා අධ්‍යයනය",
+    "Traditional Pali Grammar I, II, III, IV, V": "සාම්ප්‍රදායික පාලි ව්‍යාකරණය I, II, III, IV, V",
+    "Nissayamuttaka Advanced/ Year 1, Semester 1 & 2, Year 2, Semester 1 & 2, Year 3, Semester 1": "නිශ්‍රය මුක්තක උසස්: 1 වන වසර, 1 සහ 2 වාර, 2 වන වසර, 1 සහ 2 වාර, 3 වන වසර, 1 වන වාරය",
+    "150 Lectures (45 minutes each)": "දේශන 150 (එකක් මිනිත්තු 45)",
+    "Pali Reading I, II, III, IV, V": "පාලි කියවීම I, II, III, IV, V",
+    "Ancient Burmese Approaches to Buddhist Textual Analysis I, II": "බෞද්ධ පාඨ විශ්ලේෂණයේ පෞරාණික බුරුම ක්‍රම I, II",
+    "Nissayamuttaka Advanced/ Year 3, Semester 2, Year 4, Semester 1": "නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 2 වන වාරය, 4 වන වසර, 1 වන වාරය",
+    "Kasiṇa Medition I, II": "කසිණ භාවනාව I, II",
+    "Meditation Studies": "භාවනා අධ්‍යයනය",
+    "20 Lectures (45 minutes each)": "දේශන 20 (එකක් මිනිත්තු 45)",
+    "Four Sublime Meditation": "සතර බ්‍රහ්ම විහාර භාවනා",
+    "Recollection of Death and Perception on Repulsiveness of Food": "මරණානුස්සතිය සහ ආහාරයේ පිළිකුල් සංඥාව",
+    "Advanced Studies of Vipassanā I, II, III, IV": "උසස් විදර්ශනා අධ්‍යයනය I, II, III, IV",
+    "Nissayamuttaka Advanced/ Year 3, Semester 1 & 2,\nYear 4, Semester 1 & 2.": "නිශ්‍රය මුක්තක උසස්: 3 වන වසර, 1 සහ 2 වාර, 4 වන වසර, 1 සහ 2 වාර",
+    "Nissayamuttaka Basic and Advanced (throughout the six years)": "නිශ්‍රය මුක්තක ප්‍රාථමික සහ උසස් (වසර හය පුරා)",
+    "288 hours": "පැය 288",
+    "Participation in Meditation Sessions 100%": "භාවනා සැසිවලට සහභාගි වීම 100%",
+    "Spiritual Practice & Monastic Training": "ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව",
+    "Participation in Daily Chanting 100%": "දිනපතා සජ්ඣායනයට සහභාගි වීම 100%",
+    "Completion of Assigned Duties 100%": "පවරන ලද වත් නිම කිරීම 100%",
+    "Monastic Skills and Crafts": "ආරාමික කුසලතා සහ ශිල්ප",
+    "Nissayamuttaka Advanced (throughout the four years)": "නිශ්‍රය මුක්තක උසස් (වසර හතර පුරා)",
+    "Project Report 30%, Task Completion 70%": "ව්‍යාපෘති වාර්තාව 30%, කාර්යයන් නිම කිරීම 70%",
+    "From NM11SM01 to NM/62SM01 (twelve semesters)": "NM11SM01 – NM/62SM01 (අධ්‍යයන වාර 12)",
+    "From NM11SM02 to NM/62SM02 (twelve semesters)": "NM11SM02 – NM/62SM02 (අධ්‍යයන වාර 12)",
+    "From NM/11SM03 to NM/62SM03 (twelve semesters)": "NM/11SM03 – NM/62SM03 (අධ්‍යයන වාර 12)",
+    "From NM/31SM04 to  NM/62SM04 (eight semesters)": "NM/31SM04 – NM/62SM04 (අධ්‍යයන වාර 8)"
+  },
+  "courses": {
+    "NM/11FA01": {
+      "description": "මෙම පාඨමාලාව සූත්‍ර සහ අභිධර්මය යන දෙක ම ඇසුරෙන් ථේරවාද ධර්මයේ සාකච්ඡා වන පරමාර්ථය පිළිබඳ සංකල්ප පැහැදිලි කරයි. චිත්ත, චෛතසික, රූප යන පරමාර්ථ ධර්ම සහ අසංඛත ධාතුව වන නිර්වාණය පිළිබඳ සමස්ත අවබෝධයක් පාඨමාලාව පුරා ලබා දෙනු ලැබේ. කලාතුරකින් සාකච්ඡා වන එහෙත් ඉතා වැදගත් වන පරමත්ථජාතික (අනුසය, වාසනා, කම්මසත්ති), අනුප්පන්නධම්ම, භව, ධම්මතා, එකත්ත නය සහ නානත්ත නය වැනි මාතෘකා ද මෙහි දී සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට පහත හැකියා ලැබේ:\nථේරවාද ඉගැන්වීම්වල පරමාර්ථ ධර්ම හඳුනාගැනීම.\nපරමත්ථධම්ම, පරමත්ථජාතික සහ අනුප්පන්නධම්ම වැනි සංකල්පවල වැදගත්කම වටහාගැනීම.\nතදංග නිබ්බාන, වික්ඛම්භන නිබ්බාන සහ සමුච්ඡෙද නිබ්බාන වැනි අසංඛත ප්‍රභේද අවබෝධ කරගැනීම.\nඑකත්ත නය සහ නානත්ත නය අනුව දෙසූ දේශනා වෙන් කර හඳුනාගැනීම.",
+      "topics": "පරමාර්ථය පිළිබඳ හැඳින්වීම, පරමත්ථධම්ම, පරමත්ථජාතික, අනුප්පන්නධම්ම, අසංඛත, අනිප්ඵන්නරූප, අජතාකාස, භව, ධම්මතා, එකත්ත නය, නානත්ත නය."
+    },
+    "NM/12FA03": {
+      "description": "ථේරවාදයේ එන චෛතසික 52 ම සවිස්තරව පැහැදිලි කිරීම මෙම පාඨමාලාවේ අරමුණ යි. එක් එක් චෛතසිකයේ ලක්ෂණ, රස, පච්චුපට්ඨාන සහ පදට්ඨාන අටුවා ඇසුරෙන් සාකච්ඡා කෙරේ. චිත්තයන් තුළ චෛතසික ව්‍යාප්ත වන ආකාරය සහ එක් එක් චිත්තයේ චෛතසික සංයෝග වන ආකාරය ද උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට එක් එක් චෛතසිකය සහ එහි වර්ගීකරණ හඳුනාගත හැකි ය. එක් එක් චෛතසිකය යෙදෙන චිත්ත (සම්පයොග නය) සහ එක් එක් චිත්තයේ ඇති චෛතසික (සංගහ නය) ගණන් කිරීමේ දක්ෂතාව ද සිසුන්ගෙන් අපේක්ෂා කෙරේ.",
+      "topics": "අඤ්ඤසමාන චෙතසික, අකුසල චෙතසික, සොභන චෙතසික, සම්පයොග නය, සංගහ නය."
+    },
+    "NM/11FA02": {
+      "description": "මෙම පාඨමාලාව ථේරවාද ධර්මයේ එන විඤ්ඤාණය පිළිබඳ සංකල්ප ගැඹුරින් පැහැදිලි කරයි. පරිච්ඡිජ්ජ ගහණ, උපලද්ධි, උපධාරණ වැනි කලාතුරකින් සාකච්ඡා වන චිත්ත ලක්ෂණ, ක්ෂණිකත්වය, සිතේ අන්තර්ගතය සහ අරමුණ, ආත්මීය අත්දැකීම ආදිය උගන්වනු ලැබේ. අභිධර්ම ක්‍රම අනුව චිත්ත වර්ගීකරණය සහ ගණනය කිරීම ද පුහුණු කරවනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට පහත හැකියා ලැබේ:\nවිඤ්ඤාණය, එහි ලක්ෂණ, කෘත්‍ය සහ විවිධ වර්ගීකරණ පිළිබඳ පුළුල් අවබෝධයක් ලබාගැනීම.",
+      "topics": "චිත්ත, මනො සහ විඤ්ඤාණ, චිත්තයේ ක්ෂණිකත්වය, සිතේ අන්තර්ගතය සහ අරමුණ, ආත්මීය අත්දැකීම, චිත්ත වර්ගීකරණය."
+    },
+    "NM/21FA04": {
+      "description": "මෙම පාඨමාලාවේ දී එක් එක් චිත්තය හේතු (හෙතු), වේදනා (වෙදනා), කෘත්‍ය (කිච්ච), ද්වාර (ද්වාර), ආරම්මණ (ආරම්මණ) සහ වස්තු (වත්ථු) යන අංශ හයෙන් විශ්ලේෂණය කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සෑම චිත්තයක් ම හේතු (හෙතු), වේදනා (වෙදනා), කෘත්‍ය (කිච්ච), ද්වාර (ද්වාර), ආරම්මණ (ආරම්මණ) සහ වස්තු (වත්ථු) යන හය ආකාරයෙන් පැහැදිලි කළ හැකි ය.",
+      "topics": "හෙතුසංගහ, වෙදනාසංගහ, කිච්චසංගහ, ද්වාරසංගහ, ආරම්මණසංගහ, වත්ථුසංගහ."
+    },
+    "NM/21FA05": {
+      "description": "මෙම පාඨමාලාව ථේරවාද ධර්මයේ එන රූප 28, ඒවායේ වර්ගීකරණය, හටගැනීම සහ රූප කලාප (රූපකලාප) පැහැදිලි කරයි.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාදය අනුව රූපය පිළිබඳ මූලික අවබෝධයක් ලැබේ. රූප වර්ග කිරීමටත්, ඒවායේ හටගැනීම සහ කලාප දැනගැනීමටත් හැකි වේ.",
+      "topics": "රූප සමුද්දෙස, රූප විභාග, රූප සමුට්ඨාන, රූප කලාප."
+    },
+    "NM/31FA06,  NM/32FA06": {
+      "description": "ථේරවාදයේ පැහැදිලි කෙරෙන පරිදි නාමය සහ රූපය පවතින ආකාරය මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. චිත්ත වීථි (චිත්තවීථි) සහ වීථිමුක්ත චිත්ත (වීථිමුත්ත) කෙරෙහි විශේෂ අවධානයක් යොමු වේ. අභිධම්මත්ථසංගහයේ එන මාතෘකා 16 යටතේ කර්මය පිළිබඳ සංකල්පය ද, තිස්එක් තලයේ ඇති නාම රූප ප්‍රභේද ද සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට චිත්ත වීථි, පටිසන්ධි, භවාංග සහ චුති චිත්ත, මරණය සහ පුනර්භවය මෙන් ම කර්මය පිළිබඳ ගැඹුරු අවබෝධයක් ලැබේ. එක් එක් තලයේ ඇති නාම රූප ගණන් දැක්වීමට ද හැකි වේ.",
+      "topics": "චිත්ත වීථි, වීථිමුක්ත චිත්ත, කර්මයට අදාළ මාතෘකා 16, එක් එක් තලයේ ඇති නාම රූප, මරණය සහ පුනර්භවය."
+    },
+    "NM/22FA07, NM/52FA07": {
+      "description": "ථේරවාද ඉගැන්වීම්වල එන හේතුඵලවාදයේ ප්‍රධාන සංකල්ප මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. පටිච්චසමුප්පාදය සවිස්තරව සාකච්ඡා වේ. ඊට අමතරව ප්‍රත්‍යය (පච්චය), ප්‍රත්‍යයෝත්පන්න (පච්චයුප්පන්න) සහ ප්‍රත්‍යය ශක්ති (පච්චයසත්ති) පැහැදිලි කරමින් සූවිසි ප්‍රත්‍යය මනාව උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද හේතුඵලවාදයේ මූලික කරුණු දැනගත හැකි ය. විශේෂයෙන් අභිධර්ම ක්‍රමය අනුව පටිච්චසමුප්පාදය මනාව පැහැදිලි කිරීමටත්, සූවිසි ප්‍රත්‍යයට අදාළ හේතු, ඵල සහ ප්‍රත්‍යය ශක්ති ගණන් දැක්වීමටත් හැකි වේ.",
+      "topics": "හේතුඵලවාදය හැඳින්වීම, පටිච්චසමුප්පාදය, සූවිසි ප්‍රත්‍යයේ විවිධ අංශ"
+    },
+    "NM/22FA08": {
+      "description": "සංඛත ධර්මවලට ප්‍රතිවිරුද්ධ වන අසංඛතය පිළිබඳව මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. සම්මුතිනිබ්බාන, තදංගනිබ්බාන, වික්ඛම්භනනිබ්බාන, සමුච්ඡෙදනිබ්බාන සහ නිස්සරණනිබ්බාන වැනි මාතෘකා පිළිබඳ ථේරවාද ධර්මයේ එන කරුණු ද ඉදිරිපත් කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාදයේ දැක්වෙන අසංඛතය පිළිබඳ පුළුල් දැනුමක් ලැබේ.",
+      "topics": "අසංඛතයේ ලක්ෂණ, සම්මුතිනිබ්බාන, තදංගනිබ්බාන, වික්ඛම්භනනිබ්බාන, සමුච්ඡෙදනිබ්බාන, නිස්සරණනිබ්බාන."
+    },
+    "NM/32FA09": {
+      "description": "අභිධම්මත්ථසංගහයේ සාකච්ඡා වන පරිදි සතර පරමාර්ථ ධර්ම විවිධ මාතෘකා යටතට වර්ග වන ආකාරය මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ආශ්‍රව (ආසව), ඕඝ (ඔඝ), යෝග (යොග) ආදි වර්ගවල එන පදවල පරමාර්ථ අරුත පැහැදිලි කළ හැකි ය.",
+      "topics": "වත්ථුධම්ම, අකුසලසංගහ, මිස්සකසංගහ, බොධිපක්ඛියසංගහ, සබ්බසංගහ."
+    },
+    "NM/41FA10,  NM/42FA10": {
+      "description": "තිකමාතිකා සහ දුකමාතිකා නමින් හැඳින්වෙන ධම්මසංගණියේ මූලික මාතෘකා, ඒවායේ පරමාර්ථ අරුත සහ ස්කන්ධ (ඛන්ධ), ආයතන (ආයතන), ධාතු (ධාතු), සත්‍ය (සච්ච) යටතේ වර්ගීකරණය ඇසුරින් මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට එක් එක් මාතිකාව එහි පරමාර්ථ ධර්ම සමඟ පැහැදිලි කිරීමටත්, එම ධර්ම ස්කන්ධ, ආයතන, ධාතු සහ සත්‍ය යටතේ වර්ග කිරීමටත් හැකි වේ.",
+      "topics": "තිකමාතිකා, දුකමාතිකා"
+    },
+    "NM/51FA13": {
+      "description": "ධාතුකථාවේ පරිච්ඡේද 14 මෙම පාඨමාලාවෙන් උගන්වනු ලැබේ. ධර්ම ස්කන්ධ, ආයතන සහ ධාතු තුළ සංග්‍රහ වන ආකාරය සහ නාම ධර්මවල සම්ප්‍රයෝගය එම පරිච්ඡේද යටතේ ඉගැන්වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ධාතුකථාවේ පරිච්ඡේද 14 අවබෝධ කරගත හැකි ය.",
+      "topics": "ධාතුකථාවේ මාතෘකා 14"
+    },
+    "NM/61FA17,  NM/62FA17": {
+      "description": "කුසලත්තික පට්ඨානයේ වාර හත මෙම පාඨමාලාවෙන් උගන්වනු ලැබේ. පඤ්හාවාරය එහි ප්‍රායෝගික යෙදීම් සමඟ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට කුසලත්තික පට්ඨානයේ වාර හත අවබෝධ කරගත හැකි ය.",
+      "topics": "කුසලත්තික පට්ඨානයේ වාර 7."
+    },
+    "NM/11V01": {
+      "description": "විනය පිටකය, එහි අටුවා සහ ටීකාවල සාකච්ඡා වන, භික්ෂු ජීවිතයට අදාළ ප්‍රධානතම ශික්ෂා පද මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. මින් කවර ශික්ෂා පදයක් හෝ බිඳීමෙන් භික්ෂු භාවය අහිමි වන බැවින් ඒවා පිළිබඳ ගැඹුරු අවබෝධයක් පැවිද්දන්ට අත්‍යවශ්‍ය ය. භික්ෂූන් වහන්සේලාට සිය හැසිරීම ඊට අනුව සකසාගත හැකි වන පරිදි පාරාජිකාවලට අදාළ සියලු වැදගත් කරුණු සාකච්ඡා වේ. මෙම ශික්ෂා පද බිඳීමට හේතු විය හැකි ප්‍රායෝගික අවස්ථා ද ථේරවාද විනය සම්ප්‍රදාය ඇසුරින් සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සතර පාරාජිකාවන්හි ආපත්ති සහ අනාපත්ති, ඒවා පැනවීමට හේතු, ආපත්තියට පත් වීමේ අංග සහ තවත් වැදගත් කරුණු රැසක් වෙන් කර හඳුනාගත හැකි ය.",
+      "topics": "මෙථුනධම්ම පාරාජිකා, අදින්නාදාන පාරාජිකා, මනුස්සවිග්ගහ පාරාජිකා, උත්තරිමනුස්සධම්ම පාරාජිකා."
+    },
+    "NM/12V02": {
+      "description": "විනය පිටකය, එහි අටුවා සහ ටීකාවල සාකච්ඡා වන, භික්ෂු පිළිවෙතට අදාළ සංඝාදිසේස ශික්ෂා පද දහතුන මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. මේවා භික්ෂු විනයේ දෙවනුවට බරපතළ ආපත්ති වන බැවින්, ඒවා බිඳීම සඳහා බුදුරජාණන් වහන්සේ නියම කළ දඬුවම්වලින් වැළකීමට පැවිද්දන්ට පැහැදිලි අවබෝධයක් තිබීම වැදගත් ය. ශික්ෂා පද පැනවීම, ආපත්ති, අනාපත්ති, අංග සහ තවත් අදාළ කරුණු කෙරෙහි අවධානය යොමු වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සංඝාදිසේස ශික්ෂා පද දහතුන, ඒවා පැනවීම, ආපත්ති, අනාපත්ති, අංග සහ සම්ප්‍රදාය තුළ පවතින විවිධ මත පිළිබඳ ගැඹුරු අවබෝධයක් ලැබේ.",
+      "topics": "සංඝාදිසේස ශික්ෂා පද 13."
+    },
+    "NM/21V03": {
+      "description": "විනය පිටකය, එහි අටුවා සහ ටීකාවල සාකච්ඡා වන, විශේෂයෙන් භික්ෂු පරිෂ්කාරවලට අදාළ නිස්සග්ගිය පාචිත්තිය ශික්ෂා පද 30 මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. කැප පරිෂ්කාර සෙවීම, ලැබීම, සෑදීම සහ පරිහරණය භික්ෂු ශීලයට දැඩි ලෙස බැඳී ඇති බැවින් මෙම ශික්ෂා පද පිළිබඳ පැහැදිලි අවබෝධයක් තිබිය යුතු ය. මුදල් පරිහරණයෙන් වැළකී භික්ෂු ජීවිතයේ අරුත රැකගැනීමට සහාය වනු පිණිස මුදල් සම්බන්ධ ශික්ෂා පද කෙරෙහි විශේෂ අවධානයක් යොමු වේ. ආරාම පරිපාලනයේ දී මුදල් කටයුතු හසුරුවන ආකාරය සහ කැප පුද්ගලික පරිෂ්කාර තබාගැනීම ප්‍රායෝගිකව සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට විනයානුකූලව පරිෂ්කාර සෙවීම, ලැබීම, සෑදීම සහ පරිහරණය පිළිබඳවත්, ආරාමික ක්‍රමය සහ භික්ෂු පෞද්ගලික ජීවිතය තුළ මුදල් සම්බන්ධ කරුණු පිළිබඳවත් දැනුම ලැබේ.",
+      "topics": "නිස්සග්ගිය ශික්ෂා පද 30."
+    },
+    "NM/31V04,  NM/32V04,  NM/41V04,  NM/42V04": {
+      "description": "විනය පිටකය, එහි අටුවා සහ ටීකාවල සාකච්ඡා වන, භික්ෂු හැසිරීම, ආරාම පරිපාලනය, පරිෂ්කාර පරිහරණය ආදියට අදාළ පාචිත්තිය ශික්ෂා පද 92 මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. භික්ෂු ශීලය ජීවිතයේ විවිධ අංශ ආවරණය කරන පුළුල් එකක් බැවින්, පිරිසිදු නොකැළැල් සීලයක් පවත්වාගැනීමට බුදුරජාණන් වහන්සේ පැනවූ සියලු ශික්ෂා පද මනාව හැදෑරීම වැදගත් ය. පාචිත්තිය ශික්ෂා පද 92 ම සවිස්තරව සාකච්ඡා කිරීමෙන් මෙම පාඨමාලාව එම අවශ්‍යතාව සපුරයි.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ශික්ෂා පද 92 ම, ඒවායේ නිදාන කථා, ආපත්ති, අනාපත්ති, අංග සහ තවත් කරුණු රැසක් සමඟ දැනගත හැකි ය.",
+      "topics": "පාචිත්තිය ශික්ෂා පද 92."
+    },
+    "NM/22V05": {
+      "description": "පාටිදේසනීය ශික්ෂා පද හතර, සේඛියා ශික්ෂා පද 75 සහ අධිකරණ (විසඳිය යුතු විනය සම්බන්ධ කරුණු) සංසිඳුවන ක්‍රම හත මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. නොකැළැල් සීලයක් රැකගැනීමට බුදුරජාණන් වහන්සේ පැනවූ සුළු ශික්ෂා පද පවා පිළිපැදිය යුතු ය. එසේ ම සංඝ සමාජයේ සුමට පැවැත්ම සඳහා විනය අධිකරණ විසඳීමේ නිවැරදි පිළිවෙළ දැනගැනීම ද ඉතා වැදගත් ය. අධිකරණ සංසිඳුවන එම ක්‍රම හත (අධිකරණසමථ) මෙහි දී සාකච්ඡා වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට පාටිදේසනීය සහ සේඛියා ශික්ෂා පදවල නිදාන කථා, ආපත්ති, අනාපත්ති, අංග සහ සම්ප්‍රදාය තුළ පවතින විවිධ මත දැනගත හැකි ය. අදාළ විනය ගැටලු විසඳීමට වඩාත් සුදුසු ක්‍රම හඳුනාගැනීමට ද හැකි වේ.",
+      "topics": "4 පාටිදෙසනීය, 75 සෙඛියා, 7 අධිකරණ සමථ."
+    },
+    "NM/11V06,  NM/12V06": {
+      "description": "සාමණේර, භික්ෂු, සික්ඛමානා සහ භික්ෂුණී පැවිද්ද හා උපසම්පදාව පිළිබඳ ප්‍රධාන සහ සුළු සියලු කරුණු මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. උපසම්පදාවට සුදුසුකම්, එහි පිළිවෙළ, සිවුරු හැරීමේ පිළිවෙළ, නිශ්‍රය (නිස්සය), ස්වාධීන වීමට සුදුසුකම් (නිස්සයමුත්තක) සහ ගුරුවරයකු වීමට අවශ්‍ය සුදුසුකම් (පරිසුපට්ඨාක) ද සාකච්ඡා වේ. භික්ෂු පරපුරේ පාරිශුද්ධිය පවත්වාගැනීමට උපසම්පදාව පිළිබඳ දැනුම අත්‍යවශ්‍ය ය.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සියලු ආකාරයේ පැවිදි හා උපසම්පදා සඳහා අවශ්‍ය සුදුසුකම් සහ ඒවායේ පිළිවෙළ දැනගත හැකි ය.",
+      "topics": "උපසම්පදාවට සුදුසුකම්, සාමණේර පැවිද්ද, භික්ෂු උපසම්පදාව, සික්ඛමානා සම්මුතිය, භික්ෂුණී උපසම්පදාව, සිවුරු හැරීම, නිශ්‍රය, ස්වාධීන වීම සහ ගුරු භික්ෂුවක් වීමට අවශ්‍ය සුදුසුකම්."
+    },
+    "NM/21V07": {
+      "description": "සංඝ සාමග්‍රියට සහ භික්ෂු පිළිවෙතේ පාරිශුද්ධියට අත්‍යවශ්‍ය වන, බුද්ධ ශාසනයේ ප්‍රමුඛතම විනය කර්ම දෙකක් වන උපෝසථය සහ පවාරණය මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. විනය, පාතිමොක්ඛ, සික්ඛාපද සහ ආපත්ති යන සංකල්ප ද සිසුන්ට හඳුන්වා දෙනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට උපෝසථයේ සහ පවාරණයේ වැදගත්කම සහ පිළිවෙළ දැනගත හැකි ය.",
+      "topics": "විනය, පාතිමොක්ඛ, සික්ඛාපද, ආපත්ති, උපෝසථ, පවාරණා, උපොසථට්ඨපන සහ පවාරණට්ඨපන."
+    },
+    "NM/22V08": {
+      "description": "භික්ෂු විනයේ ප්‍රධාන විනය කර්ම දෙකක් වන වස් එළඹීම (වස්සූපගමන) සහ කඨින චීවර පූජාව (කඨින) මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. වස් විසීමේ නිවැරදි පිළිවෙළ, වස් සිඳීම සහ වස් එළඹිය හැකි ස්ථාන සාකච්ඡා වේ. ඊට අමතරව කඨින චීවරයක ලක්ෂණ, කඨිනය ඇතිරීමේ නිවැරදි පිළිවෙළ, කඨිනයෙන් භික්ෂූන් වහන්සේලාට ලැබෙන ආනිසංස සහ එම ආනිසංස අහිමි වන ආකාර ද සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට වස් එළඹීමේ නිවැරදි පිළිවෙළ, වස් සිඳීමෙන් වැළකෙන ආකාරය සහ වස් විසීමේ අවශ්‍යතා දැනගත හැකි ය. කඨින චීවරයක ලක්ෂණ, කඨින පින්කමේ නිවැරදි පිළිවෙළ, කඨින ආනිසංස සහ ඒවා අහිමි වන ආකාර හඳුනාගැනීමට ද හැකි වේ.",
+      "topics": "වස් එළඹීම, වස් එළඹෙන ස්ථාන, වස් සිඳීම (වස්සච්ඡෙද), කඨින චීවරය, කඨිනය පිරිනැමීමේ විනය කර්මය, කඨින ආනිසංස සහ කඨින ආනිසංස අහිමි වීම."
+    },
+    "NM/31V09": {
+      "description": "චුල්ලවග්ග පාළියේ බුදුරජාණන් වහන්සේ වදාළ වත් දාහතර ම මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. වත් පිරීමේ නිවැරදි පිළිවෙළ, ඒවා හිතාමතා පැහැර හැරීමෙන් හෝ වැරදි ලෙස කිරීමෙන් වන ආපත්ති සහ වත් පිරීමේ වැදගත්කම සාකච්ඡා වේ. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ප්‍රායෝගික වත් පිළිවෙත්” (SM03) පාඨමාලාව මගින් මෙම පාඨමාලාව වඩාත් ප්‍රායෝගික සහ සජීව වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට වත් 14 හි නිවැරදි පිළිවෙළ, අදාළ ආපත්ති සහ වත් පිරීමේ ආනිසංස දැනගත හැකි ය. “ප්‍රායෝගික වත් පිළිවෙත්” (SM03) පාඨමාලාව සමඟ හැදෑරීමෙන් න්‍යායාත්මක අවබෝධය මෙන් ම ප්‍රායෝගික අත්දැකීම් ද ලැබේ.",
+      "topics": "වත්තක්ඛන්ධකයේ එන වත් 14."
+    },
+    "NM/32V10": {
+      "description": "භික්ෂු භික්ෂුණීන් පරිහරණය කරන සිවුරු පිළිබඳව මෙම පාඨමාලාවේ සවිස්තරව සාකච්ඡා කෙරේ. සිවුරේ විකාශය, එහි අත්‍යවශ්‍ය ලක්ෂණ, සිවුරු සෑදීමේ පිළිවෙළ සහ තවත් අදාළ කරුණු රැසක් මෙහි ඇතුළත් ය. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ආරාමික කුසලතා සහ ශිල්ප” (SM04) පාඨමාලාවෙන් මෙම දැනුම සිවුරු සෑදීමේ දී ප්‍රායෝගිකව යොදන ආකාරය උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සිවුරේ විකාශය, එහි අත්‍යවශ්‍ය ලක්ෂණ, සෑදීමේ පිළිවෙළ සහ තවත් විවිධ කරුණු දැනගත හැකි ය. “ආරාමික කුසලතා සහ ශිල්ප” (SM04) පාඨමාලාව සමඟ හැදෑරීමෙන් සිවුරු සෑදීම පිළිබඳ න්‍යායාත්මක අවබෝධය මෙන් ම ප්‍රායෝගික අත්දැකීම් ද ලැබේ.",
+      "topics": "සිවුරු වර්ග නවය, සිවුරේ ඉතිහාසය සහ විකාශය, භික්ෂු චීවරයක ලක්ෂණ, සිවුරු සෑදීමේ පිළිවෙළ සහ සිවුරුවලට අදාළ විවිධ කරුණු."
+    },
+    "NM/41V11": {
+      "description": "භික්ෂූන් වහන්සේලාගේ සේනාසන පිළිබඳව මෙම පාඨමාලාවේ සවිස්තරව සාකච්ඡා කෙරේ. සේනාසනවල ඓතිහාසික විකාශය, ඒවාට අදාළ විනය කර්ම සහ සේනාසනවලට අදාළ විවිධ ශික්ෂා පද රැසක් සාකච්ඡා වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සේනාසනවල විකාශය, ඒවාට අදාළ ආපත්ති සහ විනය කර්ම මෙන් ම සේනාසන ඉදි කිරීමේ සහ පරිහරණයේ දී වැදගත් වන තවත් විවිධ කරුණු දැනගත හැකි ය.",
+      "topics": "සේනාසන හැඳින්වීම, සේනාසනවල විකාශය, සේනාසනවලට අදාළ ආපත්ති, සේනාසනවලට අදාළ විනය කර්ම සහ සේනාසනවලට අදාළ විවිධ කරුණු."
+    },
+    "NM/42V12": {
+      "description": "ආහාර ද්‍රව්‍ය වර්ගීකරණය, විවිධ බෙහෙත් සහ බුදුරජාණන් වහන්සේ අනුමත කළ ප්‍රතිකාර කෙරෙහි මෙම පාඨමාලාව ප්‍රධාන වශයෙන් අවධානය යොමු කරයි. ඊට අමතරව සංඝික දාන, උද්දෙස භත්ත ආදි විවිධ දාන ප්‍රභේද ද උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට විනයේ එන ආහාර වර්ගීකරණ, බුදුරජාණන් වහන්සේ අනුමත කළ බෙහෙත් සහ ප්‍රතිකාර, ආහාරවලට අදාළ ආපත්ති අවබෝධ කරගැනීමටත්, ශාසනයේ එන විවිධ දාන ප්‍රභේද හඳුනාගැනීමටත් හැකි වේ.",
+      "topics": "ආහාර ද්‍රව්‍ය වර්ගීකරණය, බුදුරජාණන් වහන්සේ අනුමත කළ විවිධ බෙහෙත් සහ ප්‍රතිකාර, දාන ප්‍රභේද"
+    },
+    "NM/51V13": {
+      "description": "ඛුද්දකවත්ථුක්ඛන්ධකයේ සහ චම්මක්ඛන්ධකයේ එන විවිධ සුළු ශික්ෂා පද කෙරෙහි මෙම පාඨමාලාව අවධානය යොමු කරයි. පිරිසිදු භික්ෂු ජීවිතයක් ගත කිරීමට බුදුරජාණන් වහන්සේ වදාළ සුළු ම ශික්ෂා පදය පවා දැනගැනීම වැදගත් ය. මෙම පාඨමාලාව එම දැනුම සපයයි.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ඛුද්දකවත්ථුක්ඛන්ධකයේ සහ චම්මක්ඛන්ධකයේ එන විවිධ ශික්ෂා පද පිළිබඳ දැනුම ලැබේ.",
+      "topics": "ඛුද්දකවත්ථුක්ඛන්ධක සහ චම්මක්ඛන්ධක"
+    },
+    "NM/51V14,  NM/52V14,  NM/61V14,  NM/62V14": {
+      "description": "භික්ෂුණී පාතිමොක්ඛයේ එන ශික්ෂා පද 311 මෙම පාඨමාලාවෙන් උගන්වනු ලැබේ. මෙහි දී ප්‍රධාන වශයෙන් සාකච්ඡා වන්නේ භික්ෂුණීන්ට පමණක් පනවන ලද ශික්ෂා පද ය. භික්ෂූන්ට ද අදාළ වන භික්ෂුණී ශික්ෂා පද ද සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට භික්ෂුණීන්ට ආවේණික ශික්ෂා පද සහ ඒ අතරින් භික්ෂූන්ට අදාළ ශික්ෂා පද හඳුනාගත හැකි ය.",
+      "topics": "පාරාජිකා, සංඝාදිසෙස, නිස්සග්ගිය පාචිත්තිය, පාචිත්තිය, පාටිදෙසනීය"
+    },
+    "NM/52V15": {
+      "description": "අෂ්ට ගරු ධර්ම (අට්ඨගරුධම්ම) පැනවීමත් සමඟ භික්ෂුණී ශාසනය පිහිටුවන ලද ආකාරය මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. භික්ඛුනීඛන්ධකයේ එන භික්ෂුණී විනය ශික්ෂා පද ද සාකච්ඡා වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද භික්ෂුණී ශාසනයේ ආරම්භය සහ විකාශය දැනගත හැකි ය. ඛන්ධක විනයේ බුදුරජාණන් වහන්සේ පැනවූ සියලු ශික්ෂා පද පිළිබඳ මනා දැනුමක් ද ලැබේ.",
+      "topics": "භික්ෂුණී ශාසනය පිහිටුවීම, අෂ්ට ගරු ධර්ම, භික්ෂුණීන් සඳහා වූ ඛන්ධක ශික්ෂා පද."
+    },
+    "NM/61V16,  NM/62V16": {
+      "description": "සීමා (සංඝයා සමගිව විනය කර්ම සිදු කරන ප්‍රදේශ) සහ සිව් වැදෑරුම් විනය කර්ම කෙරෙහි මෙම පාඨමාලාව අවධානය යොමු කරයි. භික්ෂු පරපුරේ පාරිශුද්ධියට විනය කර්ම නිසි ලෙස සිදු කිරීම අත්‍යවශ්‍ය ය. විනය කර්ම නිවැරදිව සිදු කිරීමට අවශ්‍ය සියලු දැනුම සහ සීමා නිසි පරිදි සම්මත කරන ක්‍රම මෙහි දී ලබා දෙනු ලැබේ. පරිවාස, මානත්ත සහ අබ්භාන පිළිවෙළවල් මෙන් ම සංඝාදිසේස ආපත්තිවලින් පිරිසිදු වීමේ පිළිවෙළ කෙරෙහි විශේෂ අවධානයක් යොමු වේ. ධර්මායතනයේ සියලු කටයුතු විනයානුකූලව සිදු වන බැවින් විවිධ විනය කර්ම පිළිබඳ ප්‍රායෝගික අත්දැකීම් ද ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සීමා සම්මත කිරීමට සහ ඕනෑ ම විනය කර්මයක් නිවැරදිව සිදු කිරීමට දැනුම ලැබේ. වැරදි ලෙස සම්මත කළ සීමාවල සහ වැරදි ලෙස කළ විනය කර්මවල දෝෂ හඳුනාගැනීමටත්, සංඝාදිසේස ආපත්තිවලින් පිරිසිදු වීමේ නියම පිළිවෙළ දැනගැනීමටත් හැකි වේ.",
+      "topics": "සීමා, සීමා සම්මත කිරීම, සීමා දෝෂ, සිව් වැදෑරුම් විනය කර්ම, පරිවාස, මානත්ත සහ අබ්භාන."
+    },
+    "NM/11S01": {
+      "description": "තෙරුවන, ත්‍රිවිධ චෛත්‍ය, දස අකුසල් සහ දස පින්කිරියවත් වැනි බුදු දහමේ මූලික සංකල්ප මෙම පාඨමාලාවෙන් උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට තෙරුවන් ගුණ, ත්‍රිවිධ චෛත්‍යයේ ලක්ෂණ සහ ථේරවාද ඉගැන්වීම්වල එන කුසල් අකුසල් පිළිබඳ සංකල්ප හඳුනාගත හැකි ය.",
+      "topics": "තෙරුවන, ත්‍රිවිධ චෛත්‍ය, දස අකුසල් සහ දස පින්කිරියවත්."
+    },
+    "NM/22S02": {
+      "description": "මංගල සූත්‍රය සහ සිඟාලෝවාද සූත්‍රය පදනම් කරගෙන, පවුල, ඇසුරු කරන්නන්, සමාජය සහ වෙනත් සත්ත්වයන් කෙරෙහි පුද්ගලයකු පිළිපැදිය යුතු ආචාර ධර්ම මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට මංගල සූත්‍රයේ එන මංගල කරුණු 38 සහ සිඟාලෝවාද සූත්‍රයේ එන අන්‍යෝන්‍ය යුතුකම් හඳුනාගත හැකි ය.",
+      "topics": "මංගල සූත්‍රය, සිඟාලෝවාද සූත්‍රය"
+    },
+    "NM/41S03": {
+      "description": "බෞද්ධ පිළිවෙතේ ප්‍රධාන කුලුනක් වන දානය පිළිබඳ සංකල්ප සූත්‍ර පිටකයේ විවිධ සූත්‍ර ඇසුරෙන් මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. විශේෂයෙන් දානයට අදාළ ථේරවාද මූලධර්ම පැහැදිලි කරනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට දානයට අදාළ මූලික ඉගැන්වීම් පිළිබඳ ඉතා පැහැදිලි අවබෝධයක් සහ දානය අරභයා දෙසූ සූත්‍ර රැසක් පිළිබඳ දැනුම ලැබේ.",
+      "topics": "ආමිසදාන, ධම්මදාන, අභයදාන, සප්පුරිසදානසුත්ත, දක්ඛිණාවිභංගසුත්ත, වෙලාමසුත්ත, කාලදානසුත්ත, ඉතිවුත්තකයේ දානසුත්ත."
+    },
+    "NM/42S04": {
+      "description": "බුදු දහමේ සියලු ආධ්‍යාත්මික පිළිවෙත්වල පදනම වන සීලය පිළිබඳ සංකල්පය විවිධ සූත්‍ර, ඒවායේ අටුවා සහ විසුද්ධිමග්ගය ඇසුරෙන් මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. සීලයට අදාළ ථේරවාද මූලධර්ම ද පැහැදිලි කරනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද සම්ප්‍රදායේ දැක්වෙන සීලය සහ එහි වර්ගීකරණ පිළිබඳ පුළුල් අවබෝධයක් ලැබේ. පාතිමොක්ඛසංවරසීල, ඉන්ද්‍රියසංවරසීල, ආජීවපාරිසුද්ධිසීල සහ පච්චයසන්නිස්සිතසීල යන සිව් වැදෑරුම් සීලය පිළිබඳ විශේෂ දැනුමක් ද ලැබේ.",
+      "topics": "සීලයේ ලක්ෂණ, සීල වර්ගීකරණය, පාතිමොක්ඛසංවරසීල, ඉන්ද්‍රියසංවරසීල, ආජීවපාරිසුද්ධිසීල සහ පච්චයසන්නිස්සිතසීල, සීලයේ ආනිසංස, සීලයට අදාළ විවිධ සූත්‍ර"
+    },
+    "NM/51S05": {
+      "description": "සිල්වත් ථේරවාද භික්ෂූන් වහන්සේලා පුරන ධුතාංග පිළිවෙත් මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. සමාදන් වන ආකාරය, දැඩි බව අනුව අවස්ථා, ප්‍රායෝගික යෙදීම ආදිය ඇතුළුව විසුද්ධිමග්ගයේ සහ එහි ටීකාවේ එන ධුතාංගවලට අදාළ සියලු වැදගත් කරුණු සාකච්ඡා වේ. ධර්මායතනයේ අනුගමනය කරන විනය පිළිවෙළ නිසා ඇතැම් ධුතාංග ප්‍රායෝගිකව පිරීමට සිසුන්ට පහසුකම් සැලසේ.\nධුතාංගවලට අමතරව, නාලක පටිපදා සහ ගතපච්චාගතවත්ත වැනි ඉතා දැඩි ආධ්‍යාත්මික පිළිවෙත් කිහිපයක් ද සාකච්ඡා කරමින් පුරාණ ථේරවාද පිළිවෙත් පැහැදිලි කරනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ධුතාංග සමාදන් වන ආකාර සහ ඒවායේ ප්‍රායෝගික යෙදීම හඳුනාගත හැකි ය. එම දැනුම පිළිවෙතට නඟා ආධ්‍යාත්මික ආනිසංස ප්‍රත්‍යක්ෂ කරගැනීම ද සිසුන්ගෙන් අපේක්ෂා කෙරේ.",
+      "topics": "ධුතාංග 13, නාලක පටිපදා, ගතපච්චාගතවත්ත."
+    },
+    "NM/52S06": {
+      "description": "ථේරවාද ඉගැන්වීම්වල දැක්වෙන පරිදි සංසාරයේ කාම සුඛයේ ආදීනව මෙම පාඨමාලාවෙන් පැහැදිලි කෙරේ. නිරය, තිරිසන්, ප්‍රේත සහ අසුර යන සතර අපාය කෙරෙහි විශේෂ අවධානයක් යොමු වේ. එම අපායවල විඳින විවිධ දුක් මෙන් ම සංසාරයේ සියලු සත්ත්වයන් විඳින පොදු දුක ද උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට කාමයේ ආදීනව හඳුනාගත හැකි ය. දුගතීන් සහ ඒවාට ආවේණික දුක් පිළිබඳ ථේරවාදයේ එන කරුණු දැනගැනීමටත්, අකුසල කර්මවල යෙදීමේ අනතුර අවබෝධ කරගැනීමටත් හැකි වේ.",
+      "topics": "කාමයේ ආදීනව, සතර අපාය, අපායවලට ආවේණික දුක්, සියලු භවවල පොදු දුක"
+    },
+    "NM/61S07": {
+      "description": "බුදුරජාණන් වහන්සේ දෙසූ විවිධ සූත්‍ර ඇසුරෙන්, කාමාශා සහ කාම සුඛය අත්හැරීමේ ආනිසංස මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. විසුද්ධිමග්ගය පදනම් කරගෙන ධුතාංග 13 සහ සංසාරයෙන් මිදීමේ වැදගත්කම ද සාකච්ඡා වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට කාමාශාවෙන් සහ කාම සුඛයෙන් වෙන් වීමේ ආනිසංස හඳුනාගත හැකි ය. ධුතාංග පුරන ආකාරය පිළිබඳ මනා දැනුමක් ද ලැබේ.",
+      "topics": "නෛෂ්ක්‍රම්‍යයේ ආනිසංස, නෛෂ්ක්‍රම්‍යයේ ආනිසංසවලට අදාළ සූත්‍ර, ධුතාංග 13"
+    },
+    "NM/62S08": {
+      "description": "බුදුරජාණන් වහන්සේගේ හරවත් ම දේශනාව වන චතුරාර්ය සත්‍යය, ධම්මචක්කප්පවත්තන සූත්‍රය සහ එහි අටුවාව පදනම් කරගෙන මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද මූලධර්ම පදනම් කරගෙන එක් එක් සත්‍යය පිළිබඳ ගැඹුරු අවබෝධයක් ලැබේ.",
+      "topics": "දුක්ඛ සත්‍යය, සමුදය සත්‍යය, නිරෝධ සත්‍යය, මාර්ග සත්‍යය."
+    },
+    "NM/12S09, NM/21S09": {
+      "description": "අවසන් සම්මා සම්බුදුරජාණන් වහන්සේලා සත් නම, පසේබුදුරජාණන් වහන්සේලා කිහිප නමක්, අග්‍ර ශ්‍රාවක දෙනම, මහා ශ්‍රාවකයන් වහන්සේලා, ප්‍රකට භික්ෂුණීන් සහ බෞද්ධයන්ට ආදර්ශයක් වන සුප්‍රසිද්ධ උපාසක උපාසිකාවන් කිහිප දෙනකුගේ චරිත කථා මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. බුද්ධවංස පාළිය, අපදාන පාළිය සහ ඒවායේ අටුවා මෙයට පදනම් වන අතර අංගුත්තර නිකාය අටුවාව ද බොහෝ සෙයින් පරිශීලනය කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට බුදුවරුන්, පසේබුදුවරුන්, රහතන් වහන්සේලා සහ ආර්යයන් වහන්සේලා කිහිප නමක් පිළිබඳ දැනුම ලැබේ. උන්වහන්සේලාගේ ඇතැම් ගුණ තමන් තුළ ඇති කරගැනීම ද අපේක්ෂා කෙරේ.",
+      "topics": "බුදුවරුන් සත් නම, පසේබුදුවරුන්, අග්‍ර ශ්‍රාවකයන්, මහා ශ්‍රාවකයන්, ප්‍රකට භික්ෂුණීන්, සුප්‍රසිද්ධ උපාසක උපාසිකාවන්"
+    },
+    "NM/31S14,  NM/32S14": {
+      "description": "ඛුද්දකපාඨ පාළියේ එන ප්‍රකට සූත්‍ර කිහිපයක් වන මෙත්ත සූත්‍රය, රතන සූත්‍රය, තිරෝකුඩ්ඩ සූත්‍රය සහ නිධිකණ්ඩ සූත්‍රය මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට මෙත්ත සූත්‍රයේ මූලික ඉගැන්වීම්, රතන සූත්‍රයේ එන තෙරුවන් ගුණ, තිරෝකුඩ්ඩ සූත්‍රයේ එන ප්‍රේතයන් සහ පින් අනුමෝදන් කිරීම පිළිබඳ ඉගැන්වීම් සහ නිධිකණ්ඩ සූත්‍රයේ එන පින් කිරීමේ වැදගත්කම දැනගත හැකි ය.",
+      "topics": "මෙත්ත සූත්‍රය, රතන සූත්‍රය, තිරෝකුඩ්ඩ සූත්‍රය, නිධිකණ්ඩ සූත්‍රය"
+    },
+    "NM/11PL01, NM/12PL01, NM/21PL01, NM/22PL01": {
+      "description": "ව්‍යාකරණයේ අංග හත ම ආවරණය කරමින් පාලි භාෂාවේ මූලික කුසලතා ලබා දීම මෙම පාඨමාලාවේ අරමුණ යි. පාඨමාලාවේ වසර දෙක තුළ සිසුන් සැලකිය යුතු පාලි පාඨ ප්‍රමාණයක් කියවිය යුතු ය.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට සරල සූත්‍ර සහ ධම්මපද අටුවාව, ජාතක අටුවාව වැනි ග්‍රන්ථවල එන කථා කියවිය හැකි ය. විවිධ මාතෘකා යටතේ පාලි රචනා ලිවීමේ හැකියාව මෙන් ම සන්ධි, නාම, කාරක, සමාස, තද්ධිත, ආඛ්‍යාත සහ කිතක යන පාලි ව්‍යාකරණයේ අංග හත පිළිබඳ මධ්‍යම මට්ටමේ දැනුමක් ද ලැබේ.",
+      "topics": "විභක්ති, ක්‍රියා විභක්ති, වරනැඟීම්, සන්ධි, කර්ම කාරකය, ධාතු, නිපාත, උපසර්ග, සංඛ්‍යා, කාරක, සමාස, තද්ධිත, කිතක, කියවීමේ අභ්‍යාස"
+    },
+    "NM/31PL02, NM/32PL02,  NM/41PL02,  NM/42PL02,  NM/51PL02": {
+      "description": "නිරුත්තිදීපනිය පදනම් කරගෙන, කච්චායන, මොග්ගල්ලාන, රූපසිද්ධි සහ සද්දනීති ඇසුරින් පාලි ව්‍යාකරණයේ අංශ හත ම මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට පාලි ව්‍යාකරණය සහ විවිධ පාලි සම්ප්‍රදායන් අනුගමනය කරන ප්‍රවේශ පිළිබඳ ගැඹුරු දැනුමක් ලැබේ. ඕනෑ ම පාලි පාඨයක ව්‍යාකරණය හඳුනාගැනීමට ද හැකි වේ.",
+      "topics": "සන්ධි, නාම, කාරක, සමාස, තද්ධිත, ආඛ්‍යාත සහ කිතක."
+    },
+    "NM/31PL03, NM/32PL03,  NM/41PL03,  NM/42PL03,  NM/51PL03": {
+      "description": "අධ්‍යයන වාර පහක් පුරා පැවැත්වෙන මෙම පාඨමාලාවේ දී ත්‍රිපිටකය, අටුවා සහ ටීකාවල එන විවිධ පාලි පාඨ සිසුන්ට හඳුන්වා දෙනු ලැබේ. බොහෝ පාඨ ව්‍යාකරණ වශයෙන් ද මනාව විශ්ලේෂණය කෙරේ. ඒ සමඟ ම පාලි පාඨ නිදහසේ කියවීම ද පුහුණු කරවනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට අවශ්‍ය විටෙක ශබ්දකෝෂයක ආධාරයෙන් පාලි සාහිත්‍යයේ සියලු වර්ගයේ පාඨ කියවිය හැකි ය. නිදහස් කියවීම සහ විශ්ලේෂණාත්මක කියවීම පිළිබඳ කුසලතා ද වර්ධනය වේ.",
+      "topics": "ත්‍රිපිටකය, අටුවා සහ ටීකාවලින් තෝරාගත් පාඨ"
+    },
+    "NM/61PL04": {
+      "description": "මෙම පාඨමාලාව පාලි සාහිත්‍යයේ විවිධ ප්‍රභේද සිසුන්ට හඳුන්වා දෙයි. ඇතැම් පශ්චාත් ත්‍රිපිටක පාලි ග්‍රන්ථවල ප්‍රකට කතුවරුන් පිළිබඳ තොරතුරු ද උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට විවිධ වර්ගීකරණ යටතේ පාලි ග්‍රන්ථ හඳුනාගැනීමටත්, ප්‍රකට පාලි ග්‍රන්ථ සහ කතුවරුන් පිළිබඳ මූලික දැනුමක් ලබාගැනීමටත් හැකි වේ.",
+      "topics": "තිපිටක, අට්ඨකථා, ටීකා, අනුටීකා, මධුටීකා, අත්ථයොජනා, ගණ්ඨි, නිස්සය, නිඝණ්ඩු, වංසකථා."
+    },
+    "NM/62PL05": {
+      "description": "වුත්තෝදය සහ සුබෝධාලංකාරය පදනම් කරගෙන මෙම පාඨමාලාව පාලි ඡන්දස් ශාස්ත්‍රය සිසුන්ට හඳුන්වා දෙයි.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට පාලි ගාථා බැඳීමටත්, ත්‍රිපිටක සහ පශ්චාත් ත්‍රිපිටක ග්‍රන්ථවල එන ගාථා විශ්ලේෂණය කිරීමටත් හැකි වේ.",
+      "topics": "වුත්තෝදය, සුබෝධාලංකාරයෙන් තෝරාගත් කොටස්"
+    },
+    "NM/52PL06, NM/61PL06": {
+      "description": "අටුවා පාඨ විශ්ලේෂණය කිරීමේ පෞරාණික සාම්ප්‍රදායික ක්‍රම මෙම පාඨමාලාවෙන් සිසුන්ට හඳුන්වා දෙනු ලැබේ. නෙත්තිප්පකරණයේ එන ක්‍රම ථේරවාද ඉගැන්වීම් සඳහා යොදන ආකාරය ද හඳුන්වා දෙනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද මූලධර්ම සහ පාලි ව්‍යාකරණය උල්ලංඝනය නොකර අටුවා පාඨ ගැඹුරින් විශ්ලේෂණය කළ හැකි ය. දළ්හීකරණ, තප්පාකටීකරණ, විත්ථාර, අන්වය සහ බ්‍යතිරෙක ආදි ලෙස අටුවාවල එන එක් එක් වාක්‍යය හඳුනාගෙන නම් කිරීමට ද හැකි වේ.",
+      "topics": "අත්ථයොජනා, වාක්‍යපභෙද, වාක්‍යදොස, සංවණ්ණනා, නෙත්තිනය ආදිය."
+    },
+    "NM/31M01, NM32M01": {
+      "description": "විසුද්ධිමග්ගයේ දැක්වෙන පරිදි කසිණ භාවනාව මෙම පාඨමාලාවේ දී උගන්වනු ලැබේ. මූලික කසිණ මණ්ඩල සාදන ආකාරය පිළිබඳ උපදෙස් සහ ඒවායින් කිහිපයක් සෑදීමේ ප්‍රායෝගික පැවරුම් ද ලබා දේ. රූපාවචර ධ්‍යාන පහට (රූපාවචර ඣාන) පැමිණීමේ සිට අරූපාවචර ධ්‍යාන හතර (අරූපාවචර ඣාන) දක්වා අනුගමනය කළ යුතු සියලු පියවර ඉගැන්වේ. අභිඥා (අභිඤ්ඤාණ) දියුණු කිරීම සහ ප්‍රගුණ කිරීම පිළිබඳ විසුද්ධිමග්ගයේ එන ක්‍රම ද උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ධ්‍යාන සහ අභිඥා ලබන තෙක් පවා සිය කසිණ භාවනාව ඉදිරියට ගෙන යාමට අවශ්‍ය දැනුම ලැබේ.",
+      "topics": "පඨවි කසිණ භාවනාව, සෙසු කසිණ භාවනා, කසිණ භාවනාවේ ආනිසංස, අරූප භාවනා හතර, අභිඥා."
+    },
+    "NM/41M02": {
+      "description": "විසුද්ධිමග්ගයේ දැක්වෙන දස අසුභය (දස අසුභ) අරමුණු කරගෙන සමාධිය දියුණු කිරීමට අවශ්‍ය සියලු දැනුම මෙම පාඨමාලාවෙන් උගන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට අසුභ භාවනාව වැඩීමට අවශ්‍ය දැනුම ලැබේ.",
+      "topics": "දස අසුභ භාවනා ක්‍රම"
+    },
+    "NM/41M03": {
+      "description": "විසුද්ධිමග්ගයේ දැක්වෙන අනුස්සති භාවනා හත (සත්ත අනුස්සති භාවනා) වැඩීමට අවශ්‍ය දැනුම මෙම පාඨමාලාවෙන් ලබා දෙනු ලැබේ. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ප්‍රායෝගික භාවනාව” (SM01) සමඟ සමගාමීව පැවැත්වෙන බැවින් මෙම දැනුම ප්‍රායෝගික වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද ඉගැන්වීම් අනුව අනුස්සති භාවනා හත නිවැරදිව වැඩිය හැකි ය. “ප්‍රායෝගික භාවනාව” (SM01) සමඟ හැදෑරීමෙන් න්‍යායාත්මක දැනුම මෙන් ම ප්‍රායෝගික කුසලතා ද ලැබේ.",
+      "topics": "බුද්ධානුස්සති, ධම්මානුස්සති, සංඝානුස්සති, සීලානුස්සති, චාගානුස්සති, දෙවතානුස්සති, උපසමානුස්සති"
+    },
+    "NM/42M04": {
+      "description": "විසුද්ධිමග්ගයේ දැක්වෙන සතර බ්‍රහ්ම විහාර (බ්‍රහ්මවිහාර) භාවනා වැඩීමට අවශ්‍ය දැනුම මෙම පාඨමාලාවෙන් ලබා දෙනු ලැබේ. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ප්‍රායෝගික භාවනාව” (SM01) සමඟ සමගාමීව පැවැත්වෙන බැවින් මෙම දැනුම ප්‍රායෝගික වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද ඉගැන්වීම් අනුව සතර බ්‍රහ්ම විහාර භාවනා නිවැරදිව වැඩිය හැකි ය. “ප්‍රායෝගික භාවනාව” (SM01) සමඟ හැදෑරීමෙන් න්‍යායාත්මක දැනුම මෙන් ම ප්‍රායෝගික කුසලතා ද ලැබේ.",
+      "topics": "මෙත්තා, කරුණා, මුදිතා, උපෙක්ඛා"
+    },
+    "NM/42M05": {
+      "description": "විසුද්ධිමග්ගයේ දැක්වෙන මරණානුස්සතිය (මරණානුස්සති) සහ ආහාරයේ පිළිකුල් සංඥාව (ආහාරෙ පටිකූලසඤ්ඤා) වැඩීමට අවශ්‍ය දැනුම මෙම පාඨමාලාවෙන් ලබා දෙනු ලැබේ. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ප්‍රායෝගික භාවනාව” (SM01) සමඟ සමගාමීව පැවැත්වෙන බැවින් මෙම දැනුම ප්‍රායෝගික වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ථේරවාද ඉගැන්වීම් අනුව මරණානුස්සතිය සහ ආහාරයේ පිළිකුල් සංඥාව නිවැරදිව වැඩිය හැකි ය. “ප්‍රායෝගික භාවනාව” (SM01) සමඟ හැදෑරීමෙන් න්‍යායාත්මක දැනුම මෙන් ම ප්‍රායෝගික කුසලතා ද ලැබේ.",
+      "topics": "මරණානුස්සතිය, ආහාරයේ පිළිකුල් සංඥාව"
+    },
+    "NM/51M06": {
+      "description": "විදර්ශනා භාවනාව වැඩීමට අවශ්‍ය මූලික දැනුම මෙම පාඨමාලාවේ සාකච්ඡා කෙරේ. විදර්ශනා පිළිවෙත පිළිබඳ සමස්ත හැඳින්වීමක් සහ ඊට අදාළ මූලධර්ම කිහිපයක් ද ඉදිරිපත් කෙරේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට විදර්ශනාවේ දී මෙනෙහි කළ යුතු ධර්ම (විපස්සනාභූමි) සහ විදර්ශනා පිළිවෙතට අදාළ මූලධර්ම කිහිපයක් පිළිබඳ මනා දැනුමක් ලැබේ.",
+      "topics": "විපස්සනාභූමි (විදර්ශනාවට අරමුණු වන ධර්ම), ප්‍රඥප්තිය ඉක්මවා යාම (පඤ්ඤත්තිසමතික්කමන)."
+    },
+    "NM/51M07, NM/52M07, NM61M07, NM/62M07": {
+      "description": "අධ්‍යයන වාර තුනක් පුරා පැවැත්වෙන මෙම පාඨමාලාවෙන් දිට්ඨිවිසුද්ධි සිට අනුලොමඤාණ දක්වා සියලු විදර්ශනා ඥාන උගන්වනු ලැබේ. දිට්ඨිවිසුද්ධි පාඩම්වල දී ධාතු මනසිකාරය පැහැදිලි කෙරේ. “ආධ්‍යාත්මික පිළිවෙත සහ ආරාමික පුහුණුව” විෂයය යටතේ එන “ප්‍රායෝගික භාවනාව” (SM01) සමඟ සමගාමීව පැවැත්වෙන බැවින් මෙම දැනුම ප්‍රායෝගික වේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට තමන් විසින් ම විදර්ශනා පිළිවෙත නිවැරදිව ගෙන යාමට අවශ්‍ය සියලු දැනුම ලැබේ. “ප්‍රායෝගික භාවනාව” (SM01) සමඟ හැදෑරීමෙන් විදර්ශනා භාවනාව වැඩීමේ න්‍යායාත්මක දැනුම මෙන් ම ප්‍රායෝගික කුසලතා ද ලැබේ.",
+      "topics": "දිට්ඨිවිසුද්ධි, ධාතුමනසිකාර, කංඛාවිතරණවිසුද්ධි, සම්මසනඤාණ, මග්ගාමග්ගඤාණදස්සනවිසුද්ධි, නව මහා විදර්ශනා ඥාන."
+    },
+    "NM/61M08": {
+      "description": "විදර්ශනා පිළිවෙත අවසානයේ ලෝකෝත්තර තත්ත්වයන්ට පැමිණෙන ආකාරය පිළිබඳව මෙම පාඨමාලාවෙන් කරුණු දැක්වේ. ඵල සමාපත්තියට (ඵලසමාපත්ති) සමවැදීම, ප්‍රත්‍යවේක්ෂණ ඥාන (පච්චවෙක්ඛණඤාණ) පහළ වීම සහ නිරෝධ සමාපත්තියට (නිරොධසමාපත්ති) සමවැදීම ද උගන්වනු ලැබේ. එක් එක් ලෝකෝත්තර මාර්ගයෙන් ප්‍රහාණය වන කෙලෙස් ද සිසුහු ඉගෙන ගනිති.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ලෝකෝත්තර තත්ත්වයන්ට පැමිණෙන ආකාරය සහ විදර්ශනා භාවනාව සම්පූර්ණ වීමෙන් ප්‍රහාණය වන කෙලෙස් පිළිබඳ න්‍යායාත්මක දැනුම ලැබේ.",
+      "topics": "ලෝකෝත්තර මාර්ගයට පැමිණීම, ලෝකෝත්තර ඵල සමාපත්තිය (ඵලසමාපත්ති), ප්‍රත්‍යවේක්ෂණ ඥාන (පච්චවෙක්ඛණඤාණ), නිරෝධ සමාපත්තිය (සඤ්ඤාවෙදයිතනිරොධ/නිරොධසමාපත්ති) සහ කෙලෙස් ප්‍රහාණය (කිලෙසප්පහාන)."
+    },
+    "From NM11SM01 to NM/62SM01 (twelve semesters)": {
+      "description": "බෞද්ධ පැවිදි ජීවිතයේ එක ම අරමුණ සිත පිරිසිදු කර කෙලෙස් නසා දුකින් මිදීම බැවින්, නිරතුරුව භාවනා කිරීමේ පුරුද්ද ඇති කරගැනීම භික්ෂූන් වහන්සේලාට වැදගත් ය. මෙම පාඨමාලාව සකසා ඇත්තේ එම අරමුණ උදෙසා ය. භාවනා ගුරුවරයකු විසින් සතියකට දෙවරක් භාවනා ශාලාවේ දී ශමථ සහ විදර්ශනා කර්මස්ථාන පිළිබඳ සිසුන්ට මඟ පෙන්වනු ලැබේ.",
+      "outcomes": "පාඨමාලාව අවසානයේ සිසුන්ට ශමථ සහ විදර්ශනා භාවනා වැඩීමේ ප්‍රායෝගික අත්දැකීම් ලැබේ. පාඨමාලාව අවසන් වන විට භාවනා කිරීමේ පුරුද්දක් ඇති කරගෙන තිබීම අපේක්ෂා කෙරේ.",
+      "topics": "ආනාපානසතිය (ආනාපානසති), සතර බ්‍රහ්ම විහාර (බ්‍රහ්මවිහාර), කායගතාසතිය (කායගතාසති), අනුස්සති හත (සත්ත අනුස්සති), මරණානුස්සතිය (මරණානුස්සති), ආහාරයේ පිළිකුල් සංඥාව (ආහාරෙ පටිකූලසඤ්ඤා) සහ විදර්ශනා භාවනාව (විපස්සනා)"
+    },
+    "From NM11SM02 to NM/62SM02 (twelve semesters)": {
+      "description": "දිනපතා තෙරුවන් වැඳීම බෞද්ධ පැවිද්දන්ගේ ප්‍රශංසනීය පුරුද්දකි. එමගින් සද්ධා, විරිය, පඤ්ඤා, සති ආදි ආධ්‍යාත්මික ගුණ වැඩේ. දිනපතා වන්දනාව ඇගයීමෙන් එහි උනන්දුවෙන් යෙදීමට සිසුන් දිරිමත් වේ. පාඨමාලාව අවසානයේ තමන්ගේ ම ආධ්‍යාත්මික දියුණුව ඇගයීමට ද එය උපකාරී වේ.",
+      "outcomes": "මෙම පාඨමාලාව තුළින් සිසුන් තුළ නිරතුරුව තෙරුවන් වැඳීමේ පුරුද්ද ඇති වන අතර, ආධ්‍යාත්මික ගුණ වර්ධනය කරගැනීමට ද හැකි වේ."
+    },
+    "From NM/11SM03 to NM/62SM03 (twelve semesters)": {
+      "description": "විනය නිසි ලෙස පිළිපැදීමට නම් බෞද්ධ පැවිද්දන් වත් පිළිවෙත්හි යෙදීම වැදගත් ය. සමගියෙන් කටයුතු කරමින්, යුතුකම් ඉටු කරමින්, එදිනෙදා ජීවිතයේ දී එකිනෙකාට උපකාර කිරීමෙන් ප්‍රශංසනීය ගුණාංග වැඩේ. විනය පිටකයේ දැක්වෙන විවිධ වත්වලට සහභාගි වීමට සිසුන්ට අවස්ථාව ලැබෙන පරිදි මෙම පාඨමාලාව සකසා ඇත. එය “වත් පිළිවෙත්” (V09) පාඨමාලාව ප්‍රායෝගික සහ සජීව කරයි.",
+      "outcomes": "මෙම පාඨමාලාව තුළින් සිසුන්ට වත් පිළිවෙත් ඵලදායී ලෙස ඉටු කිරීමේ කුසලතා මෙන් ම එකිනෙකා කෙරෙහි මෛත්‍රිය, කරුණාව සහ සහකම්පනය වැනි ගුණ ද වර්ධනය වේ."
+    },
+    "From NM/31SM04 to  NM/62SM04 (eight semesters)": {
+      "description": "සිවුරු මැසීම, සිවුරු පඬු පෙවීම, පාත්‍ර පඬු පෙවීම ආදි විශේෂිත ආරාමික කුසලතා සිසුන් තුළ වර්ධනය කිරීම සඳහා මෙම පාඨමාලාව සකසා ඇත. එවැනි කුසලතා භික්ෂූන්ට පිහිටක් ලෙස (නාථකරණධම්ම) දක්වා ඇති බැවින්, මෙම පාඨමාලාව ශිෂ්‍ය භික්ෂූන් වහන්සේලාගේ සමස්ත හැකියාව ඉහළ නංවයි.",
+      "outcomes": "මෙම පාඨමාලාව නිම කිරීමෙන් සිසුන්ට සිවුරු මැසීම, සිවුරු පඬු පෙවීම, පාත්‍ර පඬු පෙවීම ආදි ශිල්ප පිළිබඳ කුසලතා ලැබේ."
+    }
+  }
+}

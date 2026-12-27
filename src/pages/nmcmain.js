@@ -1,4 +1,5 @@
 import Head from 'next/head';
+import Trans from 'next-translate/Trans';
 import useTranslation from 'next-translate/useTranslation';
 import { useRouter } from 'next/router';
 import Header from '../components/header/Header';
@@ -33,7 +34,7 @@ export default function NMCMain() {
         }}
       />
       <Container>
-        <h3>Get Registered - ලියාපදිංචි වන්න </h3>
+        <h3>{t('get_registered')}</h3>
 
         <Tabs
           defaultActiveKey="English"
@@ -41,7 +42,7 @@ export default function NMCMain() {
           id="noanim-tab-example"
           className="mb-3"
         >
-          <Tab eventKey="English" title="English">
+          <Tab eventKey="English" title={t('tab_english')}>
             <h5>{t('calling_applications_nm_program')}</h5>
             <p>
             {t('nm_program_p1')}
@@ -53,7 +54,7 @@ export default function NMCMain() {
             {t('nm_program_p3')}
             </p>
             <p>
-            {t('nm_program_p4')}
+            <Trans i18nKey="nmc-main:nm_program_p4" components={{ b: <b />, strong: <strong /> }} />
             </p>
 
           {/*<p>
@@ -181,16 +182,16 @@ export default function NMCMain() {
               {t('how_to_submit_applications_p1')}
               <ul>
                 <li>
-                  {t('how_to_submit_applications_li1')}
+                  <Trans i18nKey="nmc-main:how_to_submit_applications_li1" components={{ b: <b />, strong: <strong /> }} />
                 </li>
                 <li>
-                  {t('how_to_submit_applications_li2')}
+                  <Trans i18nKey="nmc-main:how_to_submit_applications_li2" components={{ b: <b />, strong: <strong /> }} />
                 </li>
                 <li>
-                  {t('how_to_submit_applications_li3')}
+                  <Trans i18nKey="nmc-main:how_to_submit_applications_li3" components={{ b: <b />, strong: <strong /> }} />
                 </li>
                 <li>
-                  {t('how_to_submit_applications_li4')}
+                  <Trans i18nKey="nmc-main:how_to_submit_applications_li4" components={{ b: <b />, strong: <strong /> }} />
                 </li>
               </ul>
               <p id="submit">
@@ -232,7 +233,7 @@ export default function NMCMain() {
               <li>
                 {t('option_03')}
                 <p>
-                  {t('option_03_p1')}
+                  <Trans i18nKey="nmc-main:option_03_p1" components={{ b: <b />, strong: <strong /> }} />
                 </p>
                 <Button
                   variant="primary"
@@ -267,7 +268,7 @@ export default function NMCMain() {
             {t('sinhala_nm_program_p3')}
             </p>
             <p>
-            {t('sinhala_nm_program_p4')}
+            <Trans i18nKey="nmc-main:sinhala_nm_program_p4" components={{ b: <b />, strong: <strong /> }} />
             </p>
             {/* <p>
               අන්තර්ජාතික ථේරවාද ධර්මායතනය විසින් 2022 දෙසැම්බර් මාසයේ ආරම්භ
@@ -391,10 +392,10 @@ export default function NMCMain() {
             <p>{t('sinhala_how_to_submit_applications_p1')}</p>
             <ul>
               <li>
-                {t('sinhala_how_to_submit_applications_li1')}
+                <Trans i18nKey="nmc-main:sinhala_how_to_submit_applications_li1" components={{ b: <b />, strong: <strong /> }} />
               </li>
               <li>
-                {t('sinhala_how_to_submit_applications_li2')}
+                <Trans i18nKey="nmc-main:sinhala_how_to_submit_applications_li2" components={{ b: <b />, strong: <strong /> }} />
               </li>
             </ul>
 
@@ -436,7 +437,7 @@ export default function NMCMain() {
               <li>
                 {t('sinhala_option_03')}
                 <p>
-                  {t('sinhala_option_03_p1')}
+                  <Trans i18nKey="nmc-main:sinhala_option_03_p1" components={{ b: <b />, strong: <strong /> }} />
                 </p>
                 <Button
                   variant="primary"

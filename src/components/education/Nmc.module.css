@@ -68,7 +68,7 @@
   background: currentColor;
 }
 .heroTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(38px, 5vw, 66px);
   line-height: 1.04;
   letter-spacing: -0.02em;
@@ -116,7 +116,7 @@
   backdrop-filter: blur(8px);
 }
 .heroStatNum {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 30px;
   line-height: 1;
   color: #f3d99a;
@@ -210,7 +210,7 @@
 }
 .eyebrow::before { content: ''; width: 18px; height: 1.5px; background: currentColor; }
 .title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(30px, 3.6vw, 46px);
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -256,7 +256,7 @@
   box-shadow: var(--peace-shadow, 0 20px 50px -20px rgba(79, 68, 55, 0.25));
 }
 .creditCardTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 22px;
   margin: 0 0 4px;
   color: var(--peace-ink, #2e2a24);
@@ -310,7 +310,7 @@
   margin-bottom: 16px;
 }
 .phaseCard h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 26px;
   margin: 0 0 10px;
   color: var(--peace-ink, #2e2a24);
@@ -318,7 +318,7 @@
 .phaseCard p { color: var(--peace-muted, #7a756c); line-height: 1.7; font-size: 15px; margin: 0 0 18px; }
 .phaseFacts { display: flex; gap: 26px; flex-wrap: wrap; }
 .phaseFact { font-size: 13px; color: var(--peace-brown, #4f4437); }
-.phaseFact b { display: block; font-family: 'Playfair Display', Georgia, serif; font-size: 24px; color: var(--peace-gold, #9a7420); line-height: 1.2; }
+.phaseFact b { display: block; font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; font-size: 24px; color: var(--peace-gold, #9a7420); line-height: 1.2; }
 
 /* ---------- Curriculum tabs ---------- */
 .toolbar {
@@ -387,7 +387,7 @@
   border-bottom: 1px solid var(--peace-line, rgba(46, 42, 36, 0.08));
 }
 .semPanelTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 22px;
   color: var(--peace-ink, #2e2a24);
   margin: 0;
@@ -471,7 +471,7 @@
   color: var(--peace-gold, #9a7420);
   flex: 0 0 auto;
 }
-.subjectHead h4 { font-family: 'Playfair Display', Georgia, serif; font-size: 20px; margin: 0; color: var(--peace-ink, #2e2a24); }
+.subjectHead h4 { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; font-size: 20px; margin: 0; color: var(--peace-ink, #2e2a24); }
 .progGroup { margin-bottom: 14px; }
 .progGroup:last-child { margin-bottom: 0; }
 .progBadge {
@@ -663,7 +663,7 @@
   padding-right: 40px;
 }
 .modalTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(22px, 3vw, 30px);
   line-height: 1.2;
   color: var(--peace-ink, #2e2a24);
@@ -737,7 +737,7 @@
   padding: 26px;
   box-shadow: var(--peace-shadow-sm, 0 10px 30px -12px rgba(79, 68, 55, 0.18));
 }
-.assessCard h4 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; margin: 0 0 4px; color: var(--peace-ink, #2e2a24); }
+.assessCard h4 { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; font-size: 22px; margin: 0 0 4px; color: var(--peace-ink, #2e2a24); }
 .assessTime { font-size: 13px; color: var(--peace-gold, #9a7420); font-weight: 700; margin-bottom: 14px; }
 .assessCard ul { margin: 0; padding-left: 18px; color: var(--peace-brown, #4f4437); font-size: 14px; line-height: 1.8; }
 .assessMarks { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 800; color: var(--peace-ink, #2e2a24); background: var(--peace-gold-soft, #f5e9c9); padding: 7px 14px; border-radius: 100px; }
@@ -755,13 +755,13 @@
 .gradeTableWrap { background: #fff; border: 1px solid var(--peace-line, rgba(46, 42, 36, 0.1)); border-radius: 18px; overflow: hidden; box-shadow: var(--peace-shadow-sm, 0 10px 30px -12px rgba(79, 68, 55, 0.18)); }
 .awardList { display: grid; gap: 10px; }
 .awardItem { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #fff; border: 1px solid var(--peace-line, rgba(46, 42, 36, 0.1)); border-radius: 12px; padding: 15px 18px; }
-.awardItem b { font-family: 'Playfair Display', Georgia, serif; color: var(--peace-ink, #2e2a24); font-size: 17px; }
+.awardItem b { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; color: var(--peace-ink, #2e2a24); font-size: 17px; }
 .awardItem span { font-size: 13px; font-weight: 700; color: var(--peace-gold, #9a7420); }
 
 /* ---------- Admissions / CTA ---------- */
 .admissionGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .admissionCard { background: #fff; border: 1px solid var(--peace-line, rgba(46, 42, 36, 0.1)); border-radius: 20px; padding: 28px; box-shadow: var(--peace-shadow-sm, 0 10px 30px -12px rgba(79, 68, 55, 0.18)); }
-.admissionCard h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 22px; margin: 0 0 16px; color: var(--peace-ink, #2e2a24); }
+.admissionCard h3 { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; font-size: 22px; margin: 0 0 16px; color: var(--peace-ink, #2e2a24); }
 .checkList { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
 .checkList li { display: flex; gap: 12px; font-size: 14.5px; line-height: 1.65; color: var(--peace-brown, #4f4437); }
 .checkList li::before { content: '✓'; flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%; background: var(--peace-gold-soft, #f5e9c9); color: var(--peace-gold, #9a7420); font-size: 11px; font-weight: 900; display: grid; place-items: center; margin-top: 2px; }
@@ -779,7 +779,7 @@
   align-items: center;
   justify-content: space-between;
 }
-.ctaBand h3 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(26px, 3vw, 38px); margin: 0 0 8px; color: #fff; }
+.ctaBand h3 { font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif; font-size: clamp(26px, 3vw, 38px); margin: 0 0 8px; color: #fff; }
 .ctaBand p { margin: 0; color: rgba(255, 255, 255, 0.72); font-size: 15.5px; max-width: 560px; line-height: 1.6; }
 .ctaActions { display: flex; gap: 12px; flex-wrap: wrap; }
 
@@ -810,7 +810,7 @@
   .heroArt { order: -1; }
   .heroArtRing { max-width: 240px; }
   .heroStats { grid-template-columns: repeat(2, 1fr); }
-  .overviewGrid, .gradeGrid { grid-template-columns: 1fr; }
+  .overviewGrid, .gradeGrid { grid-template-columns: minmax(0, 1fr); }
   .phaseGrid, .subjectGrid, .assessGrid, .admissionGrid { grid-template-columns: 1fr; }
   .catTileGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -818,11 +818,14 @@
   .section { padding: 60px 0; }
   .hero { padding: 56px 0 66px; }
   .subnav { top: 64px; }
-  .outcomeGrid { grid-template-columns: 1fr; }
+  .outcomeGrid { grid-template-columns: minmax(0, 1fr); }
+  .tabs { display: flex; max-width: 100%; }
+  .tab { flex: 1 1 0; min-width: 0; padding-left: 12px; padding-right: 12px; }
+  .tabCount { display: block; margin-left: 0; }
   .phaseCard { padding: 26px; }
   .semPanelHead { padding: 18px; }
   .semTable th, .semTable td { padding-left: 16px; padding-right: 16px; }
-  .catTileGrid { grid-template-columns: 1fr; }
+  .catTileGrid { grid-template-columns: minmax(0, 1fr); }
   .ctaBand { padding: 30px; }
   .table th, .table td { padding-left: 8px; padding-right: 8px; }
   .modalOverlay { padding: 12px; }

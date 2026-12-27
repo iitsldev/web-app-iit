@@ -1,16 +1,18 @@
 import React from "react";
 import { Container, Accordion } from "react-bootstrap";
+import useTranslation from 'next-translate/useTranslation';
 import styles from './GeneralFaqSection.module.css';
 import SectionHeading from '../ui/SectionHeading';
 import Reveal from '../ui/Reveal';
 
 const GeneralFAQ = ({ faqs }) => {
+  const { t } = useTranslation('home-page');
   const list = Array.isArray(faqs) ? faqs.slice(0, 6) : [];
   if (!list.length) return null;
   return (
     <section className={styles.section}>
       <Container className={styles.wrap}>
-        <SectionHeading center eyebrow="Calm clarity" title="Frequently asked questions" lead="Everything you need to know before visiting, studying or supporting." />
+        <SectionHeading center eyebrow={t('faq_eyebrow')} title={t('faq_title')} lead={t('faq_lead')} />
         <Reveal delay={100}>
           <Accordion flush className={styles.acc}>
             {list.map((card, index) => (

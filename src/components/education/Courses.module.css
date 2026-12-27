@@ -80,7 +80,7 @@
   background: currentColor;
 }
 .heroTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(38px, 5vw, 64px);
   line-height: 1.04;
   letter-spacing: -0.02em;
@@ -111,7 +111,7 @@
   backdrop-filter: blur(8px);
 }
 .heroStatNum {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 30px;
   line-height: 1;
   color: #f3d99a;
@@ -224,7 +224,7 @@
   background: currentColor;
 }
 .title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(30px, 3.6vw, 46px);
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -435,7 +435,7 @@
   margin-bottom: 8px;
 }
 .cardTitle {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 21px;
   line-height: 1.28;
   color: var(--peace-ink, #2e2a24);
@@ -508,7 +508,7 @@
   margin-bottom: 18px;
 }
 .emptyState h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 24px;
   margin: 0 0 8px;
 }
@@ -563,7 +563,7 @@
   margin-bottom: 16px;
 }
 .highlight h3 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: 20px;
   margin: 0 0 8px;
   color: var(--peace-ink, #2e2a24);
@@ -622,7 +622,7 @@
   padding: 26px 28px 18px;
 }
 .modalHeader h2 {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: 'Playfair Display', 'Noto Sans Sinhala', Georgia, serif;
   font-size: clamp(22px, 2.6vw, 30px);
   line-height: 1.2;
   color: var(--peace-ink, #2e2a24);

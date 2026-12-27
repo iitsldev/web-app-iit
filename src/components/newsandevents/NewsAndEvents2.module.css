@@ -55,14 +55,14 @@
 .custSubTitle {
   color: #b1b1b1;
   font-size: 18px;
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   margin-bottom: 15px;
 }
 
 .custTitle {
   color: #616057;
   font-size: 20px;
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   margin-bottom: 13px;
   font-weight: 600;
 }
@@ -70,7 +70,7 @@
 .custDescription {
   color: #9b9b9b;
   font-size: 17px;
-  font-family: 'Raleway';
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   line-height: 20px;
 }
 
@@ -101,12 +101,12 @@
 }
 
 .cardTitle {
-  font-family: Raleway;
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   font-weight: bold;
 }
 
 .cardText {
-  font-family: Raleway;
+  font-family: 'Raleway', 'Noto Sans Sinhala', sans-serif;
   text-overflow: ellipsis;
 }
 

@@ -10,6 +10,8 @@ import 'react-multi-carousel/lib/styles.css';
 import '../styles/globals.css';
 import SSRProvider from 'react-bootstrap/SSRProvider';
 import { useEffect } from 'react';
+import { useRouter } from 'next/router';
+import BackToTop from '../components/ui/BackToTop';
 import { setIsPreLoadedToTrue } from '../slices/basketSlice';
 
 const progress = new ProgressBar({
@@ -26,12 +28,11 @@ Router.events.on('routeChangeError', progress.finish);
 const MyApp = ({ Component, pageProps }) => {
   const result = useSelector((state) => state.basket.isPreLoaded);
   const dispatch = useDispatch();
+  const { pathname } = useRouter();
 
   useEffect(() => {
     if (!result) {
-      setTimeout(() => {
-        dispatch(setIsPreLoadedToTrue());
-      }, 1000);
+      dispatch(setIsPreLoadedToTrue());
     }
   }, [result]);
 
@@ -56,6 +57,7 @@ const MyApp = ({ Component, pageProps }) => {
     <div>
       <SSRProvider>
         <Component {...pageProps} />
+        {!pathname.startsWith('/admin') && <BackToTop />}
       </SSRProvider>
     </div>
   );

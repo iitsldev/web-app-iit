@@ -1,5 +1,6 @@
 import React from 'react';
 import { Container } from 'react-bootstrap';
+import Link from 'next/link';
 import styles from './NewsAndEvents.module.css';
 import Carousel from 'react-multi-carousel';
 import { CustomButtonGroup } from '../customarrow/CustomArrows';
@@ -22,8 +23,8 @@ const NewsAndEventsComponent = ({ newsAndEvents }) => {
     <section className={styles.mainDiv}>
       <Container className={styles.relativeClass}>
         <div className={styles.headRow}>
-          <SectionHeading eyebrow="Stay connected" title={t('news_and_events')} lead="Dhamma talks, retreats, ceremonies and community stories." />
-          <a href="/newsandevents" className={styles.viewAll}>View all →</a>
+          <SectionHeading eyebrow={t('home-page:news_eyebrow')} title={t('news_and_events')} lead={t('home-page:news_lead')} />
+          <Link href="/newsandevents"><a className={styles.viewAll}>{t('home-page:view_all')} →</a></Link>
         </div>
         <Reveal delay={120}>
           <Carousel
@@ -32,7 +33,8 @@ const NewsAndEventsComponent = ({ newsAndEvents }) => {
             renderButtonGroupOutside showDots={false} autoPlay autoPlaySpeed={5200}
           >
             {list.map((card, index) => (
-              <a key={card.id || index} href={`/newsandevents/${card.id}`} target="_blank" rel="noreferrer" className={styles.card}>
+              <Link key={card.id || index} href={`/newsandevents/${card.id}`}>
+              <a className={styles.card}>
                 <span className={styles.imgWrap}>
                   <img src={card.image} alt={card.title} loading="lazy" onError={(e) => { e.target.src = '/IIT-1.png'; }} />
                   <span className={`${styles.pill} ${styles['pill' + (card.type || 'News')]}`}>{card.type}</span>
@@ -44,6 +46,7 @@ const NewsAndEventsComponent = ({ newsAndEvents }) => {
                   <span className={styles.more}>{t('read_more')} →</span>
                 </span>
               </a>
+              </Link>
             ))}
           </Carousel>
         </Reveal>

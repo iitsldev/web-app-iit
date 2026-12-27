@@ -23,12 +23,12 @@ import {
 } from 'react-icons/fi';
 
 const STUDY_AREAS = [
-  { label: 'Theravada & Abhidhamma', icon: FiBookOpen },
-  { label: 'Vinaya Studies', icon: FiShield },
-  { label: 'Suttanta Studies', icon: FiFeather },
-  { label: 'Pāli & Languages', icon: FiGlobe },
-  { label: 'Meditation', icon: FiSun },
-  { label: 'Monastic Practice', icon: FiHeart },
+  { key: 'area_abhidhamma', icon: FiBookOpen },
+  { key: 'area_vinaya', icon: FiShield },
+  { key: 'area_suttanta', icon: FiFeather },
+  { key: 'area_pali', icon: FiGlobe },
+  { key: 'area_meditation', icon: FiSun },
+  { key: 'area_practice', icon: FiHeart },
 ];
 
 export default function Education({ latestCourses = [] }) {
@@ -93,51 +93,48 @@ export default function Education({ latestCourses = [] }) {
 
       {/* ---------------- University-style programme catalogue ---------------- */}
       <div className={styles.hub}>
-        <section className={styles.section}>
+        <section id="courses-conducted" className={styles.section}>
           <div className={styles.container}>
             <Reveal className={styles.head}>
-              <span className={styles.eyebrow}>Programmes offered</span>
-              <h2 className={styles.title}>A complete path of monastic education</h2>
+              <span className={styles.eyebrow}>{t('programmes_eyebrow')}</span>
+              <h2 className={styles.title}>{t('programmes_title')}</h2>
               <p className={styles.lead}>
-                Three programmes, one purpose — forming monks who can study, practise and protect
-                the Dhamma-Vinaya for themselves and for others, with the highest erudition.
+                {t('programmes_lead')}
               </p>
             </Reveal>
 
             <Reveal className={styles.grid}>
               {/* Featured NMC */}
               <div className={styles.feature}>
-                <span className={styles.featureTag}>Flagship programme · NmC</span>
+                <span className={styles.featureTag}>{t('nmc_tag')}</span>
                 <h3 className={styles.featureTitle}>
-                  Nissayamuttaka <span>Course</span>
+                  {t('nmc_title')} <span>{t('nmc_title_accent')}</span>
                 </h3>
                 <p className={styles.featureDesc}>
-                  A six-year foundation in Dhamma-Vinaya that prepares a monk to live independently
-                  of a teacher — combining scripture, formal Vinaya acts, systematic meditation and
-                  practical monastic skills.
+                  {t('nmc_description')}
                 </p>
                 <div className={styles.featureStats}>
                   <div className={styles.featureStat}>
                     <div className={styles.featureStatNum}>6</div>
-                    <div className={styles.featureStatLabel}>Years</div>
+                    <div className={styles.featureStatLabel}>{t('stat_years')}</div>
                   </div>
                   <div className={styles.featureStat}>
                     <div className={styles.featureStatNum}>168</div>
-                    <div className={styles.featureStatLabel}>Academic credits</div>
+                    <div className={styles.featureStatLabel}>{t('stat_academic_credits')}</div>
                   </div>
                   <div className={styles.featureStat}>
                     <div className={styles.featureStatNum}>256</div>
-                    <div className={styles.featureStatLabel}>Total credits</div>
+                    <div className={styles.featureStatLabel}>{t('stat_total_credits')}</div>
                   </div>
                 </div>
                 <div className={styles.featureActions}>
                   <Link href="/education/nissayamuttaka">
                     <a className={`${styles.btn} ${styles.btnGold}`}>
-                      Explore full curriculum <FiArrowRight />
+                      {t('explore_curriculum')}{' '}<FiArrowRight />
                     </a>
                   </Link>
                   <Link href="/nmcmain">
-                    <a className={`${styles.btn} ${styles.btnLight}`}>Apply</a>
+                    <a className={`${styles.btn} ${styles.btnLight}`}>{t('apply')}</a>
                   </Link>
                 </div>
               </div>
@@ -146,37 +143,35 @@ export default function Education({ latestCourses = [] }) {
               <div className={styles.side}>
                 <div className={styles.card}>
                   <div className={styles.cardTop}>
-                    <span className={styles.cardTag}>Advanced · PuC</span>
+                    <span className={styles.cardTag}>{t('puc_tag')}</span>
                     <span className={styles.cardIcon}>
                       <FiAward />
                     </span>
                   </div>
-                  <h3 className={styles.cardTitle}>Parisupaṭṭhāpaka</h3>
+                  <h3 className={styles.cardTitle}>{t('puc_title')}</h3>
                   <p className={styles.cardDesc}>
-                    Advanced training for monks who aspire to mentor others as preceptor or teacher,
-                    completed with a 20,000-word thesis.
+                    {t('puc_description')}
                   </p>
                   <div className={styles.cardMeta}>
-                    <span className={styles.metaPill}>3 years</span>
-                    <span className={styles.metaPill}>Thesis</span>
+                    <span className={styles.metaPill}>{t('puc_duration')}</span>
+                    <span className={styles.metaPill}>{t('puc_thesis')}</span>
                   </div>
                 </div>
 
                 <div className={styles.card}>
                   <div className={styles.cardTop}>
-                    <span className={styles.cardTag}>Research · BstC</span>
+                    <span className={styles.cardTag}>{t('bstc_tag')}</span>
                     <span className={styles.cardIcon}>
                       <FiLayers />
                     </span>
                   </div>
-                  <h3 className={styles.cardTitle}>Bahussuta</h3>
+                  <h3 className={styles.cardTitle}>{t('bstc_title')}</h3>
                   <p className={styles.cardDesc}>
-                    Advanced scriptural and research-based studies in the canonical and
-                    post-canonical literature, following ancient methods of interpretation.
+                    {t('bstc_description')}
                   </p>
                   <div className={styles.cardMeta}>
-                    <span className={styles.metaPill}>Varies by specialization</span>
-                    <span className={styles.metaPill}>Research</span>
+                    <span className={styles.metaPill}>{t('bstc_duration')}</span>
+                    <span className={styles.metaPill}>{t('bstc_research')}</span>
                   </div>
                 </div>
               </div>
@@ -184,26 +179,24 @@ export default function Education({ latestCourses = [] }) {
 
             <Reveal className={styles.standalone}>
               <div>
-                <h3>Standalone certificate courses</h3>
+                <h3>{t('standalone_title')}</h3>
                 <p>
-                  In addition to the core programmes, IIT offers standalone certificate courses in
-                  Dhamma and Vinaya to broaden students&apos; knowledge. These courses are yet to be
-                  designed by the institute.
+                  {t('standalone_description')}
                 </p>
               </div>
             </Reveal>
 
             <Reveal className={styles.fieldsBlock}>
-              <span className={styles.eyebrow}>Fields of study</span>
+              <span className={styles.eyebrow}>{t('fields_eyebrow')}</span>
               <h2 className={styles.title} style={{ marginBottom: 18 }}>
-                What you will study
+                {t('fields_title')}
               </h2>
               <div className={styles.subjectStrip}>
                 {STUDY_AREAS.map((a) => {
                   const Icon = a.icon;
                   return (
-                    <span className={styles.subjectChip} key={a.label}>
-                      <Icon /> {a.label}
+                    <span className={styles.subjectChip} key={a.key}>
+                      <Icon /> {t(a.key)}
                     </span>
                   );
                 })}
@@ -228,7 +221,7 @@ export default function Education({ latestCourses = [] }) {
                 </a>
               </Link>
               <div className={lecturesStyles.sliderButtonContainer}>
-                <div className={lecturesStyles.sliderButton} onClick={slideRight}>
+                <div className={lecturesStyles.sliderButton} onClick={slideRight} role="button" tabIndex={0} aria-label={t('previous_courses')} onKeyDown={(e) => e.key === 'Enter' && slideRight()}>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="16"
@@ -243,7 +236,7 @@ export default function Education({ latestCourses = [] }) {
                     />
                   </svg>
                 </div>
-                <div className={lecturesStyles.sliderButton} onClick={slideLeft}>
+                <div className={lecturesStyles.sliderButton} onClick={slideLeft} role="button" tabIndex={0} aria-label={t('next_courses')} onKeyDown={(e) => e.key === 'Enter' && slideLeft()}>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="16"
@@ -274,7 +267,11 @@ export default function Education({ latestCourses = [] }) {
 export async function getServerSideProps(context) {
   try {
     const { getCourses } = await import('../models/db');
-    const courses = await getCourses(context.locale);
+    let courses = await getCourses(context.locale);
+    // No courses in this language yet: show the English ones instead of an empty row.
+    if (!courses.length && context.locale !== context.defaultLocale) {
+      courses = await getCourses(context.defaultLocale);
+    }
     const latestCourses = [...courses]
       .sort((a, b) => {
         const orderDifference =

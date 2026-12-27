@@ -37,7 +37,7 @@ function Footer() {
             </div>
             <div className={`col-sm-12 col-md-6 col-lg-5 text-end text-md-right p-0 ${styles.footerIcons}`}>
               {socialLinks.map(link => (
-                <a key={link.key} href={link.href} target="_blank" rel="noopener noreferrer" className="mx-2" title={t(`social.${link.key}`)}>
+                <a key={link.key} href={link.href} target="_blank" rel="noopener noreferrer" className="mx-2" title={t(`social.${link.key}`)} aria-label={t(`social.${link.key}`)}>
                   <link.icon color="white" size={25} />
                 </a>
               ))}
@@ -98,9 +98,13 @@ function Footer() {
                 <br />
                 <div className={styles.contactDetails}>{t('address')}</div>
                 <br />
-                <div className={styles.contactDetails}>{t('get_directions')}</div>
+                <div className={styles.contactDetails}>
+                  <a href="https://www.google.com/maps/place/International+Institute+of+Therav%C4%81da/@7.964815,79.98393,13z/data=!4m5!3m4!1s0x0:0x55e0440823643e03!8m2!3d7.9662346!4d79.9838372" target="_blank" rel="noopener noreferrer">{t('get_directions')} ↗</a>
+                </div>
                 <div className={styles.supportBtn}>
-                  <Button variant="warning" href="/howtosupport">{t('how_to_support')}</Button>
+                  <Link href="/howtosupport" passHref>
+                    <Button variant="warning">{t('how_to_support')}</Button>
+                  </Link>
                 </div>
               </ul>
             </Col>
