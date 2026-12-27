@@ -91,8 +91,9 @@ function Footer() {
               <ul className={styles.ulPaddingStyle}>
                 <div className={styles.liContactUs}><Link href="/contactus">{t('contact_us')}</Link></div>
                 <div className={styles.contactDetails}>
-                  <Link href="mailto:inst.theravada@gmail.com">inst.theravada@gmail.com</Link><br />
-                  <Link href="tel:0094767253178">+(94)767253178</Link>
+                  <Link href="mailto:info@theravado.com">info@theravado.com</Link><br />
+                  <Link href="mailto:‎office.iitkaruwalagaswewa@gmail.com">‎office.iitkaruwalagaswewa@gmail.com</Link><br />
+                  <Link href="tel:0094774531614">+(94)77-453-1614</Link>
                 </div>
                 <br />
                 <div className={styles.contactDetails}>{t('address')}</div>

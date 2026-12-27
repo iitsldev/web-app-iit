@@ -180,8 +180,8 @@ function ContactUs() {
             />
           </div>
           <div className={styles.contactDetailsContainer}>
-            <div><a href="mailto:inst.theravada@gmail.com">inst.theravada@gmail.com</a></div>
-            <div><a href="tel:+94774531614">+94 77 453 1614</a></div>
+            <div>info@theravado.com</div>
+            <div>+94 77 453 1614</div>
           </div>
         </div>
         <div
