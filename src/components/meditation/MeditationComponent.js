@@ -1,94 +1,592 @@
-import React, { useState } from 'react';
-import { Container } from 'react-bootstrap';
+import { useEffect, useState } from 'react';
+import useTranslation from 'next-translate/useTranslation';
+import { FiArrowRight, FiCheck, FiExternalLink } from 'react-icons/fi';
 import styles from './MeditationComponent.module.css';
+import { Accordion, Block, Pali, Ref, Section } from './parts';
+import { FactorChart, ReachChart, RouteChart } from './Charts';
+import PracticeGuides from './PracticeGuides';
+import * as data from '../../data/meditation';
 
-const SAMATHA_PLAYLIST_ID = 'PLDkufrwzs8aUn-nwvOXn9gtDiBwEhBTGm';
+const PLAYLIST_URL = `https://www.youtube.com/playlist?list=${data.SAMATHA_PLAYLIST_ID}`;
 
-const samathaSubjects = [
-  { id: 'breath', title: 'Mindfulness of breathing', pali: 'Ānāpānasati', group: 'A steady, all-round subject', summary: 'Stay with the natural breath at the touch of the nostrils or upper lip.', prep: 'Choose a quiet place. Sit upright and relaxed. Let breathing continue by itself; settle attention at one small area where the breath is felt.', practice: ['Know the in-breath as it comes and the out-breath as it goes. Keep attention at the touch point; do not follow the breath into the body.', 'When the breath is long, know it as long; when it is short, know it as short. As attention steadies, know each breath from beginning to end.', 'If the breath becomes subtle, remain calmly at the touch point. Do not make it stronger or search around for it. If it is temporarily unclear, wait attentively for the next breath.', 'When the learning sign is familiar, keep returning to it. A counterpart sign may appear as attention becomes continuous. Let it clarify without shaping or examining it.', 'With the hindrances quieted, settle on the counterpart sign. Continue until attention gathers into absorption; after emerging, review the state and its factors.'], sign: 'The breath may feel like a touch, breeze, thread, or other impression; the sign can vary. A nimitta is not required to look the same for everyone. A light, pleasant feeling, or still moment by itself does not establish absorption.', checkpoints: ['Can stay with several consecutive breaths without deliberately changing them.', 'Notices wandering early and returns without irritation.', 'Recognizes the breath or sign consistently, with hindrances weakened.', 'After emerging, can review whether the mind was absorbed and which factors were present.'], factors: 'First jhāna: applied thought, sustained thought, rapture, happiness, one-pointedness. In later jhānas, coarser factors are successively left behind; review the state after emerging rather than guessing while absorbed.', flow: ['Breath touch', 'Continuous knowing', 'Learning sign', 'Counterpart sign', 'Access', 'Absorption'] },
-  { id: 'metta', title: 'Loving-kindness', pali: 'Mettā', group: 'A steady, all-round subject', summary: 'Develop a sincere wish for well-being, beginning with an accessible person.', prep: 'Sit quietly and bring to mind a time when the heart felt warm and untroubled. Begin with yourself only as a way to understand the wish; then choose a respected, dear, or neutral person.', practice: ['Form a clear, simple wish such as “May this person be safe and well; may they live at ease.” Use words that feel honest rather than forcing emotion.', 'Keep the same person and meaning in mind. Repeat the wish gently, renewing the intention when attention wanders.', 'When goodwill becomes steady, extend it in a gradual order: a dear person, a neutral person, then a difficult person. Do not begin with someone whose memory brings strong distress.', 'Practise equal goodwill toward these people, then extend it by direction and more widely to all beings. Keep the wish clear and even.', 'If irritation or hurt takes over, return to a person for whom goodwill is easy, or pause and settle with the breath. Resume when the mind is balanced.'], sign: 'The working sign is the mind settled on the meaning of goodwill. Do not measure success by warmth, tingling, imagery, or emotional intensity. The test is whether ill will subsides and the wish becomes steady and impartial.', checkpoints: ['The phrase and person are easy to bring to mind.', 'Ill will is temporarily absent while the subject is held.', 'Goodwill extends without favouring one person over another.', 'Attention remains with the meaning rather than the wording alone.'], factors: 'Keep the wish gentle and continuous. The traditional method uses a suitable person and gradual pervasion; it does not require visualizing a face.', flow: ['Settle the heart', 'Choose an easy person', 'Repeat a true wish', 'Extend gradually', 'Permeate all directions'] },
-  { id: 'kasina', title: 'Kasina', pali: 'Ten kasiṇas', group: 'Visual and elemental subjects', summary: 'Use a simple, bounded visual support and gradually attend to its mental sign.', prep: 'Choose one suitable kasina. For a colour or earth kasina, prepare a clean, unpatterned circle of the chosen colour or material. Sit at a comfortable distance in steady light.', practice: ['Look at the prepared circle without straining. Keep attention on the whole bounded area, not on its edges, texture, or nearby objects.', 'After looking for a short while, close the eyes and see whether the impression can be held in mind. Open the eyes and refresh it when it fades.', 'Repeat until the mental impression can be recognized without depending on the physical support. Do not add imagined details.', 'When the learning sign is steady, continue attending until a clearer counterpart sign arises. Protect it through calm, repeated attention.', 'As distractions lessen and the sign becomes stable, develop access and absorption under suitable guidance.'], sign: 'The sign is an internal mental impression of the chosen object. Its exact appearance is individual. Do not use flame gazing or strain the eyes; the practice is collected attention, not staring.', checkpoints: ['The chosen object is clear and simple.', 'The impression can be recalled with eyes closed.', 'Attention remains on the mental sign with fewer interruptions.', 'The mind is unified and hindrances are subdued.'], factors: 'The ten traditional kasinas are earth, water, fire, air, blue, yellow, red, white, enclosed space, and consciousness. Select one subject; do not cycle among them in a single sitting.', flow: ['Prepare one support', 'Attend to whole object', 'Recognize learning sign', 'Stabilize counterpart sign', 'Access', 'Absorption'] },
-  { id: 'recollection', title: 'Buddha, Dhamma, and Saṅgha recollection', pali: 'Anussati', group: 'Recollection subjects', summary: 'Recall qualities you understand clearly until confidence and gladness steady the mind.', prep: 'Choose one recollection. Begin after learning the qualities from a reliable source; practise in a quiet place with a settled mind.', practice: ['Bring one quality to mind: for example, the Buddha is accomplished and fully awakened; the Dhamma is well taught; the Saṅgha practises well.', 'Consider what that quality means. Do not merely repeat a phrase whose meaning is unclear.', 'Return to the same quality repeatedly. Let confidence and gladness arise naturally, then keep the mind collected on the recollection.', 'If the mind turns to unrelated thoughts, gently return to the quality. End by recollecting the confidence and calm that have developed.'], sign: 'Progress is recognized by confidence, gladness, and a mind temporarily free from greed, aversion, and confusion. These recollections are generally cultivated to access concentration, not absorption.', checkpoints: ['Can explain the quality being recollected.', 'The recollection returns readily and repeatedly.', 'Confidence and gladness replace agitation or doubt.', 'Mind is collected, though not necessarily absorbed.'], factors: 'The ten recollections are Buddha, Dhamma, Saṅgha, virtue, generosity, devas, death, body, breathing, and peace. Each uses its own object; not all produce a counterpart sign or jhāna.', flow: ['Understand one quality', 'Recall it in seclusion', 'Renew attention', 'Gladness and calm', 'Access concentration'] },
-  { id: 'body', title: 'Mindfulness of the body', pali: 'Kāyagatāsati', group: 'Body and perception subjects', summary: 'Collect the mind by attending to body parts or bodily posture in a deliberate sequence.', prep: 'Choose one body practice. Sit in a quiet place. For the body-parts contemplation, learn the parts in order and use a clear, non-sensual understanding.', practice: ['For body parts: attend successively to hair, body hair, nails, teeth, skin, and the remaining parts in the traditional list. Learn the sequence before memorizing it.', 'Review each part as a bodily constituent, not as an attractive image. Keep the attention specific and steady.', 'Alternatively, establish mindfulness of posture: know walking as walking, standing as standing, sitting as sitting, and lying down as lying down.', 'When the mind wanders, return to the current part or posture. Continue in an even pace without rushing through the list.', 'Close by knowing the body as body and relaxing the effort.'], sign: 'The sign depends on the chosen body practice. Recollection of body parts develops a clear mental representation; posture practice develops continuous knowing. Do not turn the exercise into disgust toward yourself or others.', checkpoints: ['Can follow the chosen sequence without confusion.', 'Knows posture changes as they happen.', 'Attention stays with the selected body aspect.', 'Sensual preoccupation weakens and mindfulness becomes continuous.'], factors: 'The body-parts contemplation is a structured sequence; posture and clear-comprehension practices can support it. Choose the method that is suitable and keep the object consistent.', flow: ['Choose one body practice', 'Learn its sequence', 'Attend part by part', 'Return when distracted', 'Steady mindfulness'] },
-  { id: 'foulness', title: 'Foulness contemplation', pali: 'Asubha', group: 'Body and perception subjects', summary: 'Contemplate a suitable body subject to reduce sensual attraction and develop collectedness.', prep: 'This practice is best learned with an experienced teacher. Use a safe, lawful setting and a suitable object; if no appropriate object is available, use a trustworthy description or image as instructed.', practice: ['Establish the object clearly and attend to its unattractive aspect, keeping the mind composed.', 'Learn the distinguishing features without adding fear, aversion, or a story.', 'Close the eyes and recall the object. Reopen them briefly to refresh the impression if it fades.', 'Continue until attention can remain with the mental representation without dependence on the external object.', 'If distress, aversion, or intrusive imagery grows, stop this subject and return to a neutral anchor such as breathing.'], sign: 'The aim is a stable mental representation and reduced sensual lust, not self-disgust or fear. Choose another subject if the mind becomes disturbed.', checkpoints: ['Can keep the object in mind without agitation.', 'Sensual attraction is temporarily reduced.', 'Attention returns to the subject rather than to emotional reactions.', 'Practice remains balanced and does not cause distress.'], factors: 'The traditional cemetery contemplations are specific and should be learned with guidance. A visual sign is not a mark of spiritual attainment.', flow: ['Choose a suitable subject', 'Attend to its features', 'Recognize the impression', 'Stabilize attention', 'Review the effect'] },
-  { id: 'elements', title: 'Four elements analysis', pali: 'Catudhātu-vavatthāna', group: 'Body and perception subjects', summary: 'Examine bodily experience through earth, water, fire, and air qualities.', prep: 'Sit comfortably and calmly. Use direct bodily sensations rather than imagining material substances.', practice: ['Notice hardness and softness, heaviness and lightness as earth-element qualities.', 'Notice cohesion and fluidity as water-element qualities where they are experienced.', 'Notice warmth and coolness as fire-element qualities.', 'Notice pressure, motion, and support as air-element qualities.', 'Keep distinguishing these qualities without turning them into a person or a solid whole. When the analysis becomes tiring, return to simple breathing.'], sign: 'The working sign is clear discernment of bodily qualities. This is an analytical meditation, not a visual nimitta exercise.', checkpoints: ['Can distinguish qualities in present bodily experience.', 'Knows sensations as changing conditions.', 'The sense of a single solid body becomes less fixed.', 'Attention remains clear without strain.'], factors: 'Keep the contemplation direct and balanced. Avoid lengthy speculation about elements; return to what is actually experienced.', flow: ['Settle attention', 'Notice hardness / softness', 'Notice cohesion / fluidity', 'Notice warmth / motion', 'Distinguish qualities'] },
-  { id: 'other-recollections', title: 'Other recollections', pali: 'Sīla, cāga, devatā, maraṇa, upasama', group: 'Recollection subjects', summary: 'Use a clearly understood recollection as a repeated, calming object.', prep: 'Choose one subject whose meaning you understand: virtue, generosity, qualities associated with devas, death, or peace.', practice: ['For virtue, recall specific actions that are blameless and well kept. For generosity, recall a genuine act of giving.', 'For devas, recollect your own qualities such as faith and virtue, taking them as the basis for comparison.', 'For death, reflect soberly that life ends and use that recognition to prompt heedfulness; stop if it produces panic.', 'For peace, recollect the cessation of suffering and the qualities of Nibbāna as learned from the teaching.', 'Return to the chosen meaning repeatedly until the mind grows calm and collected.'], sign: 'The sign is the recollection and its effect on the mind. Do not turn death contemplation into frightening imagery or claim absorption from calm alone.', checkpoints: ['The chosen object is understood accurately.', 'Attention returns repeatedly to the same meaning.', 'Heedfulness or confidence grows without agitation.', 'The mind becomes collected to the level appropriate to that subject.'], factors: 'Each recollection differs in object and result. Death, virtue, generosity, devas, and peace recollections are generally access-concentration practices.', flow: ['Select one recollection', 'Recall its meaning', 'Renew attention', 'Notice a wholesome shift', 'Collect the mind'] },
-  { id: 'brahmavihara', title: 'Compassion, appreciative joy, equanimity', pali: 'Karuṇā, muditā, upekkhā', group: 'Heart practices', summary: 'Develop one boundless quality at a time, using a suitable person and widening gradually.', prep: 'Establish goodwill first. Choose a person or situation that naturally evokes the quality, and avoid a subject that triggers overwhelming grief or attachment.', practice: ['Compassion: bring to mind a suffering being and wish for release from suffering. Do not dwell on distressing details.', 'Appreciative joy: recall another’s genuine happiness or goodness and wish that it continues without envy.', 'Equanimity: contemplate that beings are owners of their actions and wish to remain balanced without indifference.', 'Once the quality is steady toward the initial person, extend it gradually to neutral and difficult people, then more widely.', 'If the quality turns into sorrow, excitement, or coldness, return to goodwill and restore balance.'], sign: 'The sign is the mind settled on the chosen quality. Measure progress by reduced cruelty, envy, or partiality, not by emotional intensity.', checkpoints: ['The chosen quality is distinct and steady.', 'Attention is not overwhelmed by the person’s story.', 'The quality extends without strong preference.', 'Balance remains when the practice widens.'], factors: 'Practise compassion, appreciative joy, and equanimity separately. Equanimity is developed after a basis of goodwill and balance is established.', flow: ['Establish goodwill', 'Choose a suitable person', 'Develop one quality', 'Extend gradually', 'Balance and pervade'] },
-  { id: 'arupa', title: 'Immaterial attainments', pali: 'Āruppa', group: 'Advanced subjects', summary: 'These are advanced absorptions developed from mastery of the fourth jhāna; learn them with a qualified teacher.', prep: 'Do not begin these as a first meditation. They depend on mastery of rūpa-jhāna and careful preparation under a teacher.', practice: ['After mastering the fourth jhāna, emerge and reflect on the limitations of the form kasina and form perception.', 'Attend to boundless space as the next refined object, following the prescribed transition from a mastered kasina.', 'After mastery, proceed in sequence to boundless consciousness, then to nothingness, then to neither-perception-nor-non-perception.', 'Develop one attainment at a time. Enter, remain, emerge, and review it before attempting the next.', 'Do not try to reproduce descriptions by suppressing perception or holding the breath.'], sign: 'These are refined absorptions, not blankness, faintness, or loss of awareness. Their presence is assessed through trained entry, duration, emergence, and review.', checkpoints: ['Fourth jhāna mastery is established first.', 'Each transition follows the preceding mastered state.', 'Entry and emergence are deliberate and reviewable.', 'Practice is supervised by a knowledgeable teacher.'], factors: 'The four immaterial attainments are boundless space, boundless consciousness, nothingness, and neither-perception-nor-non-perception. This sequence is advanced.', flow: ['Master fourth jhāna', 'Boundless space', 'Boundless consciousness', 'Nothingness', 'Neither perception nor non-perception'] },
-];
+const guideTitle = (id) => data.guides.find((g) => g.id === id).title;
 
-const vipassanaSubjects = [
-  { id: 'discern-elements', title: 'Discern the four elements', pali: 'Catudhātu-vavatthāna', group: 'Begin with materiality', summary: 'Examine the body directly as earth, water, fire, and air qualities.', prep: 'Keep virtue and settle the mind. Sit or stand in a balanced posture. Begin with the brief method: take the whole body and look for qualities actually felt, rather than imagining four substances.', practice: ['Earth: distinguish hardness and softness, roughness and smoothness, heaviness and lightness. Notice these qualities at different places in the body.', 'Water: recognize cohesion and fluidity as qualities that bind or flow. Do not try to locate a hidden liquid element; attend to the quality as understood through the body’s material processes.', 'Fire: discern warmth and cold, and the changes of temperature that maintain or alter the body.', 'Air: notice pushing, pressure, movement, and support. Include the movement and pressure involved in breathing, without making breathing the sole subject.', 'Review the body again and again as these distinct qualities. When a person, limb, or solid body-image appears, return to the quality being examined.', 'When the brief method is clear, use the detailed method: examine the body parts in sequence and discern which element qualities are present in each. Do not move on to mind until materiality is clear enough to distinguish consistently.'], sign: 'The body becomes discernible as changing material qualities rather than one solid, owned thing. This is not a visual nimitta practice. Keep the attention on direct qualities and distinguish them without strain.', checkpoints: ['Can distinguish the four qualities without relying only on their names.', 'Recognizes the same qualities across different body areas.', 'Returns from whole-body or person concepts to the specific quality.', 'Can sustain clear discernment before adding the mental processes that know it.'], factors: 'Begin briefly with the whole body; use the detailed body-part method if needed. Repeatedly discern the qualities as mere elements. The Visuddhimagga’s pure-insight route starts here before discerning mentality.', flow: ['Settle and take the whole body', 'Distinguish earth qualities', 'Distinguish water qualities', 'Distinguish fire qualities', 'Distinguish air qualities', 'Repeat until clear'] },
-  { id: 'discern-name-form', title: 'Discern mentality and materiality', pali: 'Nāma-rūpa-pariccheda', group: 'Discern what is occurring', summary: 'After materiality is clear, recognize the mental events that know and respond to it.', prep: 'First become sufficiently clear about materiality through the element method. Then observe the mental event connected with a discerned material quality. If you have a serenity vehicle, the Visuddhimagga describes emerging from a suitable jhāna and discerning its factors and associated states.', practice: ['Notice a material quality, such as pressure or warmth, as materiality.', 'Notice the knowing of that quality. Distinguish the object from the mental event that takes it as object.', 'When evident, distinguish contact, feeling, perception, intention, and consciousness as mental functions. Do not turn them into a person who owns the experience.', 'Continue with more than one clear occurrence. Make sure the distinction is stable; do not abandon materiality after only a few examples.', 'Review experience as mentality and materiality occurring together, without adding a self behind them.'], sign: 'You can distinguish the known material quality from the mental knowing and associated mental functions. The practical result is less confusion between an object and the mind’s response to it.', checkpoints: ['Material qualities are already clear enough to serve as a basis.', 'Can recognize knowing as a separate mental occurrence.', 'Can distinguish feeling, perception, intention, and consciousness when they are evident.', 'Does not turn the distinction into a fixed theory or an owner-self.'], factors: 'The order matters: establish materiality first, then discern mentality. Keep reviewing both together as processes, not as a being.', flow: ['Clear materiality', 'Notice a material event', 'Know the mental response', 'Distinguish both processes', 'Review without a self-concept'] },
-  { id: 'discern-conditions', title: 'Discern conditions', pali: 'Paccaya-pariggaha', group: 'Discern what is occurring', summary: 'Investigate what conditions mentality and materiality, and how cause and result are related.', prep: 'Use events already distinguished as mentality and materiality. Ask what supports this occurrence, and look for an actual condition rather than answering from memory alone.', practice: ['Review a present material event and its relevant conditions: kamma, consciousness, temperature, or nutriment where these can be discerned.', 'Review a mental occurrence and notice the object, contact, attention, and related conditions that support it.', 'Observe cause and result in sequence. When a condition is present, know the event it supports; when it changes, notice the corresponding result.', 'Use the dependent-arising sequence as a guide for examining conditionality, checking each link through practice rather than reciting it as an abstract list.', 'Continue until experience is understood as conditioned across past, present, and future; leave aside the search for a permanent creator, doer, or owner.'], sign: 'The practitioner understands how these processes depend on conditions. Doubt about who or what owns the process weakens as cause and result become clear in observation.', checkpoints: ['Can identify conditions for clear material and mental events.', 'Distinguishes a condition from the result it supports.', 'Uses dependent arising to investigate experience, not merely to recite it.', 'Understands continuity without positing an unchanging self.'], factors: 'The Visuddhimagga treats discerning conditions as the basis for overcoming doubt. This review depends on having already discerned mentality-materiality.', flow: ['Take a clear event', 'Find its conditions', 'See condition and result', 'Review dependent arising', 'Continue across time'] },
-  { id: 'comprehend-formations', title: 'Comprehend formations', pali: 'Sammasana-ñāṇa', group: 'Deepen insight', summary: 'Review the discerned formations by groups and repeatedly examine their three characteristics.', prep: 'Take mentality-materiality and its conditions as already discerned. Work with a manageable group of formations; do not try to contemplate everything at once.', practice: ['Review a group of material and mental formations. Notice the same event as it arises under conditions and ceases when those conditions end.', 'Examine each group by impermanence: it changes and breaks up. Examine unsatisfactoriness: it cannot be relied on for lasting ease. Examine not-self: it does not obey a controller.', 'Continue across material and mental processes, past, future, and present, without leaving the field of conditioned formations.', 'When clarity, light, rapture, tranquillity, happiness, or other striking experiences arise, know them as experiences. Do not assume they are the path or abandon the basic subject.', 'Continue investigating the formations themselves until insight is steady and the difference between useful insight and distraction is clear.'], sign: 'Understanding becomes consistent across many formations, not dependent on one striking sitting. Unusual brightness, rapture, or confidence can arise; recognize them and continue with the subject.', checkpoints: ['Applies the three characteristics to actual discerned formations.', 'Sees arising and cessation through conditions.', 'Recognizes striking experiences without mistaking them for completion.', 'Maintains the basic subject and continues investigating.'], factors: 'This stage supports distinguishing the path from what is not the path. A pleasant or impressive meditation experience is not by itself a purification or attainment.', flow: ['Review formations by groups', 'Examine impermanence', 'Examine unsatisfactoriness', 'Examine not-self', 'Continue with steady insight'] },
-  { id: 'purifications', title: 'The purification sequence', pali: 'Satta-visuddhi', group: 'Deepen insight', summary: 'Use the Visuddhimagga’s seven purifications as a practical map from training and discernment to path knowledge.', prep: 'The sequence is cumulative. Establish each practical foundation before looking to the next. Access concentration is the usual concentration basis described for insight practice; a jhāna vehicle is also used by emerging and discerning its factors.', practice: ['Purification of virtue: keep the precepts and conduct blameless, so remorse does not obstruct the work.', 'Purification of mind: develop a mind settled enough for insight, at least to access concentration; if using jhāna, emerge and review its factors.', 'Purification of view: discern materiality by the elements, then mentality that knows it. See only these processes, not a person behind them.', 'Purification by overcoming doubt: discern the conditions for mentality-materiality and the relationship of causes and results.', 'Purification of knowledge of path and not-path: continue insight and recognize the ten imperfections of insight as experiences that can distract; do not mistake them for path attainment.', 'Purification by knowledge and vision of the way: continue through mature insight, observing rise and fall, dissolution, danger, disenchantment, desire for deliverance, reflection, and equanimity toward formations.', 'Purification of knowledge and vision: path knowledge occurs in successive stages. Its attainment is direct and cannot be established by matching a checklist or by self-report.'], sign: 'Use this as a sequence for practice and review, not as a self-diagnosis chart. A teacher familiar with the tradition can help assess where practice needs strengthening.', checkpoints: ['Virtue and collectedness support the sitting.', 'Materiality, mentality, and conditions are discerned in order.', 'Striking insight experiences are recognized without attachment.', 'The insight sequence is practised with patience and appropriate guidance.'], factors: 'Seven purifications: virtue, mind, view, overcoming doubt, knowledge of path and not-path, knowledge of the way, and knowledge and vision. The last refers to successive path knowledge; do not claim it from descriptions alone.', flow: ['Virtue', 'Collected mind', 'Discern mentality-materiality', 'Discern conditions', 'Separate path from distraction', 'Mature insight', 'Path knowledge'] },
-];
+// Opens each way with what it is and the steps inside it.
+function PathIntro({ id }) {
+  const path = data.paths[id];
+  return (
+    <header className={`${styles.pathIntro} ${styles[id]}`}>
+      <div className={styles.container}>
+        <h2>{path.title} <Pali>{path.pali}</Pali></h2>
+        <p className={styles.lead}>{path.lead}</p>
+        <ol className={styles.pathSteps}>
+          {path.steps.map((s) => <li key={s.id}><a href={`#${s.id}`}>{s.label}</a></li>)}
+          <li><a href="#stages">Join the shared path</a></li>
+        </ol>
+        <Ref>{path.ref}</Ref>
+      </div>
+    </header>
+  );
+}
 
-const groups = {
-  samatha: ['A steady, all-round subject', 'Heart practices', 'Visual and elemental subjects', 'Body and perception subjects', 'Recollection subjects', 'Advanced subjects'],
-  vipassana: ['Begin with materiality', 'Discern what is occurring', 'Deepen insight'],
-};
+function Begin() {
+  return (
+    <Section
+      id="begin"
+      eyebrow="Begin here"
+      title="Two ways to practise, one path"
+      lead="You can make the mind calm first and then develop insight, or begin with insight directly. The texts teach both. They separate early and meet again."
+    >
+      <div className={styles.twoCols}>
+        {Object.entries(data.paths).map(([id, p]) => (
+          <article key={id} className={`${styles.trainingCard} ${styles[id]}`}>
+            <h3>{p.title}</h3>
+            <Pali>{p.pali}</Pali>
+            <p>{p.aim}</p>
+            <dl>
+              <div><dt>Start with</dt><dd>{p.start}</dd></div>
+              <div><dt>Steadied by</dt><dd>{p.concentration}</dd></div>
+              <div><dt>The simile</dt><dd>{p.image}</dd></div>
+            </dl>
+            <a href={`#${id}`}>{p.cta} <FiArrowRight aria-hidden="true" /></a>
+          </article>
+        ))}
+      </div>
 
-function SubjectDetails({ subject }) {
-  return <section className={styles.detail} aria-live="polite">
-    <div className={styles.detailHeading}><div><span className={styles.eyebrow}>{subject.group}</span><h2>{subject.title}</h2><p className={styles.pali}>{subject.pali}</p></div><span className={styles.selectedMark}>Selected practice</span></div>
-    <p className={styles.summary}>{subject.summary}</p>
-    <div className={styles.practiceGrid}>
-      <div className={styles.practiceMain}><div className={styles.preparation}><h3>Before you begin</h3><p>{subject.prep}</p></div><h3>How to practise</h3><ol className={styles.practiceSteps}>{subject.practice.map((step, i) => <li key={step}><span>{String(i + 1).padStart(2, '0')}</span><p>{step}</p></li>)}</ol></div>
-      <aside className={styles.checkPanel}><h3>What to look for</h3><p>{subject.sign}</p><h4>Practice checkpoints</h4><ul>{subject.checkpoints.map((item) => <li key={item}>{item}</li>)}</ul>{subject.factors && <div className={styles.factorBox}><h4>Factors and progression</h4><p>{subject.factors}</p></div>}</aside>
+      <Block title="Where the two ways part and meet">
+        <RouteChart />
+      </Block>
+
+      <Block title="Which way is yours?">
+        <div className={styles.twoCols}>
+          {data.whichWay.map((w) => (
+            <div key={w.title} className={styles.which}>
+              <h4>{w.title}</h4>
+              <ul>{w.items.map((x) => <li key={x}><FiCheck aria-hidden="true" /> <span>{x}</span></li>)}</ul>
+            </div>
+          ))}
+        </div>
+        <p className={styles.note}>{data.whichWayNote}</p>
+        <p className={styles.note}>{data.crossingNote} <Ref>{data.crossingRef}</Ref></p>
+        <Accordion title="Other differences between the two" sub="Concentration, signs, common mistakes and results">
+          <div className={styles.tableWrap}>
+            <table className={styles.table}>
+              <thead><tr><th scope="col">Point</th><th scope="col">Calm first</th><th scope="col">Insight directly</th></tr></thead>
+              <tbody>
+                {data.differences.map(([point, calm, insight]) => (
+                  <tr key={point}><th scope="row">{point}</th><td>{calm}</td><td>{insight}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <Ref>{data.differencesRef}</Ref>
+        </Accordion>
+      </Block>
+
+      <Block title="Lay the ground" intro="This is the same for both ways.">
+        <ul className={styles.foundations}>
+          {data.foundations.map((f) => (
+            <li key={f.title}><h4>{f.title}</h4><p>{f.body}</p><Ref>{f.ref}</Ref></li>
+          ))}
+        </ul>
+        <Accordion title="The ten impediments" sub="Check what is holding you before a retreat">
+          <dl className={styles.impediments}>
+            {data.impediments.map(([name, note]) => <div key={name}><dt>{name}</dt><dd>{note}</dd></div>)}
+          </dl>
+          <Ref>Vism III.29–56; Vism-ṭ</Ref>
+        </Accordion>
+      </Block>
+
+      <Block title="A complete sitting, step by step">
+        <ol className={styles.session}>
+          {data.session.map((s) => (
+            <li key={s.title}><h4>{s.title}</h4><p>{s.body}</p><Ref>{s.ref}</Ref></li>
+          ))}
+        </ol>
+        <p className={styles.note}>{data.sessionNote}</p>
+      </Block>
+    </Section>
+  );
+}
+
+function Choose({ onOpenGuide }) {
+  const [key, setKey] = useState(data.temperaments[0].key);
+  const temperament = data.temperaments.find((x) => x.key === key);
+
+  return (
+    <Section
+      id="choose"
+      alt
+      eyebrow="Calm first: step 1"
+      title="Find a subject that suits you"
+      lead="Goodwill and mindfulness of death help everyone. For your main subject, look at what most often disturbs or moves your mind."
+    >
+      <div className={styles.finder}>
+        <div className={styles.finderChoices} role="group" aria-label="What is strongest in you?">
+          <h3>What is strongest in you?</h3>
+          {data.temperaments.map((x) => (
+            <button
+              key={x.key}
+              type="button"
+              aria-pressed={x.key === key}
+              className={x.key === key ? styles.choiceActive : ''}
+              onClick={() => setKey(x.key)}
+            >
+              {x.label}
+            </button>
+          ))}
+        </div>
+        <div className={styles.finderResult} aria-live="polite">
+          <p className={styles.finderPali}><Pali>{temperament.pali}</Pali></p>
+          <h4>How it often shows</h4>
+          <p>{temperament.signs}</p>
+          <h4>Subjects recommended for it</h4>
+          <ul>{temperament.subjects.map((s) => <li key={s}><FiCheck aria-hidden="true" /> {s}</li>)}</ul>
+          <div className={styles.finderLinks}>
+            {temperament.guides.map((id) => (
+              <button key={id} type="button" className="peace-btn peace-btn-gold" onClick={() => onOpenGuide(id)}>
+                {guideTitle(id)} <FiArrowRight aria-hidden="true" />
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+      <p className={styles.note}>{data.temperamentNote} <Ref>{data.temperamentRef}</Ref></p>
+
+      <Block
+        title="How far each of the forty subjects leads"
+        intro="The gold bar shows the depth of concentration each subject can support. Select a name to open its guide."
+      >
+        <ReachChart onOpenGuide={onOpenGuide} />
+      </Block>
+    </Section>
+  );
+}
+
+function Deepen() {
+  return (
+    <Section
+      id="deepen"
+      alt
+      eyebrow="Calm first: step 3"
+      title="From first effort to absorption"
+      lead="Once the mind stays with its object, the work changes. You protect what has arisen and make it steady."
+    >
+      <Block title="How concentration develops" intro="This is the sequence with a kasiṇa, the model for the subjects that have a sign.">
+        <ol className={styles.signs}>
+          {data.signs.map((s) => (
+            <li key={s.title}>
+              <h4>{s.title}</h4>
+              <Pali>{s.pali}</Pali>
+              <p>{s.body}</p>
+              <span className={styles.signLevel}>{s.level}</span>
+            </li>
+          ))}
+        </ol>
+        <p className={styles.note}>{data.signsNote} <Ref>{data.signsRef}</Ref></p>
+      </Block>
+
+      <Block title="What falls away as jhāna deepens">
+        <FactorChart />
+      </Block>
+
+      <Block title="Five masteries before moving on">
+        <ol className={styles.masteries}>
+          {data.masteries.map(([name, body]) => <li key={name}><h4>{name}</h4><p>{body}</p></li>)}
+        </ol>
+        <p className={styles.note}>{data.masteriesNote} <Ref>{data.masteriesRef}</Ref></p>
+      </Block>
+    </Section>
+  );
+}
+
+function Turn() {
+  return (
+    <Section
+      id="turn"
+      eyebrow="Calm first: step 4"
+      title="Turn the calm mind to insight"
+      lead="Calm alone holds the defilements down. To see through them, come out of the concentration and look at what it was made of."
+    >
+      <ol className={`${styles.steps} ${styles.turning}`}>
+        {data.turning.map((s) => (
+          <li key={s.title}><h3>{s.title}</h3><p>{s.body}</p><Ref>{s.ref}</Ref></li>
+        ))}
+      </ol>
+      <div className={`${styles.twoCols} ${styles.turnNotes}`}>
+        <div><h3>If your subject is the breath</h3><p>{data.turningBreath}</p><Ref>{data.turningBreathRef}</Ref></div>
+        <div><h3>Or begin from the elements</h3><p>{data.turningElements}</p><Ref>{data.turningElementsRef}</Ref></div>
+      </div>
+      <p className={styles.onward}><a href="#stages">Continue with the shared path <FiArrowRight aria-hidden="true" /></a></p>
+    </Section>
+  );
+}
+
+function Ground() {
+  return (
+    <Section
+      id="ground"
+      eyebrow="Insight directly: step 1"
+      title="Know what to look for"
+      lead="Without a calm subject to rest on, you need to recognise mind and matter when you meet them. Learn this before you sit."
+    >
+      <Block title="From names to what is there" intro="Everyday words cover several different states. Practise taking them apart.">
+        <div className={styles.tableWrap}>
+          <table className={`${styles.table} ${styles.mindMatter}`}>
+            <thead><tr><th scope="col">What we say</th><th scope="col">Matter</th><th scope="col">Mind</th></tr></thead>
+            <tbody>
+              {data.mindMatter.map(([say, matter, mind]) => <tr key={say}><th scope="row">{say}</th><td>{matter}</td><td>{mind}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+        <Ref>{data.mindMatterRef}</Ref>
+      </Block>
+
+      <Block title="Learn, reflect, then develop">
+        <ol className={styles.masteries}>
+          {data.insightReady.map((s) => <li key={s.title}><h4>{s.title}</h4><p>{s.body}</p></li>)}
+        </ol>
+        <Ref>{data.insightReadyRef}</Ref>
+      </Block>
+    </Section>
+  );
+}
+
+function Steady() {
+  return (
+    <Section
+      id="steady"
+      eyebrow="Insight directly: step 3"
+      title="Let concentration grow while you look"
+      lead="On this way concentration is not a separate practice. It becomes strong through unbroken attention to changing states."
+    >
+      <ol className={`${styles.signs} ${styles.signsInsight}`}>
+        {data.momentary.map((s) => (
+          <li key={s.title}>
+            <h4>{s.title}</h4>
+            <Pali>{s.pali}</Pali>
+            <p>{s.body}</p>
+            <span className={styles.signLevel}>{s.level}</span>
+          </li>
+        ))}
+      </ol>
+      <p className={styles.note}>{data.momentaryNote} <Ref>{data.momentaryRef}</Ref></p>
+
+      <Block title="How to keep it steady">
+        <ul className={styles.foundations}>
+          {data.steadyAdvice.map((s) => <li key={s.title}><h4>{s.title}</h4><p>{s.body}</p></li>)}
+        </ul>
+        <Ref>{data.steadyAdviceRef}</Ref>
+      </Block>
+      <p className={styles.onward}><a href="#stages">Continue with the shared path <FiArrowRight aria-hidden="true" /></a></p>
+    </Section>
+  );
+}
+
+function Stages() {
+  return (
+    <Section
+      id="stages"
+      alt
+      eyebrow="Shared path"
+      title="The two ways become one"
+      lead="Once mind and matter are clear, both meditators do the same work: find the conditions, see the three characteristics and let insight ripen."
+    >
+      <Block title="The seven purifications" intro="Each stage supports the next. In stages 2 and 3, follow the instructions for your way.">
+        <ol className={styles.path}>
+          {data.purifications.map((p) => (
+            <li key={p.n}>
+              <span className={styles.pathNumber} aria-hidden="true">{p.n}</span>
+              <Accordion title={p.title} sub={p.short} open={p.n === 3}>
+                <Pali>{p.pali}</Pali>
+                {p.practise ? (
+                  <>
+                    <h4>What to do</h4>
+                    <ul>{p.practise.map((x) => <li key={x}>{x}</li>)}</ul>
+                  </>
+                ) : (
+                  <div className={styles.stageWays}>
+                    <div className={styles.calm}><h4>Calm first</h4><ul>{p.calm.map((x) => <li key={x}>{x}</li>)}</ul></div>
+                    <div className={styles.insight}><h4>Insight directly</h4><ul>{p.direct.map((x) => <li key={x}>{x}</li>)}</ul></div>
+                  </div>
+                )}
+                <h4>What becomes clear</h4>
+                <p>{p.see}</p>
+                {p.knowledges && (
+                  <>
+                    <h4>Knowledge belonging here</h4>
+                    <p>{p.knowledges.join(', ')}</p>
+                  </>
+                )}
+                {p.ladder && (
+                  <>
+                    <h4>The nine knowledges, in order</h4>
+                    <ol className={styles.ladder}>
+                      {p.ladder.map(([name, pali, body]) => (
+                        <li key={name}><strong>{name}</strong> <Pali>{pali}</Pali><span>{body}</span></li>
+                      ))}
+                    </ol>
+                  </>
+                )}
+                <Ref>{p.ref}</Ref>
+              </Accordion>
+            </li>
+          ))}
+        </ol>
+      </Block>
+
+      <Block title="Why we miss the three characteristics">
+        <div className={styles.tableWrap}>
+          <table className={styles.table}>
+            <thead><tr><th scope="col">Characteristic</th><th scope="col">What hides it</th><th scope="col">How to uncover it</th></tr></thead>
+            <tbody>
+              {data.characteristics.map((c) => (
+                <tr key={c.title}><th scope="row">{c.title} <Pali>{c.pali}</Pali></th><td>{c.hidden}</td><td>{c.reveal}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <Ref>{data.characteristicsRef}</Ref>
+      </Block>
+
+      <Block title="Ten experiences that are not the path">
+        <div className={styles.imperfections}>
+          <ol>
+            {data.imperfections.map(([name, pali]) => <li key={pali}>{name} <Pali>{pali}</Pali></li>)}
+          </ol>
+          <div>
+            <p>{data.imperfectionsBody}</p>
+            <h4>What to do</h4>
+            <p>{data.imperfectionsDo}</p>
+            <h4>On the calm-first way</h4>
+            <p>{data.imperfectionsCalm}</p>
+            <Ref>{data.imperfectionsRef}</Ref>
+          </div>
+        </div>
+      </Block>
+    </Section>
+  );
+}
+
+function Difficulties() {
+  const [key, setKey] = useState('slack');
+  const state = data.balance.find((b) => b.key === key);
+
+  return (
+    <Section
+      id="difficulties"
+      alt
+      eyebrow="Difficulties"
+      title="When practice becomes difficult"
+      lead="This help is for both ways. Name the difficulty, apply the opposite quality, then return to your practice."
+    >
+      <Block title="How is the mind now?" intro="Choose the state you recognise. The remedy for one makes another worse, so look before you act.">
+        <div className={styles.balance}>
+          <div className={styles.balanceTabs} role="group" aria-label="State of mind">
+            {data.balance.map((b) => (
+              <button key={b.key} type="button" aria-pressed={b.key === key} className={b.key === key ? styles.choiceActive : ''} onClick={() => setKey(b.key)}>
+                {b.label}
+              </button>
+            ))}
+          </div>
+          <div className={styles.balanceBody} aria-live="polite">
+            <div>
+              <p className={styles.balanceFeels}>{state.feels}</p>
+              <h4>{state.does}</h4>
+              <ul>{state.how.map((h) => <li key={h}>{h}</li>)}</ul>
+            </div>
+            <aside>
+              <h5>Develop</h5>
+              <p>{state.factors}</p>
+              <h5>Keep in mind</h5>
+              <p>{state.image}</p>
+              <Ref>{state.ref}</Ref>
+            </aside>
+          </div>
+        </div>
+
+        <h4 className={styles.subTitle}>Pairs to keep level</h4>
+        <div className={styles.scales}>
+          {data.faculties.map((f) => (
+            <div key={f.left} className={styles.scale}>
+              <div><strong>{f.left}</strong><span>Too much: {f.leftExcess.toLowerCase()}</span></div>
+              <span className={styles.scaleBeam} aria-hidden="true" />
+              <div><strong>{f.right}</strong><span>Too much: {f.rightExcess.toLowerCase()}</span></div>
+            </div>
+          ))}
+        </div>
+        <p className={styles.note}>{data.facultiesNote} <Ref>{data.facultiesRef}</Ref></p>
+      </Block>
+
+      <Block title="Seven things to get right" intro="The Visuddhimagga gives these for guarding the sign in calm practice, and again for sharpening the faculties in insight.">
+        <dl className={styles.suitables}>
+          {data.suitables.map(([name, body]) => <div key={name}><dt>{name}</dt><dd>{body}</dd></div>)}
+        </dl>
+        <Ref>{data.suitablesRef}</Ref>
+      </Block>
+
+      <Block title="What disturbs the mind, and its opposite">
+        <div className={styles.accordionList}>
+          {data.hindrances.map((h, i) => (
+            <Accordion key={h.title} title={<>{h.title} <Pali>{h.pali}</Pali></>} sub={`Opposite: ${h.opposite.toLowerCase()}`} open={i === 0}>
+              <dl className={styles.hindrance}>
+                <div><dt>You may notice</dt><dd>{h.signs}</dd></div>
+                <div><dt>In the sitting</dt><dd>{h.now}</dd></div>
+                <div><dt>In daily life</dt><dd>{h.daily}</dd></div>
+              </dl>
+            </Accordion>
+          ))}
+        </div>
+        <Ref>{data.hindrancesRef}</Ref>
+      </Block>
+
+      <Block title="Eighteen obstacles in mindfulness of breathing" intro="For those who practise calm with the breath. The Paṭisambhidāmagga lists these in three sets of six.">
+        <div className={styles.obstacles}>
+          {data.obstacles.map((o, i) => (
+            <div key={o.title}>
+              <h4>{o.title}</h4>
+              <table className={styles.table}>
+                <thead><tr><th scope="col">The mind is</th><th scope="col">{i === 2 ? 'Remedy' : 'Result'}</th></tr></thead>
+                <tbody>{o.items.map(([a, b]) => <tr key={a + b}><td>{a}</td><td>{b}</td></tr>)}</tbody>
+              </table>
+              <p>{o.remedy}</p>
+            </div>
+          ))}
+        </div>
+        <Ref>{data.obstaclesRef}</Ref>
+      </Block>
+
+      <Block title="Questions meditators ask">
+        <div className={styles.accordionList}>
+          {data.faqs.map((f) => (
+            <Accordion key={f.q} title={f.q}><p>{f.a}</p><Ref>{f.ref}</Ref></Accordion>
+          ))}
+        </div>
+      </Block>
+    </Section>
+  );
+}
+
+function Learn() {
+  return (
+    <Section id="learn" eyebrow="Videos & sources" title="Continue learning" lead="Lessons on calm meditation from the institute, and the texts behind this guide.">
+      <div className={styles.learn}>
+        <div>
+          <div className={styles.video}>
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/videoseries?list=${data.SAMATHA_PLAYLIST_ID}&rel=0`}
+              title="Samatha meditation video lessons"
+              loading="lazy"
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <a className={styles.playlist} href={PLAYLIST_URL} target="_blank" rel="noreferrer">
+            Open the full playlist on YouTube <FiExternalLink aria-hidden="true" />
+          </a>
+        </div>
+        <ul className={styles.sources}>
+          {data.sources.map((s) => (
+            <li key={s.title}><h3>{s.title}</h3><p className={styles.sourceBy}>{s.by}</p><p>{s.note}</p></li>
+          ))}
+        </ul>
+      </div>
+      <p className={styles.note}>
+        References give chapter and paragraph for the Visuddhimagga (Vism), and volume and page for the Paṭisambhidāmagga (Paṭis).
+        Vism-ṭ is the Visuddhimagga’s Ṭīkā. “Practical advice” marks points that are ours and not taken from the texts.
+      </p>
+    </Section>
+  );
+}
+
+export default function MeditationComponent() {
+  const { t, lang } = useTranslation('meditation-page');
+  const [active, setActive] = useState(data.NAV[0].id);
+  const [calmGuide, setCalmGuide] = useState('breathing');
+  const [insightGuide, setInsightGuide] = useState('elements');
+
+  useEffect(() => {
+    const onScroll = () => {
+      let current = data.NAV[0].id;
+      data.NAV.forEach(({ id }) => {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= 94) current = id;
+      });
+      setActive(current);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // Keep the active tab visible when the sub-nav overflows on small screens.
+  useEffect(() => {
+    const link = document.getElementById(`nav-${active}`);
+    if (link) link.parentElement.scrollLeft = link.offsetLeft - 24;
+  }, [active]);
+
+  const openGuide = (id) => {
+    setCalmGuide(id);
+    const el = document.getElementById('guide-calm');
+    el.scrollIntoView();
+    el.focus({ preventScroll: true });
+  };
+
+  return (
+    <div className={styles.page}>
+      {lang !== 'en-US' && <p className={styles.languageNote}>{t('english_only_note')}</p>}
+      <div lang="en">
+        <nav className={styles.subnav} aria-label="On this page">
+          <div className={styles.subnavInner}>
+            {data.NAV.map(({ id, label }) => (
+              <a
+                key={id}
+                id={`nav-${id}`}
+                href={`#${id}`}
+                aria-current={active === id ? 'location' : undefined}
+                className={`${styles.subnavLink} ${active === id ? styles.subnavLinkActive : ''}`}
+              >
+                {label}
+              </a>
+            ))}
+          </div>
+        </nav>
+        <Begin />
+
+        <div id="calm" className={styles.pathWrap}>
+          <PathIntro id="calm" />
+          <Choose onOpenGuide={openGuide} />
+          <Section
+            id="practise"
+            eyebrow="Calm first: step 2"
+            title="Practise your calm subject"
+            lead="Choose one subject and stay with it. Each guide gives the order of work, what to expect and what to do when it goes wrong."
+          >
+            <PracticeGuides path="calm" guideId={calmGuide} onSelect={setCalmGuide} />
+          </Section>
+          <Deepen />
+          <Turn />
+        </div>
+
+        <div id="insight" className={styles.pathWrap}>
+          <PathIntro id="insight" />
+          <Ground />
+          <Section
+            id="look"
+            alt
+            eyebrow="Insight directly: step 2"
+            title="Practise insight from the start"
+            lead="Take these in order: matter first, then mind. Walking supports both, and carries the practice through the day."
+          >
+            <PracticeGuides path="insight" guideId={insightGuide} onSelect={setInsightGuide} />
+          </Section>
+          <Steady />
+        </div>
+
+        <Stages />
+        <Difficulties />
+        <Learn />
+      </div>
     </div>
-    <div className={styles.flowSection}><h3>Practice map</h3><div className={styles.flow} aria-label={subject.flow.join(' then ')}>{subject.flow.map((item, i) => <React.Fragment key={item}><div className={styles.flowNode}><span>{String(i + 1).padStart(2, '0')}</span><strong>{item}</strong></div>{i < subject.flow.length - 1 && <span className={styles.flowArrow} aria-hidden="true">→</span>}</React.Fragment>)}</div></div>
-  </section>;
+  );
 }
-
-function SubjectPicker({ mode, subjects, selectedId, onSelect }) {
-  return <div className={styles.subjectPicker}>
-    {groups[mode].map((group) => <section className={styles.subjectGroup} key={group}><h3>{group}</h3><div className={styles.subjectList}>{subjects.filter((subject) => subject.group === group).map((subject) => <button key={subject.id} type="button" aria-pressed={selectedId === subject.id} className={`${styles.subjectButton} ${selectedId === subject.id ? styles.selectedSubject : ''}`} onClick={() => onSelect(subject.id)}><span><strong>{subject.title}</strong><small>{subject.summary}</small></span><span className={styles.subjectArrow} aria-hidden="true">↗</span></button>)}</div></section>)}
-  </div>;
-}
-
-function MeditationComponent() {
-  const [mode, setMode] = useState('samatha');
-  const [selectedIds, setSelectedIds] = useState({ samatha: 'breath', vipassana: 'discern-elements' });
-  const subjects = mode === 'samatha' ? samathaSubjects : vipassanaSubjects;
-  const selected = subjects.find((subject) => subject.id === selectedIds[mode]) || subjects[0];
-  const chooseMode = (nextMode) => setMode(nextMode);
-
-  return <main className={styles.page}>
-    <Container>
-      <header className={styles.guideHeader}><span className={styles.eyebrow}>PRACTICE GUIDE</span><h1>Choose a way to practise</h1><p>Start with a meditation subject that suits you. Select it to see a clear practice sequence and what to notice as you continue.</p></header>
-      <div className={styles.modeTabs} role="group" aria-label="Choose a meditation path"><button type="button" aria-pressed={mode === 'samatha'} className={mode === 'samatha' ? styles.activeMode : ''} onClick={() => chooseMode('samatha')}>Samatha <span>Calm and collectedness</span></button><button type="button" aria-pressed={mode === 'vipassana'} className={mode === 'vipassana' ? styles.activeMode : ''} onClick={() => chooseMode('vipassana')}>Vipassanā <span>Mindfulness and insight</span></button></div>
-      <div className={styles.workspace}><aside className={styles.subjectRail}><div className={styles.railHeading}><span className={styles.eyebrow}>{mode === 'samatha' ? 'CALMING PRACTICES' : 'INSIGHT PRACTICES'}</span><h2>Meditation subjects</h2><p>Select a subject to open its practice guide.</p></div><SubjectPicker mode={mode} subjects={subjects} selectedId={selected.id} onSelect={(id) => setSelectedIds((current) => ({ ...current, [mode]: id }))} /></aside><SubjectDetails subject={selected} /></div>
-      {mode === 'samatha' && <section className={styles.playlistSection}><div className={styles.playlistHeading}><div><span className={styles.eyebrow}>WATCH THE PRACTICE SERIES</span><h2>Samatha meditation</h2><p>Follow the lessons in this playlist alongside the step-by-step practice guide above.</p></div><a href={`https://www.youtube.com/playlist?list=${SAMATHA_PLAYLIST_ID}`} target="_blank" rel="noreferrer">Open playlist on YouTube ↗</a></div><div className={styles.playlistFrame}><iframe src={`https://www.youtube-nocookie.com/embed/videoseries?list=${SAMATHA_PLAYLIST_ID}&rel=0`} title="Samatha meditation practice playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div></section>}
-      {mode === 'samatha' && <section className={styles.jhanaPath}>
-        <div className={styles.progressIntro}><span className={styles.eyebrow}>CONCENTRATION MILESTONES</span><h2>From attention to absorption</h2><p>Progress takes repeated practice. Each transition is recognized by what the mind can do with its object, not by how dramatic an experience feels.</p></div>
-        <div className={styles.milestones}>{[
-          ['01', 'Steady attention', 'Choose one subject and keep returning to it. At first, attention will wander often. Notice the wandering, release the distraction, and resume at the same point without scolding yourself.'],
-          ['02', 'Learning sign', 'Become familiar with the meditation object as it is first held in the mind. With breathing, keep knowing the natural breath at one touch point; with a kasina, learn the simple mental impression of the prepared support.'],
-          ['03', 'Counterpart sign', 'As attention becomes continuous, the sign may become clearer and more refined. Keep it steadily in mind without inspecting, altering, or forcing its appearance. The sign differs by subject and person.'],
-          ['04', 'Access concentration', 'The five hindrances are temporarily subdued and the mind stays near the object with much less interruption. Access is collectedness, but it is not yet the same as absorption.'],
-          ['05', 'Absorption and review', 'When the mind fully settles on its suitable object, absorption occurs. After emerging, review the factors, how long the mind remained, and whether entry and emergence were clear. Practise mastery before moving on.'],
-        ].map(([number, title, body]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p></article>)}</div>
-        <div className={styles.jhanaFactors}><h3>Reviewing the four rūpa-jhānas</h3><p className={styles.factorIntro}>Each higher absorption is cultivated by recognizing a coarser factor and inclining to a more peaceful collected state.</p><div className={styles.factorStages}>{[
-          ['First', 'Applied thought · sustained thought · rapture · happiness · one-pointedness', 'The mind is directed to the object, stays with it, and is accompanied by rapture and happiness.'],
-          ['Second', 'Rapture · happiness · one-pointedness', 'Applied and sustained thought have settled; unification and rapture become more prominent.'],
-          ['Third', 'Happiness · one-pointedness', 'Rapture fades; happiness and collectedness remain, with greater composure.'],
-          ['Fourth', 'Equanimity · one-pointedness', 'Happiness is left behind; equanimity and unification are purified and balanced.'],
-        ].map(([stage, factors, practice]) => <article key={stage}><strong>{stage} jhāna</strong><p>{factors}</p><small>{practice}</small></article>)}</div><p className={styles.teacherNote}>After emerging, review which factors were present and which had become coarse. A calm, joyful, or luminous experience alone does not confirm jhāna. Learn to assess the states with an experienced teacher.</p></div>
-      </section>}
-      {mode === 'vipassana' && <section className={styles.insightPath}><div className={styles.progressIntro}><span className={styles.eyebrow}>THE SEVEN PURIFICATIONS</span><h2>A practical progression of insight</h2><p>Move in order: establish the training, discern mentality-materiality, understand conditions, and continue insight. Strengthen an earlier step when it is not yet clear; the later steps are not a ladder to climb by force.</p></div><div className={styles.insightStages}>{[
-        ['01', 'Purify virtue', 'Keep precepts and conduct blameless. Review the day and resolve breaches so remorse does not keep pulling attention away from the subject.'],
-        ['02', 'Collect the mind', 'Settle the mind to access concentration or a suitable jhāna. With a jhāna vehicle, emerge and review its factors before discerning mentality and materiality.'],
-        ['03', 'Purify view', 'Begin with the four elements. When materiality is clear, discern the mental events that know it. See the two processes without adding a person or owner.'],
-        ['04', 'Overcome doubt', 'Investigate conditions for mentality and materiality. Trace cause and result, including dependent arising, until experience is understood as conditioned rather than owned by a permanent self.'],
-        ['05', 'Know path from not-path', 'Continue insight into formations. If light, rapture, tranquillity, knowledge, confidence, or equanimity appears, recognize it as an experience and return to examining formations.'],
-        ['06', 'Develop insight knowledge', 'Observe formations through rise and fall, dissolution, danger, disenchantment, desire for release, reflection, and equanimity. Keep seeing the same conditioned processes; do not hunt for a particular stage.'],
-        ['07', 'Knowledge and vision', 'Path knowledge and its successive stages are direct realizations. A description, strong sitting, or matching checklist cannot confirm attainment; continue practice with qualified guidance.'],
-      ].map(([number, title, body]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{body}</p></article>)}</div><p className={styles.insightNote}>After sitting, review in order: Was virtue a support? Was the mind collected? Which material and mental processes were clear? What conditions were seen? Keep notes to those observations without assigning yourself a purification or attainment.</p></section>}
-      <section className={styles.principle}><span className={styles.eyebrow}>A SIMPLE SESSION</span><div className={styles.sessionFlow}><span>Prepare</span><b>→</b><span>Choose one subject</span><b>→</b><span>Practise steadily</span><b>→</b><span>Review gently</span></div></section>
-    </Container>
-  </main>;
-}
-
-export default MeditationComponent;
